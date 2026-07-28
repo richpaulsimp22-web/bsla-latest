@@ -1,0 +1,500 @@
+{
+  "taumataId": "taumata4",
+  "taumata": "Taumata 4",
+  "week": "1",
+  "weekLabel": "Week 1",
+  "weeklyOverview": {
+    "teachingSummary": "This week introduces the phonemes/graphemes ‘ai’ and ‘ay’ as in ‘rain’ and ‘stay’. The activities focus on grapheme knowledge, phoneme manipulation, and the morphological pattern ‘-er’. Students are introduced to the ‘ending’ of a story, including the solution to the problem, and the story conclusion.",
+    "resources": [
+      "Week 1 bingo boards",
+      "Suffix card -er",
+      "Story structure element cards",
+      "Phoneme Segmentation teacher copy",
+      "What’s My Job cards",
+      "Pin the Tūī on the Harakeke",
+      "Segmentation Boards",
+      "Guess Who I Am slide",
+      "Personal whiteboards and pens",
+      "Suggested readers: Phonics Plus: Rain is a Pain; Splashing in the Stream; Stay!"
+    ]
+  },
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "Lesson 1",
+      "day": "",
+      "teachingSummary": "This lesson introduces the /ai/ phoneme/grapheme as in ‘rain’. You will revise the 6 story structure elements of ‘character’, ‘setting’, ‘problem’, ‘plan’, ‘action’ and ‘ending’ during the reading of your shared book.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning new words, developing knowledge of story elements",
+          "teacherScript": [
+            "This oral narrative lesson is for children who are already familiar with BSLA oral narrative teaching. If your children are new to BSLA teaching, please see the separate plan and video demonstrations for oral narrative teaching sequence.",
+            "DAY 1",
+            "Contextualize: Read the story: Using your selected story book read the story and use the written prompts in the book to introduce and elaborate new vocabulary words.",
+            "Unpack: Place the story structure element word cards (introduced in Taumata 2 and 3: (character, setting, problem, plan, action, ending) on the whiteboard and point to these words to remind children about these aspects of the story. Invite children to tell their friend something they remember about the story focusing one of the story structure elements. (e.g., tell your friend about the characters in the story or tell your friend about where the story took place - the story setting).",
+            "Use the kīwaha/teaching phrase “kua mārama?” (understood?) throughout the lesson."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Introduce the new grapheme ‘ai’. Write some words containing ‘ai’ and demonstrate sounding them out, drawing attention to the /ai/ sound.",
+            "“Today’s sound has two letters that make only one sound” (you could tell the children we call this a digraph). “Today we are looking at the letters ‘a’ and ‘i’ which together make the sound /ai/. We usually find ‘ai’ in the middle of words. Let’s read some words that have the /ai/ sound. Write 5 target words on the board and read through, drawing attention to the ‘ai’ digraph.",
+            "Target words: rain, paint, wait, train, complain",
+            "Use the words in a short sentence to reinforce their meaning.",
+            "Rain. The rain makes the ground wet.",
+            "Paint. I love to paint a picture.",
+            "Wait. We have to wait for the bell before we can leave class.",
+            "Train. The train arrives at the station.",
+            "Complain. It is not nice to complain about my dinner.",
+            "Segmenting and Blending: Encourage children to segment and blend words.",
+            "Teaching Activity: Word Bingo",
+            "Work with the whole class or a large group. Pass out the Taumata 4, week 1 bingo boards to small groups of children and ask them to help each other identify the words on their board as you segment them. Segment a word. Ask children to blend the word as a group. If the word is on their bingo board, they can put a counter on the square. Repeat with other words from bingo boards until you have a winner. Aim to segment and find 6-8 words before a group wins. E.g., “I am going to sound out a word and you are going to look for it on your bingo boards. Listen as I sound out the word: /p-ai-n/. What word did I sound out? (children say ‘pain’). If ‘pain’ is on your bingo board you can cover it with a counter”.",
+            "Optional Extensions: Allow children to work in pairs or individually. Invite a child who needs practice at segmenting words to help you be the “bingo caller” and help the child segment the word for the class to guess the word.",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "On the board: Using the class whiteboard, complete a manipulation chain activity.",
+            "Draw 3‐4 large squares to use as spaces to write the letter/s (grapheme) that represent each phoneme in the word. Write the grapheme in each square, modelling the phoneme as you write, and start a manipulation chain, changing one sound each time. Encourage children to write the words on their own personal whiteboards as your work through the manipulation chain with you demonstrating the correct answer on the whiteboard for children to check they have a match e.g., write ‘jog’ on the board in large squares, one letter per square. “On your whiteboards I want you to write ‘gain’. Now let’s write ‘rain’. Which sound changes?”",
+            "“That’s right, the first sound changed so I’ll rub out the ‘g’ and replace it with a ‘r’. Now it says ‘rain’. Check your writing, does yours say ‘rain’ too?”",
+            "Continue modelling sound changes on the class whiteboard as necessary to support children write the chains on their personal whiteboards. Always explicitly draw attention to the letter, sound, and where the change in the word has happened. Use consistent language as you work through the chain",
+            "Easier chain:",
+            "Draw up 4 phoneme boxes.",
+            "This says gain (g-ai-n),",
+            "This says gain, now spell rain",
+            "This says rain, now spell pain",
+            "This says pain, now spell paint",
+            "This says faint, now spell saint",
+            "This says saint, now spell taint",
+            "This says taint, now spell tent",
+            "This says tent, now spell ten",
+            "This says ten, now spell pen",
+            "This says pen, now spell pan",
+            "This says pan, now spell pain",
+            "Harder chain:",
+            "Draw up 4 phoneme boxes.",
+            "This says waist (w-ai-s-t),",
+            "This says waist, now spell wait",
+            "This says wait, now spell wail",
+            "This says wail, now spell tail",
+            "This says tail, now spell trail",
+            "This says trail, now spell rail",
+            "This says rail, now spell rain",
+            "This says rain, now spell lain",
+            "This says lain, now spell rain",
+            "This says rain, now spell brain",
+            "This says brain, now spell bain",
+            "This says bain, now spell bin",
+            "Aim for at least 2 manipulation chains with 8 sound changes in each chain.",
+            "Morphological Awareness and Orthographic Patterns",
+            "Morphological Awareness and Orthographic Patterns",
+            "Objective: Children learn about the meaningful components of words and spelling patterns",
+            "Objective: Children learn about the meaningful components of words and spelling patterns",
+            "Teaching Activity: How Many Words Can We Make?",
+            "Word List: paint+er, train+er, wait+er, play+er, spray+er",
+            "Introduce, and teach the meaning, of the suffix ‘-er’. “A suffix is a group of letters that we add to the end of a word to change its meaning. We add ‘-er’ to describe a person or thing that does an action. ‘Paint’ is a verb - we paint pictures - but ‘painter’ means ‘someone who paints’. ‘Train’ means to teach, so ‘trainer’ means ‘someone who trains.”",
+            "Use the target ‘ai’ words as base words. On the whiteboard, write up the base words and use the -er suffix card to model adding the suffix to the base word. Segment and read out the new word, and then ask the children to write the base word combined with the morpheme on their whiteboards E.g. “This word says ‘/p-ai-n-t/ – paint’. I am going to add -er. Now the word says ‘/p-ai-n-t-er/ – painter’. A painter is someone who paints. Can you write ‘painter’ on your whiteboard? Write the base word and then add the suffix”.  Work through the target words + ‘er’ one at a time - directing children to combine the base words and morphemes.",
+            "Extension: direct children to write sentences using the new ‘-er’ words.",
+            "Teaching Activity: How Many Words Can We Make?",
+            "Word List: paint+er, train+er, wait+er, play+er, spray+er",
+            "Introduce, and teach the meaning, of the suffix ‘-er’. “A suffix is a group of letters that we add to the end of a word to change its meaning. We add ‘-er’ to describe a person or thing that does an action. ‘Paint’ is a verb - we paint pictures - but ‘painter’ means ‘someone who paints’. ‘Train’ means to teach, so ‘trainer’ means ‘someone who trains.”",
+            "Use the target ‘ai’ words as base words. On the whiteboard, write up the base words and use the -er suffix card to model adding the suffix to the base word. Segment and read out the new word, and then ask the children to write the base word combined with the morpheme on their whiteboards E.g. “This word says ‘/p-ai-n-t/ – paint’. I am going to add -er. Now the word says ‘/p-ai-n-t-er/ – painter’. A painter is someone who paints. Can you write ‘painter’ on your whiteboard? Write the base word and then add the suffix”.  Work through the target words + ‘er’ one at a time - directing children to combine the base words and morphemes.",
+            "Extension: direct children to write sentences using the new ‘-er’ words."
+          ]
+        },
+        {
+          "type": "word-reveal",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Target Words",
+          "words": [
+            "rain",
+            "paint",
+            "wait",
+            "train",
+            "complain"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Reading and spelling: Use your chosen activity to explicitly link the skill building activities to a reading or writing activity.",
+            "Teaching Activity: Class Read Aloud",
+            "Use one of the decodable texts or a book from previous weeks, as a class reading activity. Use a data projector, TV screen or print out the story in a large print form. Check the website for PowerPoint versions of the decodable texts to use on a big screen.",
+            "Draw children’s attention to the words that include the target orthographic pattern/s.",
+            "Use phoneme segmenting and blending skills to practice decoding target words.",
+            "Draw attention to print concepts as appropriate.",
+            "Remember to help children integrate their phonological and morphological awareness skills with other text and meaning cues to help them read unfamiliar words.",
+            "Suggested reader: Rain is a Pain",
+            "See here for digital version to share on big screen.",
+            "Book can also be located on https://instructionalseries.tki.org.nz/Instructional-Series/Ready-to-Read-Phonics-Plus"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "Lesson 2",
+      "day": "DAY 2",
+      "teachingSummary": "This lesson revises the ‘ai’ and ‘ay’ phonemes/graphemes as in ‘rain’ and ‘stay’. Revise temporal concept of ‘before’ during your reading of the quality children’s book. Complete the Morphological Awareness and Orthographic Patterns (focused on adding the -er suffix) with your class.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Grammar with Book",
+          "objective": "Learning new words, developing knowledge of story elements",
+          "teacherScript": [
+            "DAY 2",
+            "Contextualise: Summarise the story as a whole.  Place the story structure element word cards on the whiteboard (character, setting etc) and point to these words as you summarise the story. Remember to include the elaborated vocabulary in your story summary.",
+            "Introduce temporal concept (relating to time): BEFORE",
+            "Focus on the sequence of events in the story using questions. Prompt children for the order of events that require them to understand the word before. For example: In the story ‘The Witch in the Cherry Tree’ “what were David and his Mum doing before the witch arrived? (baking cakes), what did the witch do before she knocked on David’s door? (she sat in the cherry tree), what did the witch do before she played her drums? (she made a tent appear).” You might ask the children to create complete sentences for these questions to talk about the order of events in the story.",
+            "Teaching tip: Look for other teaching opportunities throughout the day to reinforce the concept of before.",
+            "Use the kīwaha/teaching phrase “kua mārama?” (understood?) throughout the lesson."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Introduce the new grapheme ‘ay’. Write some words containing ‘ay’ and demonstrate sounding them out, drawing attention to the /ay/ sound.",
+            "“Today’s sound has two letters that make only one sound” (you could tell the children we call this a digraph). “Today we are looking at the letters ‘a’ and ‘y’ which together make the sound /ay/. We usually find ‘ay’ at the end of words. Let’s read some words that have the /ay/ sound. Write target words on the board and read through, drawing attention to the ‘ay’ digraph",
+            "Target words: stay, hay, clay, spray, away, play, stray, display",
+            "Use the words in a short sentence to reinforce their meaning.",
+            "Stay. I stay home when I am sick.",
+            "Hay. The horse eats hay.",
+            "Clay. I use clay to make my model.",
+            "Spray. I spray the flowers with water",
+            "Away. I say shoo, go away, when a fly buzzes near me.",
+            "Play. I love to play with my toys.",
+            "Stray. The mother Kea said “Do not stray from the nest”.",
+            "Display. That shop window has a nice display.",
+            "Segmenting and Blending: Encourage children to segment and blend words.",
+            "Teaching Activity: Phoneme-Grapheme Segmentation",
+            "Word List: stay, play, tray, clay, away, bray",
+            "Display the teacher copy of the Phoneme Segmentation sheet on the board, (available on the Learn site).",
+            "Emphasise the position of the ‘ay’ grapheme at the end of each word.",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "On the board: Using the class whiteboard, complete a manipulation chain activity.",
+            "Draw 3‐4 large squares to use as spaces to write the letter/s (grapheme) that represent each phoneme in the word. Write the grapheme in each square, modelling the phoneme as you write, and start a manipulation chain, changing one sound each time. Focus mostly on changes to the initial and final sounds in each word. Children should be writing the target words on their whiteboard as the teacher models the chain on the board. Ensure children write the new word before you demonstrate, so they don’t just copy what’s on the board.",
+            "Write ‘bay’ on the board. “This says /b-a-y/, bay, let’s make it say ‘pay’. Which letter should I rub out?",
+            "That’s right, we rub out the ‘b’ because the first sound changed. Let’s replace it with a ‘p’. Now it says ‘pay’. Let’s make it say ‘say’.”",
+            "Continue modelling sound changes on the class whiteboard as children write the chains on their whiteboards, as necessary. Always explicitly draw attention to the letter, sound, and where the change in the word has happened. You may like to use a helper to rub out the letter and/or write new letters in, or run this as a teacher‐led activity.",
+            "Easier chain:",
+            "Draw up 3 phoneme boxes.",
+            "This says bay (b-ay),",
+            "This says bay, now spell pay",
+            "This says pay, now write say",
+            "Add another phoneme box.",
+            "This says say, now spell stay",
+            "This says stay, now spell stray",
+            "This says stray, now spell tray",
+            "This says tray, now spell ray",
+            "This says ray, now spell roo",
+            "This says roo, now spell root",
+            "This says root, now spell rat",
+            "This says rat, now spell ran",
+            "This says ran, now spell rain",
+            "Harder chain:",
+            "This says say (s-ay),",
+            "This says say, now spell stay",
+            "This says stay, now spell stray",
+            "This says stray, now spell spray",
+            "This says spray, now spell splay",
+            "This says splay, now spell play",
+            "This says play, now spell lay",
+            "This says lay, now spell lays",
+            "This says lays, now spell plays",
+            "Aim for at least 2 manipulation chains with 10 sound changes in each chain",
+            "Morphological Awareness and Orthographic Patterns",
+            "Morphological Awareness and Orthographic Patterns",
+            "Objective: Children learn about the meaningful components of words and spelling patterns",
+            "Objective: Children learn about the meaningful components of words and spelling patterns",
+            "Teaching Activity: What’s My Job",
+            "Required resources: cut up ‘What’s my Job’ statement cards – week 1 focus cards",
+            "Explain that in this game you are looking for pairs of statements that use the suffix -er.  Explain that one statement describes a job, and its buddy statement contains the job title. Write an example on the board to show them: e.g., I like to paint/I am a painter",
+            "Hand out the cards to the children. Take turns reading all the cards out, supporting the child to decode the words if necessary. Then get the students to pair up with their buddy statement. This can be done as the students are reading the cards out one by one, or after all the cards have been read out to the group.",
+            "Continue until the class has found all the matching pairs.",
+            "Teaching Activity: What’s My Job",
+            "Required resources: cut up ‘What’s my Job’ statement cards – week 1 focus cards",
+            "Explain that in this game you are looking for pairs of statements that use the suffix -er.  Explain that one statement describes a job, and its buddy statement contains the job title. Write an example on the board to show them: e.g., I like to paint/I am a painter",
+            "Hand out the cards to the children. Take turns reading all the cards out, supporting the child to decode the words if necessary. Then get the students to pair up with their buddy statement. This can be done as the students are reading the cards out one by one, or after all the cards have been read out to the group.",
+            "Continue until the class has found all the matching pairs."
+          ]
+        },
+        {
+          "type": "word-reveal",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Target Words",
+          "words": [
+            "stay",
+            "hay",
+            "clay",
+            "spray",
+            "away",
+            "play",
+            "stray",
+            "display"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Reading and spelling: Use your chosen activity to explicitly link the skill building activities to a reading or writing activity.",
+            "Teaching Activity: Class Read Aloud",
+            "Use one of the decodable texts or a book from previous weeks, as a class reading activity. Use a data projector, TV screen or print out the story in a large print form. Check the website for PowerPoint versions of the decodable texts to use on a big screen.",
+            "Draw children’s attention to the words that include the target orthographic pattern/s.",
+            "Use phoneme segmenting and blending skills to practice decoding target words.",
+            "Draw attention to print concepts as appropriate.",
+            "Remember to help children integrate their phonological and morphological awareness skills with other text and meaning cues to help them read unfamiliar words.",
+            "Suggested reader: Stay!",
+            "See here for digital version to share on big screen.",
+            "Book can also be located on https://instructionalseries.tki.org.nz/Instructional-Series/Ready-to-Read-Phonics-Plus"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan.",
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan.",
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan.",
+            "Taumata 4",
+            "Week 1",
+            "Lesson 3",
+            "‘ai’ and ‘ay’"
+          ]
+        },
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 3:",
+            "Contextualize: Read the story and use written prompts in the book to elaborate new vocabulary words.",
+            "Unpack: Revise temporal concept (relating to time): BEFORE",
+            "Encourage children to recall parts of the story that are relevant to the story sequence using the temporal concept of before. Prompt with suitable questions to encourage their story recall",
+            "Tell you friend something in the story that happened before ------------------(describe event or action) or",
+            "Before the character----(describe character’s action) what did he/ she have to do?",
+            "Prompt and model as necessary to ensure all children succeed.",
+            "Teaching tip: Look for teaching opportunities throughout the day to reinforce temporal concept of before.",
+            "Use the kīwaha/teaching phrase “kua mārama?” (understood?) throughout the lesson."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Revise this week’s target sounds: ‘ai’ and ‘ay’",
+            "“We have been looking at two different graphemes that make the long /a/ sounds: ‘ay’ like play and stay, and ‘ai’ like rain and main. Write some of the target words on the board and underline the ‘ay’ pattern (e.g. spray) and the ‘ai’ pattern (e.g., rain, main). Draw attention to the position of the ‘ai’ and ‘ay’ graphemes in the target words. E.g. “When we hear an /a/ sound as the final sound in word (like in ‘stay’) it will usually be made with ‘ay’. When we hear an /a/ sound in the middle of a word (like in ‘wait’) it will usually be made with ‘ai).",
+            "Teaching Activity: Pin the Tūi on the Harakeke",
+            "Write ‘ai’ and ‘ay’ target words on post its and attached to or around the large harakeke picture. Place blu-tack to the back of the tūī picture.  Have children take turns at closing their eyes and ‘pinning’ the tūī onto the harakeke. The word card the child lands closest to becomes the target word for reading. E.g., if the tūī lands next ’stray’, the child should read the word ‘stray’. Once the game is finished, sort the words into piles of ‘ay’ and ‘ai’ words.",
+            "Extension: Write sentences using the target words.",
+            "Segmenting and Blending: Encourage children to segment and blend words.",
+            "Teaching Activity: Individual Segmentation Boards",
+            "Support children to use individual segmentation boards and segment out target words. Read out the target word, e.g., “/r-ai-n/, this says ‘rain’”. The children drag a token down from the larger square on their individual board to the smaller squares – one for each sound. Once segmented, blend the sounds together to read the word, e.g.,“/r-ai-n/, and what does it say? rain!” Children then hold up their fingers to show the numbers of sounds in the word. Demonstrate on a main teacher segmentation board as required. Choose one of the words you have segmented to write on the board using segmentation skills e.g., “I will write the word ‘rain’ ‐ listen for the sounds as I write the word, /r-ai-n/. This word says ‘rain’''.",
+            "Include a mix of 3- 4 phoneme words.",
+            "E.g., /r-ai-n/, /s-ay/, /p-l-ay/, /t-r-ai-n/, /w-ai-t/, /s-t-ay/, /s-p-r-ay/",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "On the board: Using the class whiteboard, complete a manipulation chain activity.",
+            "Draw 3‐4 large squares to use as spaces to write the letter/s (grapheme) that represent each phoneme in the word. Write the grapheme in each square, modelling the phoneme as you write, and start a manipulation chain, changing one sound each time. Focus mostly on changes to the initial and final sounds in each word. Children should be writing the target words on their whiteboard as the teacher models the chain on the board. Ensure children write the new word before you demonstrate, so they don’t just copy what’s on the board.",
+            "Write ‘say’ on the board. “This says /s-ay/, say, let’s make it say ‘day’. Which letter should I rub out?",
+            "That’s right, we rub out the ‘s’ because the first sound changed. Let’s replace it with a ‘d’. Now it says ‘day. Let’s make it say ‘pay’.”",
+            "Continue modelling sound changes on the class whiteboard as children write the chains on their whiteboards, as necessary. Always explicitly draw attention to the letter, sound, and where the change in the word has happened. You may like to use a helper to rub out the letter and/or write new letters in, or run this as a teacher‐led activity.",
+            "Use consistent language as you work through the chains.",
+            "For example:",
+            "This says say,",
+            "If this says say, spell ray",
+            "If this says ray, spell pray",
+            "Easier chains:",
+            "say > ray > pray > pay > may > lay > lays > plays > play > pay",
+            "aid > paid > raid > rail > mail > sail > tail > trail > rail > raid",
+            "Harder chains:",
+            "raid > paid > maid > mail > pail > pain > pan > plan > plain > lain",
+            "ray > tray > stray > spray > pray > ray > day > bay > bray > gray",
+            "Aim for at least 2 manipulation chains with 10 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "say",
+              "ray",
+              "pray",
+              "pay",
+              "may",
+              "lay",
+              "lays",
+              "plays",
+              "play",
+              "pay"
+            ],
+            [
+              "aid",
+              "paid",
+              "raid",
+              "rail",
+              "mail",
+              "sail",
+              "tail",
+              "trail",
+              "rail",
+              "raid"
+            ],
+            [
+              "raid",
+              "paid",
+              "maid",
+              "mail",
+              "pail",
+              "pain",
+              "pan",
+              "plan",
+              "plain",
+              "lain"
+            ],
+            [
+              "ray",
+              "tray",
+              "stray",
+              "spray",
+              "pray",
+              "ray",
+              "day",
+              "bay",
+              "bray",
+              "gray"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Teaching Activity: What’s My Job?",
+            "Required resources: cut up ‘What’s my Job’ statement cards – week 1 focus cards",
+            "Explain that in this game you are looking for pairs of statements that use the suffix -er.  Explain that one statement describes a job, and its buddy statement contains the job title. Write an example on the board to show them: e.g., I like to paint/I am a painter",
+            "Hand out the cards to the children. Take turns reading all the cards out, supporting the child to decode the words if necessary. Then get the students to pair up with their buddy statement. This can be done as the students are reading the cards out one by one, or after all the cards have been read out to the group.",
+            "Continue until the class has found all the matching pairs."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Reading and spelling: Use your chosen activity to explicitly link the skill building activities to a reading or writing activity.",
+            "Teaching Activity: Class Read Aloud",
+            "Use one of the decodable texts or a book from previous weeks, as a class reading activity. Use a data projector, TV screen or print out the story in a large print form. Check the website for PowerPoint versions of the decodable texts to use on a big screen.",
+            "Draw children’s attention to the words that include the target orthographic pattern/s.",
+            "Use phoneme segmenting and blending skills to practice decoding target words.",
+            "Draw attention to print concepts as appropriate.",
+            "Remember to help children integrate their phonological and morphological awareness skills with other text and meaning cues to help them read unfamiliar words.",
+            "Suggested reader: Rain is a Pain or Stay!",
+            "Books can be located on https://instructionalseries.tki.org.nz/Instructional-Series/Ready-to-Read-Phonics-Plus"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 4,
+      "title": "‘ai’ and ‘ay’",
+      "day": "DAY 4",
+      "teachingSummary": "This lesson revises the ‘ai’ and ‘ay’ phonemes/graphemes as in ‘rain’ and ‘stay’. You will introduce the temporal concept of ‘after’ during your reading of the quality children’s book. Complete the Morphological Awareness and Orthographic Patterns (focused on adding the -er suffix) with your class.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 4",
+            "Contextualise: Summarise the story as a whole. Place the story structure element word cards on the whiteboard (character, setting, etc…) and point to these words as you summarise the story. Remember to include the elaborated vocabulary in your story summary.",
+            "Unpack: Introduce temporal concept (relating to time): AFTER. Focus on the sequence of events in the story using questions. Prompt children for the order of events that require them to understand the word after. For example: In the story ‘The Witch in the Cherry Tree’ “what did David do after the witch leaped down on him? (David lunged at her with an umbrella), what did the witch do after David lunged at her?” (She fell over backwards). You might ask the children to create complete sentences for these questions to talk about the order of events in the story.",
+            "Teaching tip: Look for other teaching opportunities throughout the day to reinforce the concept of after.",
+            "Use the kīwaha/teaching phrase “kua mārama?” (understood?) throughout the lesson."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Revise this week’s target sounds: ‘ai’ and ‘ay’",
+            "“We have been looking at two different graphemes that make the long /a/ sounds: ‘ay’ like play and stay, and ‘ai’ like rain and main. Write some of the target words on the board and underline the ‘ay’ pattern (e.g., spray) and the ‘ai’ pattern (e.g., rain, main). Draw attention to the position of the ‘ai’ and ‘ay’ graphemes in the target words. E.g., “When we hear an /a/ sound as the final sound in word (like in ‘stay’) it will usually be made with ‘ay’. When we hear an /a/ sound in the middle of a word (like in ‘wait’) it will usually be made with ‘ai)."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Teaching Activity: Word Bingo Work with the whole class or a large group. Pass out the Taumata 4, week 1 bingo boards to small groups of children and ask them to help each other identify the words on their board as you segment them. Segment a word. Ask children to blend the word as a group. If the word is on their bingo board, they can put a counter on the square. Repeat with other words from bingo boards until you have a winner. Aim to segment and find 6-8 words before a group wins. E.g., “I am going to sound out a word and you are going to look for it on your bingo boards. Listen as I sound out the word: /p-ai-n/. What word did I sound out? (children say ‘pain’). If ‘pain’ is on your bingo board you can cover it with a counter”. Optional Extensions: Allow children to work in pairs or individually. Invite a child who needs practice at segmenting words to help you be the “bingo caller” and help the child segment the word for the class to guess the word. Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game. Teaching Activity: Word Chain On the board: Using the class whiteboard, complete a manipulation chain activity. Draw 3‐4 large squares to use as spaces to write the letter/s (grapheme) that represent each phoneme in the word. Write the grapheme in each square, modelling the phoneme as you write, and start a manipulation chain, changing one sound each time. Focus mostly on changes to the initial and final sounds in each word. Children should be writing the target words on their whiteboard as the teacher models the chain on the board. Ensure children write the new word before you demonstrate, so they don’t just copy what’s on the board. Write ‘sail’ on the board. “This says /s-ai-l/, say, let’s make it say ‘rail’. Which letter should I rub out? That’s right, we rub out the ‘s’ because the first sound changed. Let’s replace it with a ‘r’. Now it says ‘rail’. Let’s make it say ‘pail’.” Continue modelling sound changes on the class whiteboard as children write the word lists on their whiteboards, as necessary. Always explicitly draw attention to the letter, sound, and where the change in the word has happened. You may like to use a helper to rub out the letter and/or write new letters in, or run this as a teacher‐led activity. Use consistent language as you work through the chains. For example: This says grain, If this says grain, spell gain If this says gain, spell rain Example chains: Easier chains: bay > bray > ray > tray > trays > rays > says > say > sway > way grain > gain > rain > pain > paint > faint > saint > taint > taints > saints Harder chains: bay > pay > ray > say > stay > stray > tray > bray > bay > may wait > wail > tail > trail > rail > mail > nail > snail > snails > nails Aim for at least 2 manipulation chains with 10 sound changes in each chain."
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Play a game of ‘Guess Who’. Download the Guess Who game from Learn.",
+            "Resources>Teaching Resources>Taumata 4>Online Teaching Resources>Guess Who I Am",
+            "Display the ‘Guess Who I am’ slide downloaded from Learn. Hand out the occupation cards as listed below. Children take turns reading their card as a clue (e.g., I like to paint.). The rest of the class need to guess which image on the slide it matches. The teacher moves the image away and the class reads the sentence underneath (e.g., She is a painter.).",
+            "Use these ‘What’s My Job’ cards:",
+            "I like to paint",
+            "I like to farm crops",
+            "I like to clean",
+            "I like to surf",
+            "I like to teach",
+            "I like to read"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Reading and spelling: Use your chosen activity to explicitly link the skill building activities to a reading or writing activity.",
+            "Teaching Activity: Class Read Aloud",
+            "Use one of the decodable texts or a book from previous weeks, as a class reading activity. Use a data projector, TV screen or print out the story in a large print form. Check the website for PowerPoint versions of the decodable texts to use on a big screen.",
+            "Draw children’s attention to the words that include the target orthographic pattern/s.",
+            "Use phoneme segmenting and blending skills to practice decoding target words.",
+            "Draw attention to print concepts as appropriate.",
+            "Remember to help children integrate their phonological and morphological awareness skills with other text and meaning cues to help them read unfamiliar words.",
+            "Suggested reader: Rain is a Pain or Stay!",
+            "Books can be located on https://instructionalseries.tki.org.nz/Instructional-Series/Ready-to-Read-Phonics-Plus"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    }
+  ]
+}

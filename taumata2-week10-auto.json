@@ -1,0 +1,475 @@
+{
+  "taumataId": "taumata1",
+  "taumata": "Taumata 1",
+  "week": "2",
+  "weekLabel": "Week 2",
+  "weeklyOverview": {
+    "teachingSummary": "",
+    "resources": []
+  },
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "‘p’ ‘o’",
+      "day": "DAY 1",
+      "teachingSummary": "",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Oral Narrative and Vocabulary Development with Book",
+          "objective": "Learning about new words, developing listening and oral narrative skills.",
+          "teacherScript": [
+            "DAY 1",
+            "“Haere mai tamariki mā (come here children)”.",
+            "Read the story: Use written prompts in the book to introduce and elaborate new vocabulary words.",
+            "Recall the story: Ask children to share something they remember from the story with a friend. Support children with limited oral language skills by using the story book pictures as prompts. E.g., open a page of the story and ask “what can you see on this page?” Use language elicitation and feedback strategies to extend children’s language. In this context, the teaching phrase/kīwaha “ka pai! (well done!)” could be used to praise students’ ideas."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phonological Awareness (PA) Skill Building",
+          "objective": "Identifying sounds in words and matching phoneme with grapheme.",
+          "teacherScript": [
+            "Phoneme identity:  Reinforce target phonemes and graphemes, and support children to identify the first sound in target words.",
+            "Introduce Target Letter Sound",
+            "“This is the letter ‘p’ (letter name) and it makes a /p/ sound.” (holding up the p letter card)",
+            "“Watch me write the letter ‘p’.” (use lower case to begin with and write p on white board)",
+            "This is the letter p that makes the /p/ sound. Let’s say the sound together:  /p/ (use clear articulation, say /p/ – avoid adding a vowel such as puh- and encourage children to watch your mouth as you make the p sound).",
+            "Let’s listen to some words that start with /p/ pot, pet, pan, pen, pod. Use each word in a short sentence when pictures are first introduced to support children’s understanding of each word. E.g.,  Showing picture side of the card: “Pen- I use a pen to write.  Pen starts with /p/ - pen” (turn card over to show the word pen). “See the letter ‘p’ at the beginning of the word, this letter makes the /p/ sound. This word says pen”.",
+            "“Now let’s listen to some Māori words that start with the /p/ sound.” Repeat the same process with the 2 te reo Māori words, drawing attention to the first sound, /p/: pahi, pō.",
+            "“This is the letter ‘o’ that makes an /o/ sound (short vowel) (holding up the letter ‘o’ or writing it on the board). Let’s listen for this /o/ sound in the middle of the words: Pot: /p-o-t/; pod: /p-o-d/; Lets listen to more words with /o/ in the middle: dot: /d-o-t/; mop: /m-o-p/” (can use target picture with word on back for prompts).",
+            "Auditory discrimination activity: Put your thumbs up if the word has /o/ in the middle. Say the word slowly if required mop; pop, top, peep, Pete, pot (exaggerate long /e/ sound in peep and Pete to prompt as necessary).",
+            "Extension:  Invite children to segment and spell the target /p/ words on their personal whiteboards – Prompt for success and praise them for their skills. Ka pai!",
+            "Teaching Activity: Word Wizard",
+            "Generate words that start with /p/. You can do this as a class, or ask individual children for their own ideas. “Let’s think of words that start with /p/.” Leave the target /p/ picture cards on the board for prompts.",
+            "Aim for at least 6 words that start with the /p/ sound.",
+            "Segmenting and Blending:",
+            "Teaching Activity:  Individual Segmentation Boards",
+            "Invite children to sit in a circle so you can see their boards. Distribute a phoneme segmentation board and 5 counters to each child or pair of children. “Listen to the word I say. Pen, now show me the number of sounds with your counters.” The children drag a token down from the larger square onto their board to the smaller squares – saying each phoneme as they bring down the counter p-e-n. Once segmented, blend the sounds together to say the word. “/p-e-n/, pen.”",
+            "Teacher: “Ka pai! Yes, pen has 3 sounds”. Children then hold up their fingers to show the numbers of sounds in the word.",
+            "Easier words: /p/ and /t/ target words: Introduce a few 2 phoneme words for distractors, so the answer is either 2 or 3 phonemes: /p-o-t/; /p-e-t/; /t-ea/; /p-ie/; /p-a-n/; /t-a-p/; /t-o-p/; /t-ie/.",
+            "Extension generate words with 4 phonemes or blends as appropriate to learners’ abilities: plug /p-l-u-g/; tree /t-r-ee/; truck /t-r-u-ck/; trip /t-r-i- p/.",
+            "Aim for 6 items each, segmented and blended.",
+            "Choose one of the words you have segmented to write on the board using segmentation skills e.g., “I will write the word pot ‐ listen for the sounds as I write the word p‐o-t. This word says pot.” I cook my potatoes in a pot."
+          ]
+        },
+        {
+          "type": "segmenting",
+          "title": "Phonological Awareness (PA) Skill Building — Sound Practice",
+          "words": [
+            {
+              "word": "plug",
+              "phonemes": [
+                "p",
+                "l",
+                "u",
+                "g"
+              ]
+            },
+            {
+              "word": "tree",
+              "phonemes": [
+                "t",
+                "r",
+                "ee"
+              ]
+            },
+            {
+              "word": "truck",
+              "phonemes": [
+                "t",
+                "r",
+                "u",
+                "ck"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing",
+          "objective": "Transfer PA knowledge to a reading and spelling activity.",
+          "teacherScript": [
+            "Phoneme/grapheme line game.",
+            "Place the large letter cards ‘m’, ‘d’ and ‘p’ on the floor in a line (you could play game outside for more space) or place letter cards onto the white board if space limited).",
+            "Using the target words from week 1 as well as the new ‘p’ target words hand out the cards to the children. Ask the children to look at their picture and read the word on the back of their card to their friend. Then invite children individually or in pairs to jump/ hop/ run up to the letter card that their word starts with and place their word on the letter. Reinforce each response for the class.",
+            "Child:  Jumps up to the front and puts the picture/word pen onto the letter ‘p’.",
+            "Teacher: Ka pai! Yes, your word is pen, pen starts with /p/ and this is the letter that makes the /p/ sound.",
+            "Easier task: Grapheme matching. Give the child a letter block. “This is the letter ‘m’ that makes a /m/ sound. Can you put this letter on one that looks the same- pointing to the large letter cards at the front – Prompt as necessary for success and reinforce Ka pai! You found the letter m that makes a /m/ sound",
+            "Extension Invite children to have their turn first. Then ask them to stay up the front and be the record keeper and to “record” all the words that start with /p/ onto their personal whiteboards during the activity. Invite them to read the words back to you at the end of the game.",
+            "Link to writing: Introduce ‘p’ into your hand writing lesson."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "transfer skills to other literacy activities.",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "‘t’ ‘e’",
+      "day": "DAY 2",
+      "teachingSummary": "This lesson introduces the ‘t’ and short /e/ phoneme/grapheme as in ‘ted’. You will introduce te reo Māori kupu starting with the ‘t’ phoneme/grapheme. You will develop summarising skills and revise target vocabulary during the reading of your quality children’s book.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Oral Narrative and Vocabulary Development with Book",
+          "objective": "Learning about new words, developing listening and oral narrative skills.",
+          "teacherScript": [
+            "DAY 2",
+            "“Haere mai tamariki mā (come here children)”.",
+            "Summarise the story: Retell the story in summary form, using the pictures as prompts, be sure to include the pages with target vocabulary ‐ provide a definition of the word and use it in a sentence as per the post‐it note prompts.",
+            "Encourage children to help you retell the story. E.g., “This is a story about _______. Let’s remember what happened at the start of the story (summarise the beginning). Then what happened?” Use appropriate pages from the story as you summarise. Support children with limited oral language skills by using the story book pictures as prompts. E.g., open a page of the story and ask “what can we see on this page?” Encourage any verbal response and use language elicitation and feedback strategies to extend children’s language. In this context, the teaching phrase/kīwaha ka pai! (well done!) could be used to praise students’ ideas."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phonological Awareness (PA) Skill Building",
+          "objective": "Identifying sounds in words and matching phoneme with grapheme.",
+          "teacherScript": [
+            "Phoneme identity: Reinforce target phonemes and graphemes, and support children to identify the first sound in target words.",
+            "Introduce Target Letter Sound",
+            "“This is the letter ‘t’ (letter name) and it makes a /t/ sound.” (holding up the t letter card)",
+            "“Watch me write the letter ‘t’.” (use lower case to begin with and write t on white board)",
+            "“This is the letter ‘t’ that makes the /t/ sound. Let’s say the sound together: /t/” (use clear articulation, Say /t/ – avoid adding a vowel such as ti or tuh- and encourage children to watch your mouth as you make the t sound).",
+            "“Let’s listen to some words that start with /t/” tap, top, ten, ted, tag. Use each word in a short sentence when pictures are first introduced to support children’s understanding of each word. E.g., showing picture side of the card: “tap- I tap the drum with my stick. Tap starts with /t/ - tap (turn card over to show the word tap). “See the letter ‘t’ at the beginning of the word, this letter makes the /t/ sound. This word says tap.” Work through the other target words (top, ten, ted, tag) using this explicit teaching strategy.",
+            "“Now let’s listen to a Māori word that starts with the /t/ sound.” Repeat the same process with the te reo Māori word, drawing attention to the first sound, /t/: tuna.",
+            "“This is the letter /e/ that makes an /e/ sound (short vowel e sound - hold up the letter e or write e on the board). Let’s listen for this sound in the middle of the words: ten /t-e-n/, ted /t-e-d/. Let’s listen to more words with /e/ in the middle: pen /p-e-n/, den /d-e-n/.” (Use picture cards as a prompt as necessary)",
+            "Auditory discrimination activity: “Put your thumbs up if the word has /e/ in the middle and thumbs down if it doesn’t.” Say the word slowly if required ten; pen, den, tooth, moon, ted. Exaggerate long /oo/ sound in distractor words to support success.",
+            "Extension: Invite children to segment and spell the target /t/ words on their personal whiteboards – Prompt for success and praise them for their skills. Ka pai!",
+            "Teaching Activity: Sound Sort",
+            "Use /t/ words from picture cards as target words, and /p/ words as distractors.",
+            "Pick out the picture. Place picture cards inside a “special” container (e. g., a kete or bag, or an object related to the story e.g., a ‘honey jar’). Hold the container up so the child can’t see the cards inside the container and ask a child to pull out a word. Ask the child to say the name of the picture and the class help to identify if the word starts with the target sound. “Does pen start with /t/? No! It starts with /p/. Does tap start with /t/? Yes! Let’s check.” (Turn the card over and draw attention to the ‘t’ at the beginning of the word ten). Continue until all cards are used up. Then, put the words that start with /t/ under the letter ‘t’ on the whiteboard, and read together ‐ pointing to the letter ‘t’, and emphasising the /t/ sound at the start of the word.",
+            "Aim to sort at least 6 words that start with the /t/ and /p/ sound.",
+            "Segmenting and Blending: Encourage children to segment and blend words.",
+            "Teaching Activity: Leaves",
+            "Hide /t/ and /p/ picture cards with /e/ and /o/ vowels under the leaves (top ten ted pot pod pen). Have children choose a leaf, find the picture card underneath and segment the word out for a peer or the class to guess. Model on the class segmentation board to provide extra support. For children who find this challenging, encourage them to identify the first sound in the word they find and then help them sound out the word.",
+            "Place /t/ words under the letter ‘t’ and /p/ words under the letter ‘p’ at the end of the game. Then read the words together modelling word decoding strategies: /t - o- p/ top; /t- e- n/ ten; /t- e- d/ ted; /p-o-t/ pot; /p-o-d/ pod; /p-e-n/ pen.",
+            "Write some 2 and 4 phoneme words (with sketch drawing) on blank card to ensure children are segmenting 2, 3 and 4 phoneme words e.g., tie  /t- ie/, plug  /p-l-u–g/, pens /p-e-n-s/, pots  /p-o- t- s/.",
+            "Aim for 6 items to be segmented, blended and then read together.",
+            "Phoneme manipulation: Support children to add, move and manipulate phonemes in with grapheme blocks.",
+            "Teaching Activity: Word Chain",
+            "Use the white board: Using the class whiteboard, complete a manipulation chain activity.",
+            "Have the following grapheme blocks ready to show the children or write these letters on the white board: t p m d o",
+            "Draw 3‐4 large squares to use as spaces to write the letter/s (grapheme) that represent each phoneme in the word. Write the grapheme in each square, modelling the phoneme as you write, and start a manipulation chain, changing one letter each time. (Alternatively, you could use the grapheme blocks and stick magnets on the back. Then manipulate the grapheme blocks on the white board). Focus mostly on changes to the initial sound in each word in these early lessons.",
+            "Write ‘pot’ on the board in large squares, one letter per square. “",
+            "“This says ‘pot’, let’s make it say ‘dot’. Which letter should I rub out?”",
+            "“That’s right, we rub out the ‘p’ because the first sound changed. Let’s replace it with a ‘d’. This is the letter ‘d’- where will I write this letter? Yes, I will write it in the first box. Now it says ‘dot’. If this says dot, let’s make it say ‘Mot’.” (Mot is the name of a cat- accept upper or lower case ‘m’)",
+            "Scaffold this task so children experience success. E.g., give a child a letter block and ask the child to help you write the letter or put the letter block in the first square. “This is the letter ‘d’.  I want to change pot to dot where will I put the /d/?” Emphasise the first position in the word with your finger to help the child succeed.",
+            "Start a new chain with p t o d m phonemes and graphemes",
+            "Focus on manipulating the initial and final consonants",
+            "This word says top, make it say pop.",
+            "If this says pop, make it say pot.",
+            "If this says pot, make it say dot",
+            "If this says dot, make it say mot.",
+            "If this says mot, make it say mop",
+            "Teaching tip: Use clear articulation and encourage children to watch your mouth as you make each word. Keep your language consistent for each turn.",
+            "Correct error in positive way: child changes dot to pot instead of changing dot to Mot",
+            "“Good try you heard the first sound change” (reinforce attempt)",
+            "“Let’s go back to what we had” (restart the change to avoid confusion) – rub out the ‘p’ and go back to dot.",
+            "“This says dot and I want Mot.” – emphasise the /m/ and show the child the ‘m’ grapheme block or letter on the board. Support the child to change the ‘d’ to the ‘m’.",
+            "“Great work and now it says----Mot.” (reinforce correction).",
+            "“If that says mot make it say mop.” (continue with the next change)",
+            "Repeat chains with these group of words pot mot dot; top mop Mot until the children are getting the idea of the activity.",
+            "Extension: children complete the chains individually, using personal whiteboards."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phonological Awareness (PA) Skill Building — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "pop",
+              "pot",
+              "dot",
+              "mot",
+              "mop"
+            ]
+          ]
+        },
+        {
+          "type": "segmenting",
+          "title": "Phonological Awareness (PA) Skill Building — Sound Practice",
+          "words": [
+            {
+              "word": "ten",
+              "phonemes": [
+                "t",
+                "e",
+                "n"
+              ]
+            },
+            {
+              "word": "ted",
+              "phonemes": [
+                "t",
+                "e",
+                "d"
+              ]
+            },
+            {
+              "word": "pen",
+              "phonemes": [
+                "p",
+                "e",
+                "n"
+              ]
+            },
+            {
+              "word": "den",
+              "phonemes": [
+                "d",
+                "e",
+                "n"
+              ]
+            },
+            {
+              "word": "pens",
+              "phonemes": [
+                "p",
+                "e",
+                "n",
+                "s"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing",
+          "objective": "Transfer PA knowledge to a reading and spelling activity.",
+          "teacherScript": [
+            "Teaching Activity: Find the Target Word Level 1: Include both ‘t’ and ‘p’ words as targets.",
+            "Select two target words (e.g. ten, pod) and place on the white board well apart from each other. Read the two words to the children then ask the children to shut their eyes while you shuffle the cards around on the board. Ask the children to open their eyes and then point to the word you say. “Which word says ten?” Reinforce how you know the word says ten “Yes, this word says ten. I hear /t/ at the start of ten and this letter makes the /t/ sound – pointing to the first letter in the word.",
+            "Re-shuffle the words while the children shut their eyes",
+            "“Which word says pod? Ka pai! this word says pod. I hear a /p/ sound at the start of pod and this letter makes the /p /sound.” Pointing to the first letter in the word.",
+            "To make this easier, select visually distinct words, e.g., ted and pan.",
+            "To make this harder, select visually similar words, e.g., ten, ted; or pot pod.",
+            "Aim for at least 6 turns (remember to include some of the te reo Māori target ‘p’ and ‘t’ words drawing attention to the first /t/ or /p/ sound).",
+            "Link to writing: Practice writing the letter ‘t’ in your handwriting lesson."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "transfer skills to other literacy activities.",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 3,
+      "title": "‘p’, ‘t’, ‘e’ ‘o’",
+      "day": "DAY 3",
+      "teachingSummary": "This lesson revises the phonemes/graphemes ‘p’, ‘t’, ‘e’ and ‘o’ (short /o/ and /e/ vowels). You will revise te reo Māori kupu starting with the ‘p’ and ‘t’ phonemes/graphemes. You will develop recall skills and revise target vocabulary during the reading of your quality children’s book.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Oral Narrative and Vocabulary Development with Book",
+          "objective": "Learning about new words, developing listening and oral narrative skills.",
+          "teacherScript": [
+            "DAY 3",
+            "“Haere mai tamariki mā (come here children).”",
+            "Read the story: Use written prompts in the book to elaborate new vocabulary words.",
+            "Recall the story: Ask children to share something they remember from the story with a friend. Support children with limited oral language skills by using the story book pictures as prompts. E.g., open a page of the story and ask “what can we see on this page?” Encourage any verbal response and use language elicitation and feedback strategies to extend children’s language. Consider the teaching phrase/kīwaha ka pai! (well done!) to praise students’ ideas."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phonological Awareness (PA) Skill Building",
+          "objective": "Identifying sounds in words and matching phoneme with grapheme.",
+          "teacherScript": [
+            "Phoneme identity: Teach target phonemes and graphemes, and support children to identify the first sound in target words.",
+            "Revise Target Sounds",
+            "“Let’s listen to words that start with /p/.” (holding up the large letter card p). Quickly work through all the ‘p’ target words (remember to include the te reo Māori kupu) saying each word as you hold up the picture card and then show the word on the other side of the card.",
+            "“Now let’s listen to words that start with /t/.” (holding up the large letter card t). Quickly work through all the ‘t’ target words saying each word as you hold up the picture card and then show the word on the other side of the card.",
+            "Explicitly draw children’s attention to the target sound in the word as you work through the target cards e.g., “Top starts with /t/ ‐ see the letter ‘t’ at the beginning of the word, this letter makes the /t/ sound”. Listen again for the /t/ at the start of top”.",
+            "Revise the phonemes/ grapheme for short vowel sounds /e/ and /o/.",
+            "Auditory discrimination game (articulate words clearly, exaggerate long vowel in distractor words and encourage children to watch your mouth):",
+            "Thumbs up if hear the /e/ sound in the middle of the word: ten pen pet moon boot ted",
+            "Thumbs up if you hear the /o/ sound in the middle: meet, mop, top, pot, Pete",
+            "Teaching Activity: Word Wizard- sound hunt",
+            "Invite children to go in pairs on a ‘sound hunt’ around the room, looking for objects/ toys or pictures that you have left out that start with /p/ - put up the /p/ target pictures on a wall as well as putting out other toys/objects that start with /p/ (pen, paper, pencil, pig, purple card, pin, plug, pan, pea, plane, plate, popcorn etc). Also leave out the readers that are aligned to /p/ e.g., pop in the pot. Place all the objects the children find on the table beside the large letter card ‘p’.",
+            "Talk about all the objects/pictures the children found bringing attention to the initial /p/ in words.",
+            "Phoneme manipulation: Support children to add, move and manipulate phonemes in with grapheme blocks.",
+            "Use the white board: Using the class whiteboard, complete a manipulation chain activity.",
+            "Have the following grapheme blocks ready to show the children or write these letters on the white board: t p m d o e",
+            "Write ‘top’ on the board in large squares, one letter per square.",
+            "“This says ‘top’, let’s make it say ‘pop’. Which letter should I rub out?”",
+            "“That’s right, we rub out the ‘t’ because the first sound changed. Let’s replace it with a ‘p’. This is the letter ‘p’- where will I write this letter? Yes, I will write it in the first box. Now it says ‘pop’. If this says pop, make it say ‘mop.”",
+            "If this says mop, make it say mot",
+            "If this says mot, make it say dot",
+            "If this says dot, make it say pot",
+            "If this says pot make it say pet",
+            "If this says pet make it say met",
+            "If this says met make it say med (first syllable in medicine)",
+            "If this says med make it say ted",
+            "Scaffold this task so children experience success. Increase difficulty level by adding in other graphemes if children can complete this task easily.",
+            "Teaching tip: Use clear articulation and encourage children to watch your mouth as you make each word. Keep your language consistent for each turn.",
+            "Correct error in positive way: child changes mop to top instead of changing mop to mot",
+            "“Good try you heard a sound change.” (reinforce attempt)",
+            "“Let’s go back to what we had.” (restart the change to avoid confusion- rub out the ‘t’ and go back to mop).",
+            "“This says mop and I want mot.” (segment as necessary m- o p and I want m- o t emphasise the final /t/ sound and point with your finger)",
+            "“Ka pai! And now it says----mot.” (reinforce correction).",
+            "Extension:  Invite children to complete the chains individually using personal whiteboards",
+            "Aim for at least 6 sound changes."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phonological Awareness (PA) Skill Building — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "mop",
+              "mot",
+              "dot",
+              "pot",
+              "pet",
+              "met",
+              "med",
+              "ted"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing",
+          "objective": "Transfer PA knowledge to a reading and spelling activity.",
+          "teacherScript": [
+            "Reading and spelling game: Use your chosen activity to explicitly link the skill building activities (identifying phonemes, blending and segmenting words) to a reading or writing activity.",
+            "GAME",
+            "Class/large group level ‐ Bingo: Pass out the Week 2 bingo boards (pictures with words written underneath) to individual children or pairs and ask them to help each other identify the words on their board as you read them out. Call out a word, ask children to segment the word, blend the word together and then look to see if the word is on their bingo board and cross it out. Repeat with other words from bingo boards until you have a winner. Aim to segment and find 6 words before a group wins."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "transfer skills to other literacy activities.",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan.",
+            "Class read together (optional)",
+            "Introduce lower- and upper-case letters ‘p’ and ‘t’ using the large letter cards and placing the cards together on the white board and bring children’s attention to these graphemes in a decodable text during a class read together on the TV screen",
+            "“Both of these letters make the /t/ sound T t. We use this ‘T’ when it’s the name of something or someone or at the start of a sentence.",
+            "Both of these letters make the /p/ sound P p. We use this ‘P’ when it’s the name of something or someone or at the start of a sentence. Let’s find some of these letters in our reading book today”",
+            "Use one of the decodable texts with ‘p’ and ‘t’ words, e.g., Pam’s Top or Hemi’s Pot as a class reading activity. Use a TV screen or print out the story in a large print form. Draw children’s attention to the words that start with the ‘p’ and ‘t’. Bring attention to when it is an uppercase ‘P’ or ‘T’."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 4,
+      "title": "‘p’ ‘t’ ‘e’ ‘o’",
+      "day": "DAY 4",
+      "teachingSummary": "This lesson revises the phonemes/graphemes ‘p’, ‘t’, ‘e’ and ‘o’ (short /o/ and /e/ vowels). You will revise te reo Māori kupu starting with the ‘p’ and ‘t’ phonemes/graphemes. You will develop summarising skills and revise target vocabulary during the reading of your quality children’s book.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Oral Narrative and Vocabulary Development with Book",
+          "objective": "Learning about new words, developing listening and oral narrative skills.",
+          "teacherScript": [
+            "DAY 4",
+            "“Haere mai tamariki mā (come here children)”.",
+            "Summarise the story: Retell the story in summary form, using the pictures as prompts, be sure to include the pages with target vocabulary ‐ provide a definition of the word and use it in a sentence as per the post‐it note prompts.",
+            "Encourage children to help you retell the story. E.g., “This is a story about _______. Let’s remember what happened at the start of the story (summarise the beginning). Then what happened?” Use appropriate pages from the story as you summarise. Support children with limited oral language skills by using the story book pictures as prompts. E.g., open a page of the story and ask “what can we see on this page?” Encourage any verbal response."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phonological Awareness (PA) Skill Building",
+          "objective": "Identifying sounds in words and matching phoneme with grapheme.",
+          "teacherScript": [
+            "Phoneme identity:",
+            "Revise target ‘t’ words",
+            "“Let’s listen to words that start with ‘t’ (holding up the large letter card t). Quickly work through all the ‘t’ target words saying each word as you hold up the picture card and then show the word on the other side of the card.",
+            "“Let’s listen to words that start with ‘p’ (holding up the large letter card p). Quickly work through all the ‘p’ target words saying each word as you hold up the picture card and then show the word on the other side of the card.",
+            "Class Snap",
+            "Display the letter ‘t’ on the board, explain to the class that you are going to say some words from the cards (English words and Māori words where appropriate). When they hear a word that starts with the /t/ they should clap their hands, (put their hand up, or point to the large letter card whatever you prefer). Hold the cards close so the children can’t see (Include some ‘m’ cards from lesson 1). Say the words clearly and slowly.",
+            "“men, pot, map, ted.” (children clap on ted)",
+            "“Ka pai ted starts with /t/” – show the children the picture of ted. Turn the card over to highlight the initial ‘t’ and then place the word ted on board under the letter ‘t’",
+            "Continue game.",
+            "“mop pen mat pod ten” (children clap on ten)",
+            "Correct errors with cards as prompts If children clap on the wrong word- show the children the word and work out together what sound the word starts with e.g., someone claps on pot – “Let’s look at the word pot. Good try there is a /t/ sound at the end, but we want words that start with /t/ pot starts with /p/.”",
+            "Segmenting and Blending:",
+            "Teaching Activity Old MacDonald Song",
+            "Sing the song ‘Old MacDonald had a farm’ once through. Then, sing it again, and use a segmentation board to segment and blend easy, familiar words such as ‘dog’. E.g., Sing (or ask the children to sing) “Old MacDonald had a farm, eieio, and on his farm he had a /d-o-g/”. Verbally segment the sounds /d-o-g/. Count with your fingers, or use a token, to represent each sound in the word. Once segmented, blend the sounds together to read the word /d-o-g/. “What animal did Old MacDonald have? Children blend /d-o-g/ together to answer “a dog!”",
+            "/Sh- ee- p/, /ch- i- ck/, /g- oa- t/, /h- or- se/, /h-e-n/",
+            "Sound manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "On the board: Using the class whiteboard, complete a manipulation chain activity.",
+            "Put out the following letter blocks or write the letters on the white board for prompting children’s responses:  m d t p e o n.",
+            "Revise these graphemes and phonemes as necessary (note n has not been explicitly taught yet but just tell the children the letter name and sound for this activity “This letter block is ‘n’ it makes an /n/ sound.”)",
+            "Write ‘pet’ on the board in large squares, one letter per square. “This says ‘pet’”",
+            "Draw attention to the /e/ vowel. E.g., “This letter is ‘e’, in the word ‘pet’ it makes a short sound like this /e/. Listen to hear the short /e/ sound in the word ‘pet’” Sound out the word ‘m-e-t’. “We are going to look at some words with a short /e/ sound”.",
+            "“If this says pet, let’s make it say ‘met’. Which letter should I rub out?”",
+            "“That’s right, we rub out the ‘p’ because the first sound changed. Let’s replace it with an ‘m’. Now it says ‘met’.",
+            "Continue down the chain",
+            "If this says met, make it say med (first syllable in medicine)",
+            "If this says med, make it say ted",
+            "If this says ted, make it say ten (support children with /n/ as necessary)",
+            "If this says ten, make it say pen",
+            "If this says pen, make it say den",
+            "If this says den, make it say don (support children make a vowel change)",
+            "If this says don, make it say dot",
+            "If this says dot, make it say pot",
+            "If this says pot make it say mot",
+            "If this says mot make it say met",
+            "Aim for at 8 sound changes.",
+            "Prompt as necessary to ensure each child succeeds.",
+            "Easier task: “This says pet, let’s make it say met (give a child the m letter block) – We want met, can you give me the letter ‘m’ that makes a /m/ sound and put it on the board (pointing to the first position in the word). Ka pai! We will rub out the p and I’ll write this letter m- it now says m-e-t = met” (prompt child to sound out the word with you).",
+            "Extension activity: Invite children to complete the chains individually, using personal whiteboards, help them segment the word as they write the letters."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phonological Awareness (PA) Skill Building — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "met",
+              "med",
+              "ted",
+              "ten",
+              "pen",
+              "den",
+              "don",
+              "dot",
+              "pot",
+              "mot",
+              "met"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing",
+          "objective": "Transfer PA knowledge to a reading and spelling activity.",
+          "teacherScript": [
+            "Reading and spelling game: Use your chosen activity to explicitly link the skill building activities to a reading or writing activity.",
+            "GAME",
+            "Class/large group level ‐ Bingo: Pass out the Week 2 bingo boards (pictures with words written underneath) to small groups of children and ask them to help each other identify the words on their board as you read them out. Call out a word, ask children to segment the word, blend the word together and then look to see if the word is on their bingo board and cross it out. Repeat with other words from bingo boards until you have a winning group. Aim to segment and find 6 words before a group wins."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities.",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan.",
+            "Class read together",
+            "Consider adding in a Class read together activity using one of the decodable texts from the small group reading instruction that has ‘p’ and ‘t’ words. Revise lower- and upper-case letters ‘p’ and ‘t’ using the large letter cards and placing the cards together on the white board.",
+            "Use a TV screen or print out the story in a large print form. Draw children’s attention to the words that start with the ‘p’ and ‘t’. Bring attention to when it is an uppercase P or T"
+          ]
+        }
+      ]
+    }
+  ]
+}

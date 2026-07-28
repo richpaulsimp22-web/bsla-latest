@@ -1,0 +1,521 @@
+{
+  "taumataId": "taumata4",
+  "taumata": "Taumata 4",
+  "week": "8",
+  "weekLabel": "Week 8",
+  "weeklyOverview": {
+    "teachingSummary": "This week introduces the phonemes/graphemes ‘ow’ and ‘ou’ as in ‘follow’ and ‘found’. The activities focus on grapheme knowledge, phoneme manipulation, and the morphological pattern ‘-ing’ (indicating tense). In the oral narrative section, the story elements are revised and children are introduced to a range of strategies to help them remember new vocabulary.",
+    "resources": [
+      "story structure element cards",
+      "suffix cards (‘-ing’)",
+      "Phoneme Segmentation teacher copy",
+      "Pin the Tūī on the Harakeke resources",
+      "Segmentation Boards",
+      "Taumata 4, Week 5 Bingo boards",
+      "Taumata 4, Week 8 Sentences PowerPoint",
+      "Taumata 4, Week 6 Memory Game",
+      "Taumata 4, Week 8 Crossword",
+      "A long ribbon or chalk and concrete",
+      "Objects to represent ‘ou’ and ‘ow’ (e.g. a bell that makes ‘sound’, a flower that ‘grows’)",
+      "Suggested readers: Phonics Plus: Photo Time; Fun Facts: Cellphones"
+    ]
+  },
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "‘ow’",
+      "day": "DAY 1",
+      "teachingSummary": "This lesson introduces the ‘ow’ phoneme/grapheme as in ‘follow’. The story structure elements are revised.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 1",
+            "Contextualise: Read the story. Use vocabulary elaboration for the book’s target vocabulary as prompted.",
+            "Unpack: Ask additional comprehension questions (literal and inferential). See example comprehension questions for selected books here.",
+            "Reconstruct: Invite children to retell the story to a friend. Encourage them to use interesting vocabulary in their story retell"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Introduce the new grapheme ‘ow’. Write some words containing ‘ow’ and demonstrate sounding them out, drawing attention to the /O/ sound.",
+            "“Today’s sound has two letters that make only one sound” (you could tell the children we call this a digraph). “Today we are looking at the letters ‘o’ and ‘w’ which together make the sound long /O/. Let’s read some words that have the long /O/ sound made by ‘ow’.” Write target words on the board and read through, drawing attention to the ‘ow’ digraph.",
+            "select 5 Target words: follow, below, row, slow, grow",
+            "Use the words in a sentence to reinforce their meaning.",
+            "Follow. I am going to follow the lines of the maze.",
+            "Below. The fish were swimming below our boat.",
+            "Row. Can you help me row the boat to shore?",
+            "Slow. Growing flowers is a slow process.",
+            "Grow. How tall do you think I will grow?",
+            "Game activity: Memory pairs with MUBs",
+            "Word List: follow, below, flow, row, low, slow, grow, own",
+            "Write each word on two MUBs and place the MUBs face down on the floor so the word is not showing.  Children sit in a circle and take turns at coming into the circle to turn over two boards and read the words. If the two words are the same they keep the boards. If they are not the same they turn them back over and the next child has a turn.",
+            "Extension: Write sentences using a target words.",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "complete a manipulation chain activity.",
+            "Use consistent language as you work through the chains.",
+            "For example:",
+            "This says low,",
+            "If this says low, spell sow",
+            "If this says sow, spell row",
+            "Example chains:",
+            "Vowel Prompt: ow, ee",
+            "low > row > grow > glow > glee > flee > flow > slow",
+            "Vowel prompt: ea, oa",
+            "bread > tread > read > road > toad > load > lead > read > dread",
+            "Aim for at least 2 manipulation chains with 6 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "low",
+              "row",
+              "grow",
+              "glow",
+              "glee",
+              "flee",
+              "flow",
+              "slow"
+            ],
+            [
+              "bread",
+              "tread",
+              "read",
+              "road",
+              "toad",
+              "load",
+              "lead",
+              "read",
+              "dread"
+            ]
+          ]
+        },
+        {
+          "type": "word-reveal",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Target Words",
+          "words": [
+            "follow",
+            "below",
+            "row",
+            "slow",
+            "grow"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Word List: follow, flow, row, slow, grow, + ‘-ing’",
+            "Support children to identify the morphemes (i.e., suffixes) within different words (e.g. following = follow + ing).  Remind children that a suffix is a group of letters at the end of the word that makes a new word.",
+            "Use MUBs with the base words above and ing to make the new words.",
+            "Invite children to create sentences with one of the target words (eg following). Select one of their sentences to write on the board and read together"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing: Class Read Aloud",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Reading and spelling: Use your chosen activity to explicitly link the skill building activities to a reading or writing activity.",
+            "Teaching Activity: Class Read Aloud",
+            "Use one of the decodable texts or a book from previous weeks, as a class reading activity. Use a data projector, TV screen or print out the story in a large print form. Check the website for PowerPoint versions of the decodable texts to use on a big screen.",
+            "Draw children’s attention to the words that include the target orthographic pattern/s.",
+            "Use phoneme segmenting and blending skills to practise decoding target words.",
+            "Draw attention to print concepts as appropriate.",
+            "Remember to help children integrate their phonological and morphological awareness skills with other text and meaning cues to help them read unfamiliar words.",
+            "Suggested reader: Follow Me",
+            "See here for digital version to share on big screen.",
+            "Books can be located on https://instructionalseries.tki.org.nz/Instructional-Series/Ready-to-Read-Phonics-Plus"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "‘ou’",
+      "day": "DAY 2",
+      "teachingSummary": "This lesson introduces phoneme/grapheme ‘ou’ as in ‘count’. Children are introduced to a range of strategies to help them remember a single vocabulary word from this week’s picture book. Follow the instructions to contextualise, unpack and reconstruct your story before and after the reading. Complete the morphological awareness and orthographic patterns teaching, focused on applying word-sound knowledge to reading, writing, and spelling.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 2",
+            "Vocabulary deep dive – target word 1. Select one target word from the shared book for the week to complete a vocabulary deep dive. Choose a word that either contains a morpheme or has two or more syllables.  Teach the word using the following strategies.  The word used here is ‘abandoned’ from  Too Much Stuff."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Introduce the new grapheme ‘ou’. Write some words containing ‘ou’ and demonstrate sounding them out, drawing attention to the /ou/ sound.",
+            "“Today’s sound has two letters that make only one sound” (you could tell the children we call this a digraph). “Today we are looking at the letters ‘o’ and ‘u’ which together make the sound long /ou/. Let’s read some words that have the long /ou/ sound made by ‘ou’.” Write target words on the board and read through, drawing attention to the ‘ou’ digraph.",
+            "Select 5 Target words: counts, around, outside, sound, ground",
+            "Use the words in a sentence to reinforce their meaning.",
+            "Counts. She counts the muffins in the pan.",
+            "Around. We ran around the playground.",
+            "Outside. It is raining outside.",
+            "Sound. What was that loud sound?",
+            "Ground. The ground was soft and dusty.",
+            "Word sort",
+            "Sort words on MUBs into ou or ow",
+            "Write the following words on MUBs- Let children help you spell the words. Sound out the words as you write them to demonstrate phoneme segmentation skills",
+            "follow, below, flow, slow, grow,",
+            "counts, around, outside, sound, ground",
+            "Activity: Centre line game:  place ow words on one side of the floor and ou words on the other side",
+            "Children select a MUB, read the word and place on the correct side of the floor under ow or ou",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "Use consistent language as you work through the chains.",
+            "For example:",
+            "This says ouch,",
+            "If this says ouch, spell out",
+            "If this says out, spell shout",
+            "Example chains:",
+            "Vowel prompt: ou, oo",
+            "ouch > out > shout > shoot > toot > boot > bout > about",
+            "Vowel prompt: ou, a",
+            "ground > round > sound > sand > hand > band > bound > found > fond",
+            "Aim for at least 2 manipulation chains with 6 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "ouch",
+              "out",
+              "shout",
+              "shoot",
+              "toot",
+              "boot",
+              "bout",
+              "about"
+            ],
+            [
+              "ground",
+              "round",
+              "sound",
+              "sand",
+              "hand",
+              "band",
+              "bound",
+              "found",
+              "fond"
+            ]
+          ]
+        },
+        {
+          "type": "word-reveal",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Target Words",
+          "words": [
+            "counts",
+            "around",
+            "outside",
+            "sound",
+            "ground",
+            "follow",
+            "below",
+            "flow",
+            "slow",
+            "grow"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Teaching Activity: Crossword",
+            "Download the crossword for Taumata 4, Week 6 or create a simple crossword in which the answers are words with ‘ou’ sounds. Read (or support the children to read) the clues and ask them to tell you the word. Write the word (or support children to write the word) into the crossword on the whiteboard (example below). Use phoneme segmentation skills as you sound out the word when writing into the crossword squares. After sufficient modelling, children could do this as individuals or in pairs.",
+            "Clues and answers:"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing: Class Read Aloud",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Reading and spelling: Use your chosen activity to explicitly link the skill building activities to a reading or writing activity.",
+            "Teaching Activity: Class Read Aloud",
+            "Use one of the decodable texts or a book from previous weeks, as a class reading activity. Use a data projector, TV screen or print out the story in a large print form. Check the website for PowerPoint versions of the decodable texts to use on a big screen.",
+            "Draw children’s attention to the words that include the target orthographic pattern/s.",
+            "Use phoneme segmenting and blending skills to practise decoding target words.",
+            "Draw attention to print concepts as appropriate.",
+            "Remember to help children integrate their phonological and morphological awareness skills with other text and meaning cues to help them read unfamiliar words.",
+            "Suggested reader: Hide and Seek",
+            "See here for digital version to share on big screen.",
+            "Books can be located on https://instructionalseries.tki.org.nz/Instructional-Series/Ready-to-Read-Phonics-Plus"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 3,
+      "title": "‘ow’ and ‘ou’",
+      "day": "DAY 3",
+      "teachingSummary": "This lesson revises the phonemes/graphemes ‘ow’ and ‘ou’ as in ‘below’ and ‘shouts’. The story structure elements are revised. Follow the instructions to contextualise, unpack and reconstruct your story before and after the reading. Complete the morphological awareness and orthographic patterns teaching, focused on the suffix ‘-ing’.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 3",
+            "Conceptualise: Read the story. Use vocabulary elaboration for the book’s target vocabulary as prompted.",
+            "Unpack: Revise the vocabulary. Ask some additional comprehension questions (literal and inferential). See example comprehension questions for selected books here."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Revise this week’s target sounds: ‘ow’ and ‘ou’.",
+            "We have been looking at two different graphemes that make the long /O/ and /ou/ sounds: /ou/ like ‘count’ and ‘shout’ and /ow/ like ‘follow’ and ‘grow’. Write some of the target words on the board and underline the ‘ow’ pattern (e.g., slow, own) and the ‘ou’ pattern (e.g., counts, around).",
+            "Teaching Activity: Centre Line Listening game",
+            "Revise centre line game from yesterday but this time use as a listening game activity",
+            "Draw a line down the middle of the classroom and display two different large graphemes (‘ow’ and ‘ou’), one on each side of the line. Have children stand in the middle and listen carefully as you read out the target words. The children move (e.g., hop, jump) to the side of the room that starts with the target sound. Write the word on the board after you have read it, making a list of ‘ow’ and ‘ou’ words.",
+            "Word List: follow, below, flow, row, slow, counts, around, outside, sound, crouched",
+            "Teaching Activity: Word Bingo",
+            "Work with the whole class or a large group. Pass out the Taumata 4, Week 5 bingo boards to small groups of children and ask them to help each other read the words on their board. Invite one child to be the caller. Write one of the words from the bingo boards onto a MUB without the children seeing you write the word) for the caller to read out.  If the word is on their bingo board, they can put a counter on the square. Repeat with other words from bingo boards until you have a winner. Aim to find 6-8 words before a group wins.",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "Use consistent language as you work through the chains.",
+            "For example:",
+            "This says ouch,",
+            "If this says ouch, spell out",
+            "If this says out, spell shout",
+            "Example chains:",
+            "Vowel prompts: ou, ee, or",
+            "ouch > out > shout > sheet > feet > fort > port > sport > spout > pout > out",
+            "low > sow > row > grow > glow > glee > flee > slee > slow > flow",
+            "Vowel prompts: ow, ou, o, a",
+            "clown > clout > lout > clout > cloud > clod > clad > glad",
+            "Aim for at least 2 manipulation chains with 6 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "ouch",
+              "out",
+              "shout",
+              "sheet",
+              "feet",
+              "fort",
+              "port",
+              "sport",
+              "spout",
+              "pout",
+              "out"
+            ],
+            [
+              "low",
+              "sow",
+              "row",
+              "grow",
+              "glow",
+              "glee",
+              "flee",
+              "slee",
+              "slow",
+              "flow"
+            ],
+            [
+              "clown",
+              "clout",
+              "lout",
+              "clout",
+              "cloud",
+              "clod",
+              "clad",
+              "glad"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns And Link to reading and writing",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Teaching Activity: Sentence Reading",
+            "Practise reading sentences aloud to encourage transfer of morphological and orthographic knowledge to reading.",
+            "Begin by revising the ‘-ing’ suffix. Explain: “’-ing’ is a suffix that can be added to the end of a verb word. It changes the tense of the word to mean it is happening now or is continuously happening. This is called the ‘present tense’ because we are talking about what is happening now. For example: ‘I am growing’. ‘He is growing.” Remind children that a suffix is a group of letters at the end of the word that makes a new word.",
+            "Write the sentences on the board or type and display (from LEARN) on a big screen. As a class, read the sentences together, decoding through unknown words and re-reading a few times to build accuracy and fluency. Point out the target phonemes/graphemes and relevant spelling patterns.",
+            "The fish are following each other down the stream.",
+            "We are rowing the boat down the river.",
+            "The car is slowing down.",
+            "We are counting to 100.",
+            "I can hear shouting from the stadium.",
+            "The cat is crouching in front of the door.",
+            "Optional Extensions:",
+            "1. Write the word and highlight the target: After reading the sentence/s aloud together, ask the children to write down the word with the target phoneme / grapheme / morpheme and underline or highlight the target.",
+            "2. Oral language sentences: Children read through a list of words using the target morpheme/s as a group. Ask the children to choose a word from the list and think of their own (simple) sentence using that word correctly. Ask the children to share their spoken sentence aloud to the group. Identify the target word / morpheme used in the sentence. Scaffold as needed."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 4,
+      "title": "‘ow’ and ‘ou’",
+      "day": "DAY 4",
+      "teachingSummary": "This lesson revises the phonemes/graphemes ‘ow’ and ‘ou’ as in ‘below’ and ‘shouts’. Children are introduced to a range of strategies to help them remember a single vocabulary word from this week’s picture book. Follow the instructions to contextualise, unpack and reconstruct your story before and after the reading. Complete the morphological awareness and orthographic patterns teaching, focused on applying word-sound knowledge to reading, writing, and spelling.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 4",
+            "Vocabulary deep dive – review. Briefly review the word that was taught earlier in the week. Show the relevant page from the story, or act out some of the strategies used to jog the children’s memories.",
+            "Vocabulary deep dive – target word 2. Select another target word from the shared book for the week to complete a vocabulary deep dive.  Choose a word that either contains a morpheme or has two or more syllables.  Teach the word using the following strategies.  The word used here is ‘connection’ from  Lost in the Museum."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Select your preferred activity to reinforce ow and ou patterns",
+            "Teaching Activity: Word Chain",
+            "Revise phoneme manipulation chains",
+            "Use consistent language as you work through the chains.",
+            "For example:",
+            "This says x.",
+            "If this says x, spell x.",
+            "If this says x, spell x.",
+            "Aim for at least 2 manipulation chains with 10 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Revise the ‘-ing’ suffix."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing: Class Read Aloud",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Select your preferred activity"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 3,
+      "title": "‘oy’ and ‘oi’",
+      "day": "DAY 3",
+      "teachingSummary": "This lesson revises the phonemes/graphemes ‘oy’ and ‘oi as in ‘boy’ and ‘coin’. The story structure elements are revised. Follow the instructions to contextualise, unpack and reconstruct your story before and after the reading. Complete the morphological awareness and orthographic patterns teaching, focused on the suffix ‘-ed’.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 3",
+            "Read the story. Place the story structure element word cards on the whiteboard and point to these words as you summarise the story. Use vocabulary elaboration for the book’s target vocabulary as prompted.",
+            "If time permits, ask some additional comprehension questions (literal and inferential). See example comprehension questions for selected books here."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Revise this week’s target sounds: ‘oy’  and ‘oi’.",
+            "Target words boy, enjoy, toy, annoy, joy, destroy, ploy, soy coin, hoist, joint, spoilt, noisy, point, poison, noise",
+            "Segmenting and Blending: Encourage children to segment and blend words.",
+            "Teaching Activity",
+            "Choose an activity to reinforce the target words.",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "On the board: Using the class whiteboard, complete a manipulation chain activity.",
+            "Aim for at least 2 manipulation chains with 10 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Teaching Activity: Sentence Reading",
+            "Practise reading sentences aloud to encourage transfer of morphological and orthographic knowledge to reading. Write sentences on the board that contain the target words and the ‘-ed’ suffix."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing: Class Read Aloud",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Reading and spelling: Use your chosen activity to explicitly link the skill building activities to a reading or writing activity.",
+            "Teaching Activity: Class Read Aloud",
+            "Use one of the decodable texts or a book from previous weeks, as a class reading activity."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    }
+  ]
+}

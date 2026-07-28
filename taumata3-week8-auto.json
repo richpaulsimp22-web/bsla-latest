@@ -1,0 +1,413 @@
+{
+  "taumataId": "taumata5",
+  "taumata": "Taumata 5",
+  "week": "5",
+  "weekLabel": "Week 5",
+  "weeklyOverview": {
+    "teachingSummary": "In the Oral Narrative section, children will use metalinguistic verbs to describe the way characters speak. This week reviews words that have the ‘ar’, ‘oa’ and ‘igh’ medial sounds. The new morphology pattern is the ‘-ed’ ending and its pronunciation as /t/, /d/, or /id/.",
+    "resources": [
+      "Teaching phrase/kīwaha: Ka tika! (that’s correct!)"
+    ]
+  },
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "‘-ed’ representing /t/",
+      "day": "DAY 1",
+      "teachingSummary": "This lesson will introduce single syllable words ending with the morpheme ‘-ed’ that is pronounced /t/.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning new words, developing knowledge of story elements",
+          "teacherScript": [
+            "DAY 1: Metalinguistic verbs",
+            "Read the story: Use written prompts in the book to introduce and elaborate new vocabulary words. Before you read the story, tell the children “As we read, I’ll make a list of words that tell us about how the characters in the story are speaking.”",
+            "As you read the story, and without interrupting the flow too much, record metalinguistic verbs from the story on the whiteboard. For example, if you are reading the story Weka’s Waiata, you might list the following metalinguistic verbs from the story: wailed, squealed, chorused, laughed, squeaked, cheered, gasped. Ask pairs to mime the facial expression and stance that goes with each metalinguistic verb.",
+            "If time permits, ask some additional comprehension questions (literal and inferential). See example comprehension questions for selected books (available on Learn via the following pathway: Rauemi|Resources/Year 2 Teaching Resources).",
+            "Use the teaching phrase/kīwaha “ka tika!” (that’s correct!) to praise children’s suggestions and ideas."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Phoneme Manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "These two letters: ‘ar’ make the /ar/ sound. Let’s make some chains with the /ar/ sound and other vowel sounds. See how quickly you can work through these word chains.  Complete Chain 1 using the phrasing from previous lessons, “if this says ___, spell ___”.",
+            "Easier chain: card > cart > cot > mot > mart > part > park > shark",
+            "Harder chain: starch > sarch > march > mart > mat > pat > part > park > spark > spok > spook"
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "card",
+              "cart",
+              "cot",
+              "mot",
+              "mart",
+              "part",
+              "park",
+              "shark"
+            ],
+            [
+              "starch",
+              "sarch",
+              "march",
+              "mart",
+              "mat",
+              "pat",
+              "part",
+              "park",
+              "spark",
+              "spok",
+              "spook"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Introduction of Target Pattern",
+            "Say, “In our next activity we will be using lots of words that have an ‘-ed’ ending (write the ‘ed’ on the board as you say this). The ‘ed’ ending is also called a ‘suffix’ because it goes onto the end of a word. If we put ‘ed’ onto a base word, we are changing it to mean something that happened in the past”.",
+            "“I’m going to bump into my chair”. Demonstrate. “If I wanted to tell you what I just did, I would say that I bumped into my chair.  That’s what it means to use past tense, it means using words to describe something I have done”.",
+            "Target words - bumped, puffed, dipped, slipped, dashed rushed, huffed",
+            "Write the target words on the MUBs and read through them together. “Clever reading. What do you notice about the sound at the end of these words? Yes, that’s right, even though we write ‘ed’ for our word ending, we pronounce that sound /t/. This is an important thing to think about when you’re doing story writing and you want to use a word that shows past tense.  You might hear a /t/ sound at the end, but you spell it -ed.”",
+            "Teaching Activity: Word Sums for Morphemes (-ed suffix)",
+            "Use the morphology grid (available on Learn) to break ‘-ed’ words into their parts. Refer to the words written on MUBs.  “Let’s look at these two words and see if we can break them into parts so that we see the base word and the suffix. Let's look at ‘bumped’. I can see two parts in this word ‘bump’ and ‘ed’. Let’s use our grid to write it.”",
+            "Model three chosen targets words, getting children to repeat on their own board after each item. Then choose three more word sums for children to work in pairs or independently (with the teacher providing feedback).  If morphology grids are not available, children can use mini-whiteboards or their books.",
+            "Teaching activity: Memory game",
+            "Write each base word onto MUBs:  bump, puff, slip, dash, rush, dip, huff. And write ‘ed’ on 7 MUBs so you have 14 MUBs in total facing word side down on the floor.",
+            "Children take turns at turning two boards over and read the base word or ‘ed’ suffix. If they find a base word and ‘ed’ they put them together and read the word. Note you will need to add a consonant to the base word for ‘slipped’ and ‘dipped’. They can then use the word in a sentence. If they find two base words or two suffixes they turn the boards back over."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Links to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Teaching Activity: Read and write sentences that contain target words using the ‘ar’ digraph",
+            "Invite children to write a sentence on their MUBs using one of the ‘ed’ target words written on the MUBs from the memory game:",
+            "bumped, puffed, huffed, slipped, dipped, dashed, rushed",
+            "Select sentences for the children to read together as a class."
+          ]
+        },
+        {
+          "type": "word-reveal",
+          "title": "Links to Reading and Writing — Target Words",
+          "words": [
+            "bumped",
+            "puffed",
+            "huffed",
+            "slipped",
+            "dipped",
+            "dashed",
+            "rushed"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "‘-ed’ representing /d/",
+      "day": "DAY 2",
+      "teachingSummary": "This lesson will introduce single syllable words ending with the morpheme ‘-ed’ that is pronounced /d/.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning new words, developing knowledge of story elements",
+          "teacherScript": [
+            "DAY 2: Metalinguistic verbs",
+            "Contextualise (whole): Summarise the story as a whole using the six story elements. Place the story structure element word cards on the whiteboard and point to these words as you summarise the story.",
+            "Unpack (part): Focus on recalling how the characters may have been feeling, thinking or speaking in the story. Invite the children to discuss these aspects with their buddy.",
+            "Reconstruct (part): EITHER hand out a MUB to each drama pair or group and ask them to write a sentence about either the characters, setting, or problem (making sure each element is covered) OR, ask for suggestions from the class and write these sentences yourself.",
+            "Ask children to share their sentences and choose three (one on characters, setting, and problem) to write onto the Narrative Organiser."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Phoneme Manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain – revise ‘oa’",
+            "These two letters ‘oa’ can make the /oa/ sound. “Let’s spell some word chains that have ‘oa’ and other vowel sounds. See how quickly you can spell the words”.",
+            "“If this says ________, spell ________”.",
+            "Easier chain: boat > coat > cat > cot > cod > rod > road > toad > tad > tag",
+            "Harder chain: test > toast > coast > roast > rest > best > bet > boat > bloat > bloats > floats",
+            "Morphological Awareness and Orthographic Patterns",
+            "Objective: Children learn about the meaningful components of words and spelling patterns",
+            "Target Pattern: ‘-ed’ representing /d/",
+            "Say, “Yesterday we talked about words that have an ‘-ed’ ending.  If we use the ‘ed’ ending, the word means something that happened in the past”.",
+            "Write ‘hug’ and ‘hugged’ on the board.",
+            "Say, “I’m going to hug my teddy”, miming the action and pointing to the word ‘hug’ on the board. “If I wanted to tell you what I just did, I would say that I hugged my teddy (pointing to the word hugged on the board).  That’s what it means to use past tense, it means using words to describe something that has happened in the past”.",
+            "Target words: wagged, begged, hugged, roamed, moaned, groaned",
+            "Write the target words on the MUBs and read through them together. “Clever reading. What do you notice about the sound at the end of these words? Yes, that’s right, in today’s words we pronounce the ‘ed’ ending with a /d/ sound.  How did we pronounce it in yesterday’s words? Yes, that’s right, yesterday’s ‘-ed’ words were pronounced with a /t/ sound at the end. This is an important thing to think about when you’re doing story writing and you want to use a word that shows past tense.  Sometimes you might hear a /t/ sound at the end and sometimes you might here a /d/ sound, but you spell both of them with an ‘ed’.”",
+            "Teaching Activity: Word Circle",
+            "Write yesterday’s target words on MUBs and read them together: bumped, puffed, dipped, rushed, slipped, dashed and include these with today’s words on MUBs: wagged, begged, hugged, roamed, moaned, groaned",
+            "Draw a line down the middle of the class whiteboard.  On one side put the word ‘bumped’ and on the other side put the word ‘hugged’.",
+            "Have children sit in a circle and close their eyes. Lay the rest of the MUBs face-down on the floor in front of some children. Children open their eyes and if they have a word, take turns to decode the word on the MUB. Provide scaffolding as needed to support children to decode the word. Children then place the word under either ‘bumped’ or ‘hugged’ on the class whiteboard, depending on its final sound (i.e., does it sound like a final /t/ sound as in ‘bumped’ or a final /d/ sound as in ‘hugged’.  As children come up to the whiteboard to place their word, either use it in a sentence yourself, or ask the children to generate a sentence in pairs."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "boat",
+              "coat",
+              "cat",
+              "cot",
+              "cod",
+              "rod",
+              "road",
+              "toad",
+              "tad",
+              "tag"
+            ],
+            [
+              "test",
+              "toast",
+              "coast",
+              "roast",
+              "rest",
+              "best",
+              "bet",
+              "boat",
+              "bloat",
+              "bloats",
+              "floats"
+            ]
+          ]
+        },
+        {
+          "type": "word-reveal",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Target Words",
+          "words": [
+            "wagged",
+            "begged",
+            "hugged",
+            "roamed",
+            "moaned",
+            "groaned"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Links to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Teaching Activity: Link to Reading and Writing",
+            "Introduce the Beetle Game: Write the word ‘Beetle’ on the board and explain to the class you are going to create a beetle part by part. Demonstrate what this will look like: “We will need a head, a body, 6 legs and a tail (you may have the board game beetle in your class that you could also use in groups of children). Leave a small drawing of the beetle at the side of the white board for children to copy.",
+            "Play the game ‘beetle’. Hand out MUBs to pairs of children and say “I’m going to read a story aloud to you.  Every time you hear a word with an ‘-ed’ ending I want you to write it down on your MUB and then hold it up. I’m going to choose someone to come up and show me their word. Then that person can draw part of a beetle on the whiteboard.  We’ll need to draw the head, body, six legs, and a tail.” Each time a child comes up – check the child’s spelling of the word- praise for any elements correct in the word and correct as necessary decoding the word so the child can spell it correctly on the board. Then they have a turn at drawing any piece of the beetle on the board to help create a drawing of the beetle",
+            "Use the Phonics Plus book ‘Dipped in Mud’ resource here. You could have the book on the large screen to make it easier for children to see the ‘-ed’ words and copy the word onto their MUB.",
+            "Once the beetle is completely drawn, read through the list of ‘-ed’ words together."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 3,
+      "title": "‘-ed representing /id/’",
+      "day": "DAY 3",
+      "teachingSummary": "This lesson will introduce single syllable words ending with the morpheme ‘-ed’ that is pronounced /d/.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 3: Vocabulary “deep dive”",
+            "“Haere mai tamariki mā”",
+            "Read the story: Use written prompts in the book to introduce and elaborate new vocabulary words.",
+            "Unpack (part): Word Study: Choose one of the elaborated vocabulary targets from the story.  Select some or all of the vocabulary learning strategies below to deepen children’s understanding of the selected word."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Phoneme Manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain - revise ‘igh’",
+            "“These three letters ‘igh’ make the long /i/ sound as in the word ‘high’ like ‘up high’.  Today we’re going to do two chains that contain a lot of words with ‘igh’ saying the /igh/ sound”.",
+            "Complete chains using the wording from previous lessons, “if this says ___, spell ___”.",
+            "Easier chain: thigh > sigh > sight > sort > sit > lit > light > fight > fit > fort > fight",
+            "Harder chain: light > flight > fright > fight > feet > fleet > flit > slit > slight"
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "thigh",
+              "sigh",
+              "sight",
+              "sort",
+              "sit",
+              "lit",
+              "light",
+              "fight",
+              "fit",
+              "fort",
+              "fight"
+            ],
+            [
+              "light",
+              "flight",
+              "fright",
+              "fight",
+              "feet",
+              "fleet",
+              "flit",
+              "slit",
+              "slight"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Target Pattern: ‘-ed’ representing /id/",
+            "Say, “This week we’ve talked about words that have an ‘-ed’ ending. We can also call this ending a ‘suffix’.   If we put ‘ed’ onto a base word, we are changing it to mean something that happened in the past. I’m going to start singing”. Sing. “If I wanted to tell you what I just did, I would say that I started singing a moment ago.  That’s what it means to use past tense, it means using words to describe something I have done”.",
+            "Target words - started, handed, wanted, painted, waited, mended",
+            "Write the target words on the MUBs and read through them together. “Clever reading. What do you notice about the sound at the end of these words? Yes, that’s right, in today’s words we read the ‘ed’ ending with the /id/ sounds.  How did we pronounce it in other ‘-ed’ words we looked at this week.  Let me write some up”. Write ‘jumped’ and ‘hugged’ on the board. “Yes, that’s right, some ‘-ed’ words were pronounced with a /t/ or a /d/ sound at the end. This is an important thing to think about when you’re doing story writing and you want to use a word that shows past tense.  Sometimes you might hear a /t/ sound at the end and sometimes you might hear a /d/ sound, and sometimes an /id/ sound, but you spell all of them with an ‘-ed’.”",
+            "Teaching Activity: Spelling Bingo With Numbers",
+            "Use the following words: bumped, puffed, dipped, rushed, earned, loved, wagged, started, handed, waited, painted, pointed",
+            "The teacher or children write the 12 words onto the MUB boards. The teacher numbers them 1-12.",
+            "Children choose six words to write on their Bingo whiteboard. Either a child or the teacher pulls the laminated numbers 1-12 out of a container.  The numbered word that matches the card is taken off the board and read out (either by a child or the teacher).  Children who have written that word on their board cross it out.  First pair to cross off all 6 words wins.",
+            "Extension: Rather than supplying the words, hand out the MUBs and ask children to write down a word with the ‘-ed’ suffix."
+          ]
+        },
+        {
+          "type": "word-reveal",
+          "title": "Morphological Awareness and Orthographic Patterns — Target Words",
+          "words": [
+            "bumped",
+            "puffed",
+            "dipped",
+            "rushed",
+            "earned",
+            "loved",
+            "wagged",
+            "started",
+            "handed",
+            "waited",
+            "painted",
+            "pointed"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Links to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity",
+          "teacherScript": [
+            "Teaching Activity: Sentence writing",
+            "Write the words ‘dipped’, ‘hugged’ and ‘started’ up on the board and support children to decode them. Draw their attention to the /t/, /d/, or /id/ sounds that the final ‘-ed’ morpheme makes.",
+            "Say, “We’re going to look at some sentence starters that have these ‘-ed’ words in them.  We’ll read these sentences together one at a time and then you can have a turn at finishing the sentence”. Write the following sentence starters on the board (or show them digitally – resource available in the Taumata 5 Resources):",
+            "The plane dipped ______",
+            "The boy hugged _______",
+            "He started the race but ______",
+            "Hand out MUBs to pairs and ask them to finish the first sentence by writing an ending.  Children can share their sentence ending with another pair while they wait for everyone to finish.  Select one ending and place it with the sentence beginning. Read the sentence together.  If time permits, repeat with sentences 2 and 3."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other reader for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 4,
+      "title": "Teacher Planning Revise ‘-ed’ representing /t/, /d/ and /id/",
+      "day": "DAY 4",
+      "teachingSummary": "This lesson revises single syllable words ending with the morpheme ‘-ed’ that are pronounced /t/, /id/ or /d/.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 4: Metalinguistic verbs",
+            "Contextualise (whole): Summarise the story as a whole using the six story elements. Place the story structure element word cards on the whiteboard and point to these words as you summarise the story, using the sentences on the Narrative Organiser to review the characters, setting, and problem.",
+            "Unpack (part): Focus on the final three story elements – plan, actions, and ending.  Divide the class into pairs or small groups and ask them to mime or act out the plan, actions, and ending in the story.  Encourage them to include facial expressions and actions that show how the characters are speaking thinking or feeling.",
+            "Ask children to return to their drama pairs or groups. EITHER hand out a MUB to each group and ask them to write a sentence about either the plan, actions, or ending in the story OR, ask for suggestions from the class and write these sentences yourself.",
+            "Ask children to share their sentences and choose three (one on plan, actions, and ending) to write onto the Narrative Organiser.",
+            "Reconstruct (whole): Link to reading and writing activity: Chorally read the entire summary of the story from the Narrative Organiser."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Phoneme Manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "Revise previously taught patterns.  Complete chains using the wording from previous lessons,",
+            "“If this says ___, spell ___”."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Teaching Activity:",
+            "Repeat a favourite activity from previous weeks to revise ‘-ed’ making a /t/, /d/, or /id/ sound.",
+            "E.g., Beetle game, Memory game or Word Bingo game."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Links to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Teaching Activity: Sentence reading and writing",
+            "Linked to the oral narrative activity- Reading the complete narrative from the oral narrative organiser."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    }
+  ]
+}

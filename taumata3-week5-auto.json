@@ -1,0 +1,497 @@
+{
+  "taumataId": "taumata2",
+  "taumata": "Taumata 2",
+  "week": "3",
+  "weekLabel": "Week 3",
+  "weeklyOverview": {
+    "teachingSummary": "This week introduces the double consonant phoneme/graphemes ‘ss’, ‘ll’, ‘ff’, and ‘zz’ as in ‘miss’, ‘spill’, ‘fluff’, and ‘fuzz’. You will also teach the story grammar elements of ‘character’ and ‘setting’ during the reading of your quality children’s book.",
+    "resources": [
+      "Suggested readers to select from for small group reading: Dress up Hullabaloo; Fun Facts About Chicks; Fun Facts About Shells",
+      "Teaching phrase/kīwaha: Ka rawe! (awesome! how lovely!)"
+    ]
+  },
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "‘ss’",
+      "day": "DAY 1",
+      "teachingSummary": "This lesson introduces the double consonant sound /s/, represented by ‘ss’. You will also teach the story grammar elements of ‘C haracter’ during the reading of your quality children’s book. Follow the instructions to contextualise, unpack and reconstruct your story before and after the reading.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning new words, developing knowledge of story elements",
+          "teacherScript": [
+            "DAY 1",
+            "Contextualise Story: Select a quality children’s storybook that the children already know quite well, ideally a story that introduces a few different characters. Briefly summarise the story in just a few sentences to contextualise the story for the children.",
+            "Unpack Story: Focus on introducing the character element of the story structure. Example of prompts are below:",
+            "Write the word character on the board or use the laminated word cards. Each time you use the word character, you can point to the written word or word card on the board.",
+            "“This word says character. A character is who the story is about. The characters are usually introduced at the beginning of the story.”",
+            "“Let’s find the characters in this story. Who is the story about? Yes, XXX is a character in our story. XXX….is another character in our story….” Etc…",
+            "Reconstruct story: Read the story (or first part of the story) to the children. Invite them to listen out for who the characters are in the story.",
+            "Game: You might like to give some children the word card that says character. As you read the story, prompt the children to hold up the word character when a character is introduced.",
+            "Try to show the children the written word character and tell them the meaning of the word at least 5 times in the 10 minute teaching session."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme-grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Write the word ‘mess’ on the board. Focus on the ‘ss’ at the end of the word. Tell children “this is ‘ss’ and it can make the /s/ sound.”",
+            "Explain that the ‘ss’ in these words make a /s/ sound (as in mess). For example: “We can hear a /s/ sound made by ‘ss’ at the end of the word ‘mess’. The ‘s’ is doubled. Let’s listen to some words that have a /s/ sound made by ‘ss’ in them”. Read through the target word cards and show the children the word:  dress, mess, miss, fuss, toss.",
+            "Teaching Activity: Sound Sums",
+            "Show the children the relevant target word cards. Explain to the children that writing a sum is like writing a question in maths - e.g., 1 + 1 = 2 is a “sum”.  E.g., “we are going to write some sums with different sounds we have been learning about - we are going to add the sounds in a sum, and create a word.”",
+            "Provide the students with a whiteboard and have them draw 3 boxes. Provide the children with a target word (e.g., miss) and ask them to write one sound in each box then write the word together, next to the boxes. Model this on the class whiteboard. They can also highlight, circle, or underline the target grapheme in the words.",
+            "Word list: mess, miss, fuss, toss, thud, yum",
+            "Extension: Ask the children to ‘take away’ a sound from their sum. Model this on the class whiteboard (e.g., miss - m = iss). Direct the children to segment the ‘sound sums’, and emphasise the target sounds, when taking away a sound from each word.",
+            "Aim for 6 items, written out as a word sum.",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "On the board: Using the class whiteboard, complete a manipulation chain activity.",
+            "Draw 3‐4 large squares to use as spaces to write the letter/s (grapheme) that represent each phoneme in the word. Write the grapheme in each square, modelling the phoneme as you write, and start a manipulation chain, changing one sound each time. Children should be writing the target words on their whiteboard as the teacher models the chain on the board. Ensure children write the new word before you demonstrate, so they don’t just copy what’s on the board.",
+            "Always explicitly draw attention to the letter, sound, and where the change in the word has happened. Continue modelling sound changes on the class whiteboard as children write the chains on their whiteboards, as necessary.",
+            "Example Chains:",
+            "Easier chain:  boss > moss > mop > top > toss > moss > miss > mess > less > let",
+            "Harder chain: miss > moss > loss > floss > gloss > toss > loss > gloss > moss > ross > cross",
+            "Aim for at least 2 manipulation chains with 10 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme-grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "boss",
+              "moss",
+              "mop",
+              "top",
+              "toss",
+              "moss",
+              "miss",
+              "mess",
+              "less",
+              "let"
+            ],
+            [
+              "miss",
+              "moss",
+              "loss",
+              "floss",
+              "gloss",
+              "toss",
+              "loss",
+              "gloss",
+              "moss",
+              "ross",
+              "cross"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "OPTIONAL Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Teaching Activity: Matching Morphology (13)",
+            "Support children to match given base words to bound morphemes with target word cards.",
+            "Explain to the children that you are going to use some of today’s words to make new words by adding a suffix (an ending) at the end of them. Explain that a suffix is a group of letters which we can add on to the end of a word to make a different word. Show children the suffix cards -es and read it together.",
+            "Explain “root words do make sense on their own. We add suffixes to slightly change the meaning of the word.”",
+            "Demonstrate that the suffix (-es) is not a word on its own, but when we add it to another word, they do make sense – for example, use ‘toss’ on the board, and place the ‘-es’ card next to it, then read them together to make ‘tosses’. Talk about the difference between ‘tosses’ and ‘toss’. The ‘-es’ suffix tells us that an action is happening now, and we use it to talk about when the action is being done by another person (e.g., he tosses, she tosses, I toss).",
+            "Hand out the target word cards and have children take turns coming up to the board and adding a suffix to the end of their word and reading the new word. The rest of the class can write the new word on their whiteboards.",
+            "Word List: dress + es, cross + es, toss +es, miss + es, mess + es, fuss + es."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "‘ff’",
+      "day": "DAY 2",
+      "teachingSummary": "This lesson introduces the double consonant sound /f/, represented by ‘ff’. You will revise the story grammar element of ‘Character’ and teach ‘Setting’ during the reading of your quality children’s book. Follow the instructions to contextualise, unpack and reconstruct your story before and after the reading.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and story structure knowledge",
+          "objective": "Learning new words, developing knowledge of story structure elements",
+          "teacherScript": [
+            "DAY 2",
+            "Select another familiar story book to teach the concept setting and to revise the word character.",
+            "Example of prompts to teach setting are below:",
+            "Write the word setting on the board or use the laminated word cards on LEARN. Each time you use the word setting, you can point to the written word or word card on the board.",
+            "“This word says setting. We can break this word up to read it (set/ting)” (support the children to decode through the parts of the word; there is no need to draw attention to the doubling rule at this stage). “The setting is where the story takes place.  The setting sometimes tells us when the story happens or begins.”",
+            "“Look at these two words on the board: character and setting. Remember the characters are who the story is about and the setting is where the story takes place.”",
+            "“I’ll read the story and listen out for who the characters are in this story and the story setting; where the story takes place” (if the setting is not explicitly stated in the story, discuss where the story appears to take place, based on the pictures in the book).",
+            "Begin reading or summarising the story and identify the characters and setting in the story as you work through the story.",
+            "After reading the story, revise the setting for the story. Invite children to draw pictures of the story setting as a follow up activity. Try to show the children the written word setting and tell the children the meaning of the word at least 5 times in the 10 minute teaching session."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme-grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Write the word ‘puff’ on the board. Focus on the ‘ff’ at the end of the word. Tell children “this is ‘ff’ and it can make the /f/ sound.”",
+            "Explain that the ‘ff’ in these words make a /f/ sound (as in puff). For example: “We can hear a /f/ sound made by ‘ff’ at the end of the word ‘puff’. The ‘f’ is doubled’.”",
+            "“Let’s listen to some words that have a /f/ sound made by ‘ff’ in them”. Read through the target word cards, using the word in a short sentence and showing the children the word:",
+            "puffs, the dragon puffs smoke out of its nose.",
+            "ruff, ruff ruff said the dog.",
+            "cuffs, this shirt has big cuffs.",
+            "fluff, there is a piece of fluff on the floor.",
+            "Teaching Activity: Sound Sums",
+            "Show the children the relevant target word cards. Explain to the children that writing a sum is like writing a question in maths - e.g., 1 + 1 = 2 is a “sum”.  E.g., “we are going to write some sums with different sounds we have been learning about - we are going to add the sounds in a sum and create a word.”",
+            "Provide the students with a whiteboard and have them draw 4 boxes. Provide the children with a target word (e.g., cuffs) and ask them to write one sound in each box then write the word together, next to the boxes. Model this on the class whiteboard. They can also highlight, circle, or underline the target grapheme in the words.",
+            "Word list: ruff, cuffs, puffs, fluff",
+            "Extension: Ask the children to ‘take away’ a sound from their sum. Model this on the class whiteboard (e.g., cuffs - c = uffs). Direct the children to segment the ‘sound sums’, and emphasise the target sounds, when taking away a sound from each word.",
+            "Aim for 6 items, written out as a word sum.",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "On the board: Using the class whiteboard, complete a manipulation chain activity.",
+            "Draw 3‐4 large squares to use as spaces to write the letter/s (grapheme) that represent each phoneme in the word. Write the grapheme in each square, modelling the phoneme as you write, and start a manipulation chain, changing one sound each time. Children should be writing the target words on their whiteboard as the teacher models the chain on the board. You could also write one chain on the board and ask children to read this back. Ensure children write the new word before you demonstrate, so they don’t just copy what’s on the board.",
+            "Always explicitly draw attention to the letter, sound, and where the change in the word has happened. Continue modelling sound changes on the class whiteboard as children write the chains on their whiteboards, as necessary.",
+            "If this says sniff, make it say snuff",
+            "If this says snuff, make it say stuff",
+            "If this says snuff, make it say scuff",
+            "If this says scuff, make it say cuff, etc...",
+            "Example Chains:",
+            "Easier chain: sniff > snuff > stuff > scuff > cuff > buff > puff > ruff > russ > fuss",
+            "Harder chain: scoff > scuff > scruff > scrub > scrum > hum > huff > tuff > stuff > stiff > tiff",
+            "Aim for at least 2 manipulation chains with 10 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme-grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "sniff",
+              "snuff",
+              "stuff",
+              "scuff",
+              "cuff",
+              "buff",
+              "puff",
+              "ruff",
+              "russ",
+              "fuss"
+            ],
+            [
+              "scoff",
+              "scuff",
+              "scruff",
+              "scrub",
+              "scrum",
+              "hum",
+              "huff",
+              "tuff",
+              "stuff",
+              "stiff",
+              "tiff"
+            ],
+            [
+              "sniff",
+              "snuff",
+              "stuff",
+              "snuff",
+              "scuff",
+              "cuff"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "OPTIONAL Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Teaching Activity: Online Memory Game",
+            "Word List: mess, messes, miss, misses, fuss, fusses, toss, tosses, buzz, buzzes, whizz, whizzes",
+            "Use the PowerPoint Memory Game provided on LEARN: Resources>Teaching resources>Taumata 2>Online Teaching Resources>Week 3 Memory Game",
+            "Explain that in this game you are looking for pairs of words that use the suffix -es. Explain that one word will have no suffix and its pair will have the suffix -es at the end. Write an example on the board to show them: fizz and fizzes.",
+            "Ask a child to choose a card. Drag the card away by clicking and holding the coloured part of the square. Reveal the card underneath. Support the child to decode the word. The child chooses a second card. Again, move the coloured square and reveal the word for them to decode. If they get a match, delete the coloured squares. If they don’t get a match, drag the coloured square back over the word. You could display target word cards, and get other children to point to the correct card on each turn.",
+            "Repeat until the class has found all of the matching pairs."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 3,
+      "title": "‘ll’",
+      "day": "DAY 3",
+      "teachingSummary": "This lesson introduces the sound /l/, represented by the double consonant ‘ll’. You will also continue to develop children’s knowledge of ‘Character’ and ‘Setting’ during your reading of the quality children’s book. Follow the instructions to contextualise, unpack and reconstruct your story before and after the reading.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Grammar with Book",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 3",
+            "Select a familiar story: Continue to develop children’s knowledge of story characters and the story setting using a familiar story.",
+            "Contextualise: Teacher summarises the story in a few sentences using all of the story structure elements.",
+            "Unpack: Discuss who the characters are in more detail. Discuss the story setting in detail.",
+            "Reconstruct: Reconstruct the story using the story structure elements to support the children, with a particular focus on characters and setting. Point out these words on the board, and pause, to make these elements more salient in the story reconstruction. Invite them to listen out for who the characters are and where the setting is in the story.",
+            "Game: You might like to give some children the card that says character and some children a card that says setting. As you read the story, prompt the children to hold up the word character when a character is introduced and to hold up the word setting when they hear where the story takes place.",
+            "Another idea is to give the children pictures of familiar characters and places from familiar stories (you could print some of the pictures from the Maggie Boston online readers). Ask them to sort the pictures according to whether they represent a character or setting, e.g., Weka is a character; the wetland is a setting."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme-grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Write the word ‘spill’ on the board. Focus on the ‘ll’ at the end of the word. Tell children “this is ‘ll’ and it can make the /l/ sound.”",
+            "Explain that the ‘ll’ in these words make an /l/ sound (as in spill). For example: “We can hear an /l/ sound made by ‘ll’ at the end of the word ‘spill’. The ‘l’ is doubled’.”",
+            "“Let’s listen to some words that have a /l/ sound made by ‘ll’ in them”. Read through the target word cards, using the word in a short sentence and showing the children the word:",
+            "spill, don’t spill your drink, says Mum.",
+            "pull, I pull on the bell to make it ring.",
+            "call, I can hear my nan call me from the kitchen.",
+            "bell, the school bell rings at 3pm.",
+            "doll, the doll is wearing red pants.",
+            "Teaching Activity: Word Circle",
+            "Use word cards for ‘ll’ ‘ff’ and ‘ss’.",
+            "Have children sit in a circle and close their eyes. Write ‘ll’, ‘ff’ and ‘ss’ on the class whiteboard and have a helper distribute the 10 target word cards to children. Children open their eyes and if they have a word card, take turns to decode the word on the card. As a class, decide which digraph on the whiteboard the word card should match with. Support children to decode their word using their segmentation and blending skills. You can extend the activity by providing children with a model of a sentence that uses their target word.",
+            "Teaching Activity: Word Chain Phoneme manipulation",
+            "Children use their personal whiteboards to spell the words underneath each other in the word chain.",
+            "Prompt as necessary using the teacher’s whiteboard.",
+            "This says bill,",
+            "If this says bill, make it say will",
+            "If this says will, make it say fill",
+            "If this says fill, make it say fell",
+            "If this says fell, make it say tell",
+            "If this says tell, make it say sell, etc…",
+            "Example Chains:",
+            "Easier chain: bill > will > fill > fell > tell > sell > well > will > sill > bill > bell",
+            "Harder chain: roll > toll > toss > loss > moss > miss > moss > loss > floss > gloss",
+            "Aim for at least 2 manipulation chains with 10 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme-grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "bill",
+              "will",
+              "fill",
+              "fell",
+              "tell",
+              "sell",
+              "well",
+              "will",
+              "sill",
+              "bill",
+              "bell"
+            ],
+            [
+              "roll",
+              "toll",
+              "toss",
+              "loss",
+              "moss",
+              "miss",
+              "moss",
+              "loss",
+              "floss",
+              "gloss"
+            ],
+            [
+              "bill",
+              "will",
+              "fill",
+              "fell",
+              "tell",
+              "sell"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Class read together to the song ‘My Marvelous Toy’.",
+            "Sing along to ‘My Marvelous Toy’ as from previous week.",
+            "This time also bring attention to the words still and will as you read along.",
+            "Have children with cards ready to hold up with words or phrases at the appropriate time in the song: zap, bop, It stood still, I guess I never will",
+            "Chorus:",
+            "It went \"zip\" when it moved and \"bop\" when it stopped,",
+            "And \"whirr\" when it stood still.",
+            "I never knew just what it was and I guess I never will."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "OPTIONAL Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Teaching Activity: Suffix Search (16)",
+            "Support children to identify the suffixes (-es and -ing) within different words.",
+            "Word List:",
+            "dresses, misses, tosses (-es)",
+            "fizzing, whizzing, buzzing, spilling (-ing)",
+            "Write target words from the week on the board, with and without the suffix -es. Have children decode each word as you write it. Have children come up and read the word off the board, and then circle the suffix. Draw attention to the base word, and any modifications that have been made to this as a result of the suffix being added.",
+            "After the morphemes in the word have been identified, get your students to write the base word on their whiteboards, and then re-write it containing the suffix."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 4,
+      "title": "‘zz’",
+      "day": "DAY 4",
+      "teachingSummary": "In this lesson you will introduce the ‘zz’ double consonant phoneme/grapheme as in ‘buzz’. You will also continue to develop children’s knowledge of ‘Character’ and ‘Setting’.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Grammar with Book",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 4",
+            "Select an activity to reinforce character or setting concepts. Example ideas below:",
+            "Character",
+            "Dress up as a story character: Continue to develop children’s knowledge of story characters through drama, dress up, or play activities.",
+            "Continue to reinforce the meaning of the word character and reinforce the visual recognition of the word character, for example, bring children’s attention to how the word character has a small word, act in the middle.",
+            "Sort pictures of familiar characters by characteristics, e.g., animal characters, people characters, favourite characters, characters who are villains, etc…",
+            "Setting",
+            "Engage children in art activities that depict a story setting and reinforce children’s knowledge of how to read and spell the word setting using their phonological decoding skills.",
+            "Encourage children to talk to their peers around the setting they have drawn for their story.",
+            "Find pictures of different settings and as a class, think about what characters might be found in these settings, e.g., a kiwi in a forest, a koro or aunty at the marae."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme-grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Write the word ‘buzz’ on the board. Focus on the ‘zz’ at the end of the word. Tell children “this is ‘zz’ and it can make the /z/ sound.”",
+            "Explain that the ‘zz’ in these words make a /z/ sound (as in buzz). For example: “We can hear a /z/ sound made by ‘zz’ at the end of the word ‘buzz’. The ‘z’ is doubled.”",
+            "“Let’s listen to some words that have a /z/ sound made by ‘zz’ in them.” Read through the target word cards, using the word in a short sentence and showing the children the word:",
+            "buzz, I can hear the bee buzz as it flies past.",
+            "fizz, can I please have a glass of fizz to drink?",
+            "whizz, I run so fast, I whizz past the swings.",
+            "jazz, my dad likes to listen to jazz music.",
+            "fuzz, I can feel the fuzz of my dog’s fur.",
+            "Segmenting and Blending: Encourage children to segment and blend words.",
+            "Teaching Activity: Bingo",
+            "Work with the whole class or a large group. Pass out the bingo boards (pictures with words written underneath) to small groups of children and ask them to help each other identify the words on their board as you segment them. Segment a word. Ask children to blend the word as a group. If the word is on their bingo board, they can put a counter on the square. Repeat with other words from bingo boards until you have a winner. Aim to segment and find 6-8 words before a group wins.",
+            "Optional Extension: Allow children to work in pairs or individually. Invite a child who needs practice at segmenting words to help you be the “bingo caller” and help the child segment the word for the class to guess the word.",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "On the board: Using the class whiteboard, complete a manipulation chain activity.",
+            "Draw 3‐4 large squares to use as spaces to write the letter/s (grapheme) that represent each phoneme in the word. Write the grapheme in each square, modelling the phoneme as you write, and start a manipulation chain, changing one sound each time. Children should be writing the target words on their whiteboard as the teacher models the chain on the board. Ensure children write the new word before you demonstrate, so they don’t just copy what’s on the board.",
+            "Always explicitly draw attention to the letter, sound, and where the change in the word has happened. Continue modelling sound changes on the class whiteboard as children write the chains on their whiteboards, as necessary.",
+            "If this says whizz, make it say fizz",
+            "If this says fizz, make it say fuzz",
+            "If this says fuzz, make it say buzz",
+            "If this says buzz, make it say buff, etc…",
+            "Example Chains:",
+            "Easier chain: whizz > fizz > fuzz > buzz > buff > cuff > ruff > puff > pup",
+            "Harder chain: tess > mess > moss > loss > boss > bot > but > buzz > fuzz > fizz",
+            "Aim for at least 2 manipulation chains with 10 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme-grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "whizz",
+              "fizz",
+              "fuzz",
+              "buzz",
+              "buff",
+              "cuff",
+              "ruff",
+              "puff",
+              "pup"
+            ],
+            [
+              "tess",
+              "mess",
+              "moss",
+              "loss",
+              "boss",
+              "bot",
+              "but",
+              "buzz",
+              "fuzz",
+              "fizz"
+            ],
+            [
+              "whizz",
+              "fizz",
+              "fuzz",
+              "buzz",
+              "buff"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "OPTIONAL Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Teaching Activity: Sentence Reading",
+            "Word List: buzz, fizz, whizz, + ‘-es’",
+            "Revise the meaning of the ‘-es’ suffixes.",
+            "Write the sentences on the board or type and display on a big screen. As a class, read the sentences together, decoding through unknown words and re-reading a few times to build accuracy and fluency. Point out the suffixes in the sentences.",
+            "The bee buzzes.",
+            "It whizzes over the water.",
+            "His soda fizzes."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Teaching Activity: Class read together",
+            "Replace the word ‘whirr’ with ‘whizz’ in the song.",
+            "Class read together the song ‘My Marvelous Toy’.",
+            "Sing along to ‘My Marvelous Toy’ as from the previous lesson.",
+            "This time change the word ‘whirr’ to ‘whizz’ as you sing the song.",
+            "Have children with cards ready to hold up with words or phrases at the appropriate time in the song: zap, bop, whizz, It stood still, I guess I never will",
+            "Chorus:",
+            "It went \"zip\" when it moved and \"bop\" when it stopped,",
+            "And \"whizz” when it stood still.",
+            "I never knew just what it was and I guess I never will."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    }
+  ]
+}

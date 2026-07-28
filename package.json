@@ -1,0 +1,570 @@
+{
+  "taumataId": "taumata4",
+  "taumata": "Taumata 4",
+  "week": "4",
+  "weekLabel": "Week 4",
+  "weeklyOverview": {
+    "teachingSummary": "This week introduces the phoneme/grapheme ‘ur’ as in ‘turn’, and ‘or’ as in ‘horn’ and ‘work’. The activities focus on grapheme knowledge, phoneme manipulation, and the morphological pattern ‘-ing’. You will introduce adjectives during your shared book. Follow the instructions to contextualise, unpack and reconstruct your story before and after the reading.",
+    "resources": [
+      "Story structure element cards",
+      "Week 4 bingo boards",
+      "Suffix cards",
+      "Phoneme Segmentation teacher copy",
+      "What’s My Job cards",
+      "Segmentation boards",
+      "Week 4 Powerpoint Memory Game",
+      "Week 4 loaded sentences",
+      "Personal whiteboards and pens",
+      "Suggested readers: Phonics Plus: Lurking in the Dark; Nat’s First Game"
+    ]
+  },
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "‘ur’",
+      "day": "DAY 1",
+      "teachingSummary": "This lesson introduces the phoneme/grapheme ‘ur’ as in ‘turn’. You will introduce adverbs during your shared book. Complete the Morphological Awareness and Orthographic Patterns activity focused on adding the ‘-ing’ suffix.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 1",
+            "Conceptualize: Read the story: Use written prompts in the book to introduce and elaborate new vocabulary words.",
+            "Unpack: This week, the focus is on adverbs. Adverbs describe verbs or doing/action words. Provide examples of adverbs from the story.",
+            "Reconstruct: Briefly summarise the story, include adverbs in your description of the actions or events of the story, e.g., if you have chosen the book, Hope the Whale, you might say: “I’m going to retell the story in my own words. In my retell, I am going to use describing words called adverbs, to tell you more about the actions of the story.",
+            "In the story, Hope the Whale, the characters are a mother whale and a baby whale, called Hope. They swam and played happily together in the ocean. The ocean is the setting of the story. Every spring, they slowly made their way to the icy waters of the north. Hope carefully followed her mother on the long journey…..”",
+            "Use the kīwaha/teaching phrase “Kei runga noa atu koutou” (you’re (3 or more) the best!) throughout the lesson."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Introduce the new grapheme ‘ur’. Write some words containing ‘ur’ and demonstrate sounding them out, drawing attention to the /ur/ sound.",
+            "“Today’s sound has two letters that make only one sound” (you could tell the children we call this a digraph). “Today we are looking at the letters ‘u’ and ‘r’ which together make the sound /ur/. Let’s read some words that have the /ur/ sound.” Write target words on the board and read through, drawing attention to the /ur/ digraph.",
+            "Target words: lurk, turn, burns, fur, surf, hurt",
+            "Use the words in a short sentence to reinforce their meaning.",
+            "Segmenting and Blending: Encourage children to segment and blend words.",
+            "Teaching Activity: Word Bingo",
+            "Work with the whole class or a large group. Pass out the bingo boards to small groups of children and ask them to help each other identify the words on their board as you segment them. Segment a word. Ask children to blend the word as a group. If the word is on their bingo board, they can put a counter on the square. Repeat with other words from bingo boards until you have a winner. Aim to segment and find 6-8 words before a group wins. E.g., “I am going to sound out a word and you are going to look for it on your bingo boards. Listen as I sound out the word: /l-ur-k/. What word did I sound out? (children say ‘lurk’). If ‘lurk’ is on your bingo board you can cover it with a counter”.",
+            "Optional Extensions: Allow children to work in pairs or individually. Invite a child who needs practice at segmenting words to help you be the “bingo caller” and help the child segment the word for the class to guess the word.",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "On the board: Using the class whiteboard, complete a manipulation chain activity.",
+            "Draw 3‐4 large squares to use as spaces to write the letter/s (grapheme) that represent each phoneme in the word. Write the grapheme in each square, modelling the phoneme as you write, and start a manipulation chain, changing one sound each time. Focus mostly on changes to the initial and final sounds in each word. Children should be writing the target words on their whiteboard as the teacher models the chain on the board. Ensure children write the new word before you demonstrate, so they don’t just copy what’s on the board.",
+            "Continue modelling sound changes on the class whiteboard as children write the chains on their whiteboards, as necessary. Always explicitly draw attention to the letter, sound, and where the change in the word has happened. You may like to use a helper to rub out the letter and/or write new letters in, or run this as a teacher‐led activity.",
+            "Use consistent language as you work through the chains.",
+            "For example:",
+            "This says curb,",
+            "If this says curb, spell curd",
+            "If this says curd, spell curl",
+            "Example chains:",
+            "Easier chains:",
+            "curb > curd > curl > furl > hurl > hurt > yurt > burt > burn > turn",
+            "surf > turf > turn > burn > urn > turn > burn > burns > urns",
+            "Harder chain:",
+            "hurt > burt > burn > urn > churn > church > lurch > lurk > lurks",
+            "Aim for at least 2 manipulation chains with 10 sound changes in each chain"
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "curb",
+              "curd",
+              "curl",
+              "furl",
+              "hurl",
+              "hurt",
+              "yurt",
+              "burt",
+              "burn",
+              "turn"
+            ],
+            [
+              "surf",
+              "turf",
+              "turn",
+              "burn",
+              "urn",
+              "turn",
+              "burn",
+              "burns",
+              "urns"
+            ],
+            [
+              "hurt",
+              "burt",
+              "burn",
+              "urn",
+              "churn",
+              "church",
+              "lurch",
+              "lurk",
+              "lurks"
+            ]
+          ]
+        },
+        {
+          "type": "word-reveal",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Target Words",
+          "words": [
+            "lurk",
+            "turn",
+            "burns",
+            "fur",
+            "surf",
+            "hurt"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Use the Taumata 4, Week 4 PowerPoint Memory Game using ‘ur’ words with and without ‘-ing’ suffix.",
+            "Word List: turning, burning, bursting, curling, surfing, returning, hurling, unfurling, lurking",
+            "Begin by explicitly teaching the meaning of the ‘-ing’ suffix with words like ‘turning’ and ‘burning’. Emphasise that these words are made from a root word and the ‘-ing’ suffix.",
+            "Explain: “‘-ing’ is a suffix that can be added to the end of a verb word. It changes the tense of the word to mean an action is happening now or is continuously happening. For example: I am turning. He was turning.”",
+            "Use the PowerPoint with the following word tiles: ‘ur’ words with and without the ‘-ing’ suffix.",
+            "Ask a child to choose a card by telling you the number. Drag the card away by clicking and holding the coloured part of the square (not the number itself). Reveal the card underneath. Support the child to decode the word. The child chooses a second card. Again, move the coloured square and reveal the word for them to decode. If they get a match (i.e. the root word and the root word + ‘-ing’) delete the coloured squares. If they don’t get a match, drag the coloured square back over the word.",
+            "Repeat until the class has found all of the matching pairs."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing: Class Read Aloud",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Reading and spelling: Use your chosen activity to explicitly link the skill building activities to a reading or writing activity.",
+            "Teaching Activity: Class Read Aloud",
+            "Use one of the decodable texts or a book from previous weeks, as a class reading activity. Use a data projector, TV screen or print out the story in a large print form. Check the website for PowerPoint versions of the decodable texts to use on a big screen.",
+            "Draw children’s attention to the words that include the target orthographic pattern/s.",
+            "Use phoneme segmenting and blending skills to practice decoding target words.",
+            "Draw attention to print concepts as appropriate.",
+            "Remember to help children integrate their phonological and morphological awareness skills with other text and meaning cues to help them read unfamiliar words.",
+            "Suggested reader: Lurking in the Dark",
+            "See here for digital version to share on big screen.",
+            "Book can also be located on https://instructionalseries.tki.org.nz/Instructional-Series/Ready-to-Read-Phonics-Plus"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "‘or’",
+      "day": "DAY 2",
+      "teachingSummary": "This week introduces the phoneme/grapheme /or/, represented by ‘or’, as in ‘short’ and ‘torn’. You will continue to explore adverbs during your shared book. Complete the Morphological Awareness and Orthographic Patterns activity focused on previously taught suffixes.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 2",
+            "Contextualise: Summarise the story as a whole using the six story elements. Place the story structure element word cards on the whiteboard and point to these words as you summarise the story.",
+            "Unpack: After summarising the story, use questions to elicit adverbs from the children.",
+            "For example, for Hope the Whale, you could ask: “do you think the whales swam gracefully or clumsily in the ocean? (gracefully); do you think blue whales sing loudly or quietly? (loudly); Can you think of an adverb to describe how Hope would have followed her mum on the journey?” (e.g., closely, carefully).",
+            "You might ask the children to create complete sentences for these questions to provide an opportunity to use adverbs in sentences.",
+            "Reconstruct: Optional: choose an activity where the children work together to reconstruct the story using the six story structure elements words with a focus on trying to use adverbs in their retell. Refer above for example activities for this part of the lesson.",
+            "Use the kīwaha/teaching phrase “Kei runga noa atu koutou” (you’re (3 or more) the best!) throughout the lesson."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Introduce the new grapheme ‘or’. Write some words containing ‘or’ and demonstrate sounding them out, drawing attention to the /or/ sound.",
+            "“Today’s sound has two letters that make only one sound” (you could tell the children we call this a digraph). “Today we are looking at the letters ‘o’ and ‘r’ which together make the sound /or/. Let’s read some words that have the /or/ sound.” Write target words on the board and read through, drawing attention to the /or/ digraph.",
+            "Target words: cord, fork, torn, torch, horn, short",
+            "Teaching Activity: Phoneme- Grapheme Segmentation",
+            "Word List: pork, corn, worn, fort, torch, sport, short, sort, horse.",
+            "Display the teacher copy of the Phoneme Segmentation sheet on the board, (available on the Learn site).",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "On the board: Using the class whiteboard, complete a manipulation chain activity.",
+            "Draw 3‐4 large squares to use as spaces to write the letter/s (grapheme) that represent each phoneme in the word. Write the grapheme in each square, modelling the phoneme as you write, and start a manipulation chain, changing one sound each time. Focus mostly on changes to the initial and final sounds in each word. Children should be writing the target words on their whiteboard as the teacher models the chain on the board. Ensure children write the new word before you demonstrate, so they don’t just copy what’s on the board.",
+            "Continue modelling sound changes on the class whiteboard as children write the chains on their whiteboards, as necessary. Always explicitly draw attention to the letter, sound, and where the change in the word has happened. You may like to use a helper to rub out the letter and/or write new letters in, or run this as a teacher‐led activity.",
+            "Use consistent language as you work through the chains.",
+            "For example:",
+            "This says fort,",
+            "If this says fort, spell forth",
+            "If this says forth, spell form",
+            "Example chains:",
+            "Easier chains:",
+            "for > ford > cord > corn > born > corn > cork > dork > dorm > form",
+            "dorm > form > ford > forth > ford > lord > lords > cords > fords > forms",
+            "Harder chains:",
+            "fort > forth > form > for > ford > fork > form > dorm > dork > dorks",
+            "sort > short > shorn > thorn > torn > torch > porch > pork > spork > stork",
+            "Aim for at least 2 manipulation chains with 10 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "for",
+              "ford",
+              "cord",
+              "corn",
+              "born",
+              "corn",
+              "cork",
+              "dork",
+              "dorm",
+              "form"
+            ],
+            [
+              "dorm",
+              "form",
+              "ford",
+              "forth",
+              "ford",
+              "lord",
+              "lords",
+              "cords",
+              "fords",
+              "forms"
+            ],
+            [
+              "fort",
+              "forth",
+              "form",
+              "for",
+              "ford",
+              "fork",
+              "form",
+              "dorm",
+              "dork",
+              "dorks"
+            ],
+            [
+              "sort",
+              "short",
+              "shorn",
+              "thorn",
+              "torn",
+              "torch",
+              "porch",
+              "pork",
+              "spork",
+              "stork"
+            ]
+          ]
+        },
+        {
+          "type": "word-reveal",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Target Words",
+          "words": [
+            "cord",
+            "fork",
+            "torn",
+            "torch",
+            "horn",
+            "short"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Teaching Activity: What’s My Job",
+            "Required resources: cut up ‘What’s my Job’ statement cards – Week 4 focus pairs.",
+            "Explain that in this game you are looking for pairs of statements that use the suffix -er.  Explain that one statement describes a job, and its buddy statement contains the job title. Write an example on the board to show them: e.g., I like to surf/I am a surfer",
+            "Hand out the cards to the children. Take turns reading all the cards out, supporting the child to decode the words if necessary. Then get the students to pair up with their buddy statement. This can be done as the students are reading the cards out one by one, or after all the cards have been read out to the group.",
+            "Continue until the class has found all the matching pairs."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing: Class Read Aloud",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Reading and spelling: Use your chosen activity to explicitly link the skill building activities to a reading or writing activity.",
+            "Teaching Activity: Class Read Aloud",
+            "Use one of the decodable texts or a book from previous weeks, as a class reading activity. Use a data projector, TV screen or print out the story in a large print form. Check the website for PowerPoint versions of the decodable texts to use on a big screen.",
+            "Draw children’s attention to the words that include the target orthographic pattern/s.",
+            "Use phoneme segmenting and blending skills to practice decoding target words.",
+            "Draw attention to print concepts as appropriate.",
+            "Remember to help children integrate their phonological and morphological awareness skills with other text and meaning cues to help them read unfamiliar words.",
+            "Suggested reader: ‘or’ loaded sentences",
+            "Download from Learn – Resources>Teaching Resources>Taumata 4>Digital Teaching Resources>Week 4 Loaded Sentences"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 3,
+      "title": "/er/ represented by ‘or’",
+      "day": "DAY 3",
+      "teachingSummary": "This lesson introduces the /er/ phoneme as represented by the ‘or’ grapheme in words like ‘work’ and ‘worm’. You will continue to explore adverbs during your shared book. Complete the Morphological Awareness and Orthographic Patterns activity focused on adding the ‘-ing’ suffix.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 3",
+            "Contextualise: Read the story: Use written prompts in the book to introduce and elaborate new vocabulary words.",
+            "Reconstruct: Summarise the story as a whole using the six story elements. Place the story structure element word cards on the whiteboard and point to these words as you summarise the story.",
+            "When summarising the story, include adverbs in your description of the actions or events of the story, e.g., if you have chosen the book, Lost in the Museum, you could say: “I’m going to retell the story in my own words. In my retell, I am going to use describing words called adverbs, to tell you more about the actions of the story. Adverbs describe verbs or doing words. Raise your hand when I use an adverb in my retell. Watch and listen carefully.",
+            "In the story, Lost in the Museum, the problem is that Pāpa is missing. Their plan is to find Pāpa. First, Pāpa’s whānau worriedly ask the museum host for help. Next, they start to carefully search the museum for Pāpa….”",
+            "Children might then like to retell the story to a peer, in a small group or to the class, after the teacher’s model."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Introduce /er/ represented by ‘or’.",
+            "“We have learnt about the /or/ sound made by ‘or’ in words like ‘cord’, ‘fork’, and ‘short’. ‘or’ can also make an /er/ sound. We can hear this sound in words like “work” and “worm”. Let’s read some words that have the /or/ sound. When we see ‘or’ and ‘w’ together at the start of a word, the ‘or’ usually makes the /er/ sound. Write target words on the board and read through, drawing attention to the /or/ digraph and the ‘w’ at the start of the word.",
+            "Target words: work, worst, world, worm, worth, word",
+            "Draw attention to the position of the ‘or’ (/er/) phoneme/grapheme in the target words. E.g. “When we hear an /er/ sound after a /w/ sound it will usually be made with ‘or’.",
+            "Segmenting and Blending: Encourage children to segment and blend words.",
+            "Teaching Activity: Word Bingo",
+            "Work with the whole class or a large group. Pass out the bingo boards to small groups of children and ask them to help each other identify the words on their board as you segment them. Segment a word. Ask children to blend the word as a group. If the word is on their bingo board, they can put a counter on the square. Repeat with other words from bingo boards until you have a winner. Aim to segment and find 6-8 words before a group wins. E.g., “I am going to sound out a word and you are going to look for it on your bingo boards. Listen as I sound out the word: /p-ai-n/. What word did I sound out? (children say ‘pain’). If ‘pain’ is on your bingo board you can cover it with a counter”.",
+            "Optional Extensions: Allow children to work in pairs or individually. Invite a child who needs practice at segmenting words to help you be the “bingo caller” and help the child segment the word for the class to guess the word.",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "On the board: Using the class whiteboard, complete a manipulation chain activity.",
+            "Draw 3‐4 large squares to use as spaces to write the letter/s (grapheme) that represent each phoneme in the word. Write the grapheme in each square, modelling the phoneme as you write, and start a manipulation chain, changing one sound each time. Focus mostly on changes to the initial and final sounds in each word. Children should be writing the target words on their whiteboard as the teacher models the chain on the board. Ensure children write the new word before you demonstrate, so they don’t just copy what’s on the board.",
+            "Continue modelling sound changes on the class whiteboard as children write the chains on their whiteboards, as necessary. Always explicitly draw attention to the letter, sound, and where the change in the word has happened. You may like to use a helper to rub out the letter and/or write new letters in, or run this as a teacher‐led activity.",
+            "Use consistent language as you work through the chains.",
+            "For example:",
+            "This says words,",
+            "If this says words, spell word",
+            "If this says word, spell worm",
+            "Example chains:",
+            "Easier chain:",
+            "words > word > worm > worth > work > works > worms > worm",
+            "Harder chain:",
+            "worth > word > words > word > world > worlds",
+            "Aim for at least 2 manipulation chains with at least 5 sound changes in each chain"
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "words",
+              "word",
+              "worm",
+              "worth",
+              "work",
+              "works",
+              "worms",
+              "worm"
+            ],
+            [
+              "worth",
+              "word",
+              "words",
+              "word",
+              "world",
+              "worlds"
+            ]
+          ]
+        },
+        {
+          "type": "word-reveal",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Target Words",
+          "words": [
+            "work",
+            "worst",
+            "world",
+            "worm",
+            "worth",
+            "word"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Practice reading sentences aloud to encourage transfer of morphological and orthographic knowledge to reading.",
+            "Write the sentences on the board or type and display on a big screen. As a class, read the sentences together, decoding through unknown words and re-reading a few times to build accuracy and fluency. Point out the target phonemes/graphemes and relevant spelling patterns.",
+            "We are working hard in class.",
+            "I can see a worm in the dirt.",
+            "Can you spell that word?",
+            "Harry can buy $10 worth of lollies.",
+            "Optional Extension: Write the word and highlight the target: After reading the sentence/s aloud together, ask the children to write down the word with the target phoneme/grapheme/morpheme and underline or highlight the target."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing: Class Read Aloud",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Reading and spelling: Use your chosen activity to explicitly link the skill building activities to a reading or writing activity.",
+            "Teaching Activity: Class Read Aloud",
+            "Use one of the decodable texts or a book from previous weeks, as a class reading activity. Use a data projector, TV screen or print out the story in a large print form. Check the website for PowerPoint versions of the decodable texts to use on a big screen.",
+            "Draw children’s attention to the words that include the target orthographic pattern/s.",
+            "Use phoneme segmenting and blending skills to practice decoding target words.",
+            "Draw attention to print concepts as appropriate.",
+            "Remember to help children integrate their phonological and morphological awareness skills with other text and meaning cues to help them read unfamiliar words.",
+            "Suggested reader: ‘or’ loaded sentences",
+            "Download from Learn – Resources>Teaching Resources>Taumata 4>Digital Teaching Resources>Week 4 Loaded Sentences"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 4,
+      "title": "Revise ‘ur’ and ‘or’",
+      "day": "DAY 4",
+      "teachingSummary": "This lesson revises the /er/, /or/, and /ur/ phonemes as represented by the graphemes ‘or’ and ‘ur’ in words like ‘work’, ‘torn’, and ‘surf’. You will continue to explore adverbs during your shared book. Complete the Morphological Awareness and Orthographic Patterns activity focused on adding the ‘-s’ suffix (third person singular).",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 4",
+            "Contextualise: Summarise the story as a whole using the six story elements. Place the story structure element word cards on the whiteboard and point to these words as you summarise the story.",
+            "Unpack: After summarising the story, use questions to elicit adverbs from the children.",
+            "For example, for Lost in the Museum: “Do you think the children touched the pounamu at the museum gently or roughly? (gently); Can you think of an adverb to describe how Mum drove the Britten bike? (answers will vary, e.g., skillfully, quickly, speedily); How do you think the vaka (canoe) moved through the lagoon?” (answers will vary, e.g., swiftly, gracefully, slowly).",
+            "You might ask the children to create complete sentences for these questions to provide an opportunity to use adverbs in sentences.",
+            "Reconstruct: Optional: choose an activity where the children work together to reconstruct the story using the six story structure elements words with a focus on trying to use adverbs in their retell. Refer above for example activities for this part of the lesson."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Revise the ‘or’ (/er/ and /or/) and ‘ur’ phonemes/graphemes. Write a few of each target word on the board and draw attention to the target grapheme/phoneme.",
+            "Teaching Activity: Phoneme-Grapheme Segmentation",
+            "Word List: lurk, burn, curl, cord, horn, worm, work",
+            "Display the teacher copy of the Phoneme Segmentation sheet on the board, (available on the Learn site).",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "On the board: Using the class whiteboard, complete a manipulation chain activity.",
+            "Draw 3‐4 large squares to use as spaces to write the letter/s (grapheme) that represent each phoneme in the word. Write the grapheme in each square, modelling the phoneme as you write, and start a manipulation chain, changing one sound each time. Focus mostly on changes to the initial and final sounds in each word. Children should be writing the target words on their whiteboard as the teacher models the chain on the board. Ensure children write the new word before you demonstrate, so they don’t just copy what’s on the board.",
+            "Continue modelling sound changes on the class whiteboard as children write the chains on their whiteboards, as necessary. Always explicitly draw attention to the letter, sound, and where the change in the word has happened. You may like to use a helper to rub out the letter and/or write new letters in, or run this as a teacher‐led activity.",
+            "Use consistent language as you work through the chains.",
+            "For example:",
+            "This says dorm,",
+            "If this says dorm, spell form",
+            "If this says form, spell ford",
+            "Easier chain:",
+            "dorm > form > ford > forth > ford > lord > lords > cords > fords > forms",
+            "Harder chain:",
+            "hurt > burt > burn > urn > churn > church > lurch > lurk > lurks",
+            "Aim for at least 2 manipulation chains with 10 sound changes in each chain"
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "dorm",
+              "form",
+              "ford",
+              "forth",
+              "ford",
+              "lord",
+              "lords",
+              "cords",
+              "fords",
+              "forms"
+            ],
+            [
+              "hurt",
+              "burt",
+              "burn",
+              "urn",
+              "churn",
+              "church",
+              "lurch",
+              "lurk",
+              "lurks"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Teaching Activity: How Many Words Can We Make?",
+            "Word List: lurk + ing, hurt + ing, curl + ing, burn + ing, work + ing",
+            "Revise the suffix ‘-ing. “A suffix is a group of letters that we add to the end of a word to change its meaning. We add ‘-ing’ when we want to describe how an action is occurring right now.”",
+            "Write the base words on the board. Work through these one at a time – giving children turns to create a new word by adding the suffix card next to a base word.",
+            "Extension: write short sentences on the board and get children to identify the suffix in each word.",
+            "E.g.,",
+            "The cat was lurking in the dark.",
+            "Her arm was hurting after she broke it.",
+            "The mist was curling around the trees.",
+            "The fire was burning brightly.",
+            "The children were working hard on their reading."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing: Class Read Aloud",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Reading and spelling: Use your chosen activity to explicitly link the skill building activities to a reading or writing activity.",
+            "Teaching Activity: Class Read Aloud",
+            "Use one of the decodable texts or a book from previous weeks, as a class reading activity. Use a data projector, TV screen or print out the story in a large print form. Check the website for PowerPoint versions of the decodable texts to use on a big screen.",
+            "Draw children’s attention to the words that include the target orthographic pattern/s.",
+            "Use phoneme segmenting and blending skills to practice decoding target words.",
+            "Draw attention to print concepts as appropriate.",
+            "Remember to help children integrate their phonological and morphological awareness skills with other text and meaning cues to help them read unfamiliar words.",
+            "Suggested reader: Lurking in the Dark or ‘or’ loaded sentences",
+            "Download from Learn – Resources>Teaching Resources>Taumata 4>Digital Teaching Resources>Week 4 Loaded Sentences or https://instructionalseries.tki.org.nz/Instructional-Series/Ready-to-Read-Phonics-Plus"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    }
+  ]
+}

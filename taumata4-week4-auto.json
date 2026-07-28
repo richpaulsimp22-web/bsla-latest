@@ -1,0 +1,491 @@
+{
+  "taumataId": "taumata1",
+  "taumata": "Taumata 1",
+  "week": "1",
+  "weekLabel": "Week 1",
+  "weeklyOverview": {
+    "videoNote": "Watch the class demonstration of teaching activities in Week 1 before commencing: Dr Andy Vosslamber teaching whole class lesson (LEARN, Module 3: BSLA Tier 1/Classroom Implementation).",
+    "teachingSummary": "This week introduces the 'm' and 'd' phonemes and graphemes as in 'mat' and 'dad'. You will introduce te reo Māori kupu starting with 'm'. Oral narrative teaching will focus on your selected children's story book, with systematic vocabulary elaboration as you read.",
+    "teachingNotes": "When introducing graphemes and phonemes to children, draw attention to the correct mouth position and correct pronunciation of the sound. Be careful not to add a schwa sound at the end (say /m/, not 'muh'). See the pronunciation guide on the BSLA LEARN site (Resources > General Teaching Resources).",
+    "resources": [
+      "Selected story book with target vocabulary on post-it notes inside the story",
+      "Large letter cards for m and d (lower and uppercase)",
+      "Target picture card words (English): mop, mat, mad, map, men, dog, dig, dad, dot, den",
+      "Target picture card words (te reo Māori): marama, manu, moe",
+      "Container to hide picture cards (e.g. magic hat, kete, or colourful box)",
+      "Class segmentation board and magnetic counters",
+      "Leaves from resource kete for leaf game activity",
+      "Personal whiteboards and markers for advanced learners",
+      "Old MacDonald segmentation activity",
+      "Suggested readers: Mud, Mud, Mud; Mot and Don; Dad and the Tap; Mud on Don; Dig the Mud"
+    ]
+  },
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "'m'",
+      "day": "DAY 1",
+      "teachingSummary": "This lesson introduces the 'm' phoneme/grapheme as in 'mat'. You will introduce te reo Māori kupu starting with the 'm' phoneme. You will develop recall skills and elaborate on target vocabulary during the reading of your quality children's book.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Oral Narrative and Vocabulary Development with Book",
+          "objective": "Learning about new words, developing listening and oral narrative skills.",
+          "teacherScript": [
+            "Read the story: use written prompts in the book you have selected to introduce and elaborate new vocabulary words.",
+            "Recall the story: ask children to share something they remember from the story with a friend. Support children with limited oral language skills by using the storybook pictures as prompts.",
+            "\"What can you see on this page?\" — use language elicitation and feedback strategies to extend children's language.",
+            "Consider introducing the kīwaha/teaching phrase \"Haere mai tamariki mā\" (come here children) as you call the children to listen to the story."
+          ]
+        },
+        {
+          "type": "phoneme-intro",
+          "title": "Introduce Target Grapheme–Phoneme",
+          "objective": "Identifying sounds in words and matching phonemes with graphemes.",
+          "grapheme": "m",
+          "phoneme": "/m/",
+          "teacherScript": [
+            "This is the letter 'm' (letter name) and it makes a /m/ sound.",
+            "Watch me write the letter m (use lowercase to begin with, and write m on the whiteboard).",
+            "This is the letter 'm' that makes the /m/ sound. Let's say the sound together: /m/ (use clear articulation — say 'mm', avoid adding a vowel such as 'mi' or 'muh' — encourage children to watch your mouth as you make the sound).",
+            "Let's listen to some words that start with /m/."
+          ],
+          "targetWords": [
+            { "word": "mop", "sentence": "We use a mop to clean the floor. Mop starts with /m/." },
+            { "word": "mat", "sentence": "Mat starts with /m/." },
+            { "word": "mad", "sentence": "Mad starts with /m/." },
+            { "word": "map", "sentence": "Map starts with /m/." },
+            { "word": "men", "sentence": "Men starts with /m/." }
+          ],
+          "teReoWords": [
+            { "word": "marama", "meaning": "moon" },
+            { "word": "manu", "meaning": "bird" },
+            { "word": "moe", "meaning": "sleep" }
+          ],
+          "extension": "Invite children to tell you words they know that start with /m/. Ask them to write /m/ words on their personal whiteboards — praise them for their skills."
+        },
+        {
+          "type": "sound-sort",
+          "title": "Sound Sort with Phoneme–Grapheme",
+          "objective": "Use /m/ words as target words and /d/ words as distractors.",
+          "teacherScript": [
+            "We are listening for words that start with /m/. This letter makes the /m/ sound.",
+            "Pick out the picture: place picture cards inside a \"special\" container. Ask a child to pull out a word, say its name, and the class helps identify if it starts with /m/.",
+            "\"Does dog start with /m/? No! Does mop start with /m/? Yes! Let's check.\" Turn the card over, draw attention to the letter 'm' at the start of the word."
+          ],
+          "targetPhoneme": "m",
+          "distractorPhoneme": "d",
+          "words": [
+            { "word": "mop", "isTarget": true },
+            { "word": "mat", "isTarget": true },
+            { "word": "marama", "isTarget": true },
+            { "word": "manu", "isTarget": true },
+            { "word": "dog", "isTarget": false },
+            { "word": "dad", "isTarget": false }
+          ],
+          "extension": "Invite children to write some of the target 'm' words on blank cards and place them into the container to use as target words."
+        },
+        {
+          "type": "segmenting",
+          "title": "Phoneme Segmenting",
+          "teacherScript": [
+            "This is a picture of a map. Map has three sounds, /m-a-p/ (hold up a finger for each phoneme). Now you try.",
+            "Call out two other words that have two or four phonemes to avoid segmenting only 3-phoneme target words."
+          ],
+          "words": [
+            { "word": "map", "phonemes": ["m", "a", "p"] },
+            { "word": "mat", "phonemes": ["m", "a", "t"] },
+            { "word": "men", "phonemes": ["m", "e", "n"] },
+            { "word": "me", "phonemes": ["m", "e"] },
+            { "word": "mops", "phonemes": ["m", "o", "p", "s"] }
+          ]
+        },
+        {
+          "type": "blending",
+          "title": "Phoneme Blending",
+          "teacherScript": [
+            "This time I will say a word slowly and see if you can guess what word I am saying (cover the picture card with your hand).",
+            "Say the word slowly, with a brief pause between phonemes. Scaffold as necessary by blending the sounds until children guess the word. Once guessed, show the picture and the written word."
+          ],
+          "words": [
+            { "word": "mop", "phonemes": ["m", "o", "p"] },
+            { "word": "mat", "phonemes": ["m", "a", "t"] },
+            { "word": "mad", "phonemes": ["m", "a", "d"] },
+            { "word": "map", "phonemes": ["m", "a", "p"] }
+          ]
+        },
+        {
+          "type": "old-macdonald",
+          "title": "Old MacDonald",
+          "teacherScript": [
+            "Sing 'Old MacDonald Had a Farm' once through. Then sing it again to segment and blend easy, familiar words.",
+            "\"Now let's practice breaking words into their individual sounds (phonemes), see if you can guess the animals on Old MacDonald's farm.\"",
+            "Sing: 'Old MacDonald had a farm, ei-ei-o, and on his farm he had a... /d-o-g/'. Verbally segment the sounds, using fingers for each phoneme. \"What animal did Old MacDonald have?\" Children blend /d-o-g/ to answer \"a dog!\""
+          ],
+          "words": [
+            { "word": "dog", "phonemes": ["d", "o", "g"] },
+            { "word": "cat", "phonemes": ["c", "a", "t"] },
+            { "word": "cow", "phonemes": ["c", "ow"] },
+            { "word": "pig", "phonemes": ["p", "i", "g"] },
+            { "word": "sheep", "phonemes": ["sh", "ee", "p"] },
+            { "word": "horse", "phonemes": ["h", "or", "se"] }
+          ],
+          "extension": "Invite children to segment words from animal pictures for the class to guess the animal."
+        },
+        {
+          "type": "find-target-word",
+          "title": "Find the Target Word (Level 1)",
+          "objective": "Transfer PA knowledge to a reading and spelling activity.",
+          "teacherScript": [
+            "Select one target word card and one distractor word card (e.g. map, dog), placed well apart. Read both words to the children, then ask them to shut their eyes while you shuffle the cards.",
+            "\"Which word says map?\" Reinforce: \"Yes, this word says map. I hear /m/ at the start of map and this letter makes the /m/ sound.\"",
+            "Aim for at least 5 target words, including some te reo Māori target words."
+          ],
+          "wordPairs": [
+            { "target": "map", "distractor": "dog" },
+            { "target": "mat", "distractor": "dad" },
+            { "target": "manu", "distractor": "dot" }
+          ],
+          "extension": "Select two target words for each turn (e.g. map vs men) so children must listen to all phonemes to choose correctly. Ask children to write a sentence using one of the target words and read it to the class."
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities.",
+          "teacherScript": [
+            "Select an appropriate decodable text for children to read in a small group, following the separate small group reading lesson plan.",
+            "Suggested readers: Mud, Mud, Mud; Mot and Don; Dad and the Tap; Mud on Don; Dig the Mud."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "'d'",
+      "day": "DAY 2",
+      "teachingSummary": "This lesson introduces the 'd' phoneme/grapheme as in 'dad'. You will develop summarising skills and revise target vocabulary during the retelling of your quality children's book.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Oral Narrative and Vocabulary Development with Book",
+          "objective": "Learning about new words, developing listening and oral narrative skills.",
+          "teacherScript": [
+            "\"Haere mai tamariki mā (come here children).\"",
+            "Summarise the story: retell the story in summary form, using the pictures as prompts. Encourage children to help you retell the story.",
+            "\"This is a story about ____. Let's remember what happened at the start/in the middle/at the end of the story. Then what happened?\" Be sure to include the pages with target vocabulary — provide a definition and use it in a sentence.",
+            "Support children with limited oral language skills by using the storybook pictures as prompts, e.g., \"what can we see on this page?\""
+          ]
+        },
+        {
+          "type": "phoneme-intro",
+          "title": "Introduce Target Letter Sound",
+          "objective": "Identifying sounds in words and matching phoneme with grapheme.",
+          "grapheme": "d",
+          "phoneme": "/d/",
+          "teacherScript": [
+            "This is the letter 'd' (letter name) and it makes a /d/ sound.",
+            "Watch me write the letter 'd' (use lowercase to begin with, write d on the whiteboard).",
+            "This is the letter d that makes the /d/ sound. Let's say the sound together: /d/ (avoid adding a vowel such as 'duh' — encourage children to watch your mouth).",
+            "Let's listen to some words that start with /d/."
+          ],
+          "targetWords": [
+            { "word": "dog", "sentence": "Dog starts with /d/." },
+            { "word": "dad", "sentence": "Dad starts with /d/." },
+            { "word": "dot", "sentence": "A dot is small and round. Dot starts with /d/." },
+            { "word": "den", "sentence": "Den starts with /d/." },
+            { "word": "dig", "sentence": "Dig starts with /d/." }
+          ],
+          "teReoWords": [],
+          "extension": "Invite children to tell you words they know that start with /d/. Ask them to write /d/ words on their personal whiteboards."
+        },
+        {
+          "type": "sound-sort",
+          "title": "Sound Sort",
+          "objective": "Identify whether words start with 'd' or 'm', focusing this time on the /d/ words.",
+          "teacherScript": [
+            "Place picture cards inside a \"special\" container. Ask a child to pull out a word, say its name, and identify if it starts with /d/.",
+            "\"Does mat start with /d/? No! Mat starts with /m/. Does dot start with /d/? Yes! Let's check.\""
+          ],
+          "targetPhoneme": "d",
+          "distractorPhoneme": "m",
+          "words": [
+            { "word": "dog", "isTarget": true },
+            { "word": "dad", "isTarget": true },
+            { "word": "dot", "isTarget": true },
+            { "word": "den", "isTarget": true },
+            { "word": "mat", "isTarget": false },
+            { "word": "map", "isTarget": false }
+          ],
+          "extension": "Invite children to write some of the target 'd' words on blank cards to use as target words without pictures."
+        },
+        {
+          "type": "segmenting",
+          "title": "Phoneme Segmenting",
+          "teacherScript": [
+            "This is a picture of a den. Den has three sounds, /d-e-n/ (hold up a finger for each phoneme). Now you try.",
+            "Also add in 2 and 4 phoneme words, e.g. day /d-ay/ (2 phonemes), dots /d-o-t-s/ (4 phonemes)."
+          ],
+          "words": [
+            { "word": "den", "phonemes": ["d", "e", "n"] },
+            { "word": "dig", "phonemes": ["d", "i", "g"] },
+            { "word": "dot", "phonemes": ["d", "o", "t"] },
+            { "word": "day", "phonemes": ["d", "ay"] },
+            { "word": "dots", "phonemes": ["d", "o", "t", "s"] }
+          ]
+        },
+        {
+          "type": "blending",
+          "title": "Phoneme Blending",
+          "teacherScript": [
+            "This time I will say a word slowly and see if you can guess what word I am saying (cover the picture card with your hand). /d-e-n/ — say the word slowly, with only a very brief pause between phonemes.",
+            "Scaffold as necessary by blending the sounds until the children guess the word."
+          ],
+          "words": [
+            { "word": "den", "phonemes": ["d", "e", "n"] },
+            { "word": "dog", "phonemes": ["d", "o", "g"] },
+            { "word": "dot", "phonemes": ["d", "o", "t"] },
+            { "word": "dad", "phonemes": ["d", "a", "d"] }
+          ]
+        },
+        {
+          "type": "segmenting-board",
+          "title": "Class Segmentation Boards",
+          "teacherScript": [
+            "Say the word, then demonstrate how to segment it into phonemes by placing a token on a square each time you say a phoneme. Once segmented, blend the phonemes to read the word.",
+            "\"Listen for the sounds in dig: d-i-g\" (representing each phoneme with a block or counter). \"Dig — there are three sounds in dig.\"",
+            "Work together as a class: invite a child to select a word, say it, then help move the counters as you segment it into phonemes.",
+            "Choose one word to write on the board using segmentation skills, e.g. \"I will write the word 'dad'. Listen for the sounds as I write the word /d-a-d/. This word says 'dad'. Dad loves to watch rugby.\""
+          ],
+          "words": [
+            { "word": "dog", "phonemes": ["d", "o", "g"] },
+            { "word": "dot", "phonemes": ["d", "o", "t"] },
+            { "word": "den", "phonemes": ["d", "e", "n"] },
+            { "word": "map", "phonemes": ["m", "a", "p"] },
+            { "word": "men", "phonemes": ["m", "e", "n"] },
+            { "word": "mud", "phonemes": ["m", "u", "d"] }
+          ],
+          "extension": "Ask children to segment other /d/ words with 4 and 5 phonemes: desk /d-e-s-k/; drink /d-r-i-n-k/; drip /d-r-i-p/; dress /d-r-e-ss/."
+        },
+        {
+          "type": "find-target-word",
+          "title": "Find the Target Word (Level 1)",
+          "objective": "Transfer PA knowledge to a reading and spelling activity. This time include both 'd' and 'm' words as targets.",
+          "teacherScript": [
+            "Select two target words (e.g. map, dog), placed well apart. Read both words, then ask children to shut their eyes while you shuffle the cards.",
+            "\"Which word says map? Yes, this word says map. I hear /m/ at the start of map.\" Re-shuffle. \"Which word says dog? Yes, I hear /d/ at the start of dog.\""
+          ],
+          "wordPairs": [
+            { "target": "map", "distractor": "dog" },
+            { "target": "den", "distractor": "mat" },
+            { "target": "dot", "distractor": "men" }
+          ],
+          "extension": "Select two target words that both start with 'd' (e.g. den and dot) so children must listen to all the phonemes."
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities.",
+          "teacherScript": [
+            "Select an appropriate decodable text for children to read in a small group, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 3,
+      "title": "'m' 'd'",
+      "day": "DAY 3",
+      "teachingSummary": "This lesson revises the 'm' and 'd' phoneme/grapheme as in 'man' and 'dog'. You will develop recall skills and revise target vocabulary during a quality children's book activity.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Oral Narrative and Vocabulary Development with Book",
+          "objective": "Learning about new words, developing listening and oral narrative skills.",
+          "teacherScript": [
+            "\"Haere mai tamariki mā (come here children).\"",
+            "Read the story: use written prompts to elaborate new vocabulary words.",
+            "Recall the story: ask children to share something they remember with a friend. Use storybook pictures as prompts, e.g. \"what can we see on this page?\""
+          ]
+        },
+        {
+          "type": "phoneme-intro",
+          "title": "Revise Target Phoneme–Grapheme Connection",
+          "objective": "Identifying sounds in words and matching phoneme with grapheme.",
+          "grapheme": "m / d",
+          "phoneme": "/m/ /d/",
+          "teacherScript": [
+            "Watch me write the letter 'm'. This is the letter 'm' and it makes a /m/ sound (write a large lowercase 'm' on the left side of the whiteboard). Let's listen to words that start with /m/.",
+            "Quickly work through all the 'm' target words, saying each word as you hold up the picture card, then show the word on the reverse.",
+            "Watch me write the letter 'd'. This is the letter 'd' and it makes a /d/ sound (write a large lowercase 'd' on the right side of the whiteboard). Let's listen to words that start with /d/.",
+            "Quickly work through all the 'd' target words the same way."
+          ],
+          "targetWords": [
+            { "word": "mop", "sentence": "Revise: mop starts with /m/." },
+            { "word": "mat", "sentence": "Revise: mat starts with /m/." },
+            { "word": "dog", "sentence": "Revise: dog starts with /d/." },
+            { "word": "dad", "sentence": "Revise: dad starts with /d/." }
+          ],
+          "teReoWords": [
+            { "word": "marama", "meaning": "moon" },
+            { "word": "manu", "meaning": "bird" }
+          ],
+          "extension": ""
+        },
+        {
+          "type": "sound-sort",
+          "title": "Word Sort — Card Distribution",
+          "objective": "Instead of a secret container, distribute the 'm' and 'd' cards to children or pairs of children in the group.",
+          "teacherScript": [
+            "Invite children to say their word and think about whether it starts with /m/ or /d/. Support as necessary.",
+            "Invite children up to the board to place their word under the m or d letter. Check by turning the card over and focusing on the first grapheme and phoneme.",
+            "\"Great work! Your word is mop — mop starts with /m/. This word says mop. I see the letter m that makes a /m/ sound at the start of the word.\""
+          ],
+          "targetPhoneme": "m",
+          "distractorPhoneme": "d",
+          "words": [
+            { "word": "mop", "isTarget": true },
+            { "word": "map", "isTarget": true },
+            { "word": "men", "isTarget": true },
+            { "word": "dog", "isTarget": false },
+            { "word": "dot", "isTarget": false },
+            { "word": "den", "isTarget": false }
+          ],
+          "extension": ""
+        },
+        {
+          "type": "segmenting-board",
+          "title": "Segmentation Board",
+          "teacherScript": [
+            "Using a segmentation board on the whiteboard, segment m and d target words. Say the word, then place a token on a square each time you say a phoneme. Once segmented, blend the phonemes to read the word.",
+            "\"Listen for the sounds in dig: /d-i-g/. There are three sounds in dig.\"",
+            "Invite a child to select a word, say it, then help move the counters as you segment it into phonemes.",
+            "Choose one word to write on the board using segmentation skills, e.g. \"I will write the word 'mat'. Listen for the sounds as I write the word /m-a-t/. This word says 'mat'. We sit on the mat.\""
+          ],
+          "words": [
+            { "word": "dog", "phonemes": ["d", "o", "g"] },
+            { "word": "dot", "phonemes": ["d", "o", "t"] },
+            { "word": "den", "phonemes": ["d", "e", "n"] },
+            { "word": "map", "phonemes": ["m", "a", "p"] },
+            { "word": "men", "phonemes": ["m", "e", "n"] },
+            { "word": "mud", "phonemes": ["m", "u", "d"] }
+          ],
+          "extension": "Invite children to segment and blend other d and m words with 3, 4 and 5 phonemes: mist /m-i-s-t/; moon /m-oo-n/; drop /d-r-o-p/; mash /m-a-sh/; dream /d-r-ea-m/."
+        },
+        {
+          "type": "old-macdonald",
+          "title": "Old MacDonald",
+          "teacherScript": [
+            "Sing 'Old MacDonald Had a Farm' once through. Then sing it again to segment and blend easy, familiar words such as 'dog'.",
+            "\"Old MacDonald had a farm, ei-ei-o, and on his farm he had a... /d-o-g/.\" Verbally segment the sounds. \"What animal did Old MacDonald have?\" Children blend /d-o-g/ to answer \"a dog!\""
+          ],
+          "words": [
+            { "word": "dog", "phonemes": ["d", "o", "g"] },
+            { "word": "duck", "phonemes": ["d", "u", "ck"] },
+            { "word": "cat", "phonemes": ["c", "a", "t"] },
+            { "word": "cow", "phonemes": ["c", "ow"] },
+            { "word": "pig", "phonemes": ["p", "i", "g"] },
+            { "word": "sheep", "phonemes": ["sh", "ee", "p"] },
+            { "word": "horse", "phonemes": ["h", "or", "se"] },
+            { "word": "goat", "phonemes": ["g", "oa", "t"] },
+            { "word": "hen", "phonemes": ["h", "e", "n"] }
+          ],
+          "extension": "Invite children to segment words from animal pictures for others to guess the animal."
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities.",
+          "teacherScript": [
+            "Select an appropriate decodable text for children to read in a small group, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 4,
+      "title": "'m' 'd'",
+      "day": "DAY 4",
+      "teachingSummary": "This lesson revises the 'm' and 'd' phoneme/grapheme. You will revise target vocabulary during the reading of your story book.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Oral Narrative and Vocabulary Development with Book",
+          "objective": "Learning about new words, developing listening and oral narrative skills.",
+          "teacherScript": [
+            "\"Haere mai tamariki mā (come here children).\"",
+            "Summarise the story: retell the story in summary form, using the pictures as prompts. Be sure to include the pages with target vocabulary — provide a definition and use it in a sentence.",
+            "Encourage children to help you retell the story: \"This is a story about ____. Let's remember what happened at the start/in the middle/at the end of the story. Then what happened?\""
+          ]
+        },
+        {
+          "type": "phoneme-intro",
+          "title": "Revise Target Sounds",
+          "objective": "Identifying sounds in words and matching phoneme with grapheme.",
+          "grapheme": "m / d",
+          "phoneme": "/m/ /d/",
+          "teacherScript": [
+            "Let's listen to words that start with /m/ (holding up the large letter card m). Quickly work through all the /m/ target words, including the te reo Māori kupu, showing the picture then the word.",
+            "Now let's listen to words that start with /d/ (holding up the large letter card d). Quickly work through all the /d/ target words the same way."
+          ],
+          "targetWords": [
+            { "word": "mop", "sentence": "Revise: mop starts with /m/." },
+            { "word": "dog", "sentence": "Revise: dog starts with /d/." }
+          ],
+          "teReoWords": [
+            { "word": "moe", "meaning": "sleep" }
+          ],
+          "extension": ""
+        },
+        {
+          "type": "word-wizard",
+          "title": "Word Wizard",
+          "objective": "Generate words that start with 'm' or 'd', as a class or individually. Prompt as necessary for success.",
+          "teacherScript": [
+            "Hold up the letter m. \"Who can think of words that start with /m/?\"",
+            "Child calls out: \"Mum.\" Teacher: \"Mum — yes, mum starts with /m/.\"",
+            "Child calls out: \"Dog.\" Teacher: \"Good try, dog — I hear a /d/ sound at the start of dog. We are listening for words that start with /m/.\" (Give the child a target /m/ picture card.) \"Tell me what this is.\"",
+            "Child (given picture of a mop): \"Mop.\" Teacher: \"Mop — yes, mop starts with /m/ — great work!\"",
+            "Aim for at least 6 children to provide correct responses."
+          ],
+          "prompts": [
+            { "grapheme": "m", "examples": ["mum", "mop", "mat", "map", "men", "mad"] },
+            { "grapheme": "d", "examples": ["dog", "dad", "dot", "den", "dig"] }
+          ],
+          "extension": "Invite children to write /m/ words on their personal whiteboards."
+        },
+        {
+          "type": "leaf-game",
+          "title": "Leaf Game",
+          "teacherScript": [
+            "Invite children to sit in a circle. Hide target 'm' and 'd' cards under the large leaf cards in the middle of the circle.",
+            "Select a child to stand up, choose a leaf, find the picture card underneath, and segment the word out for the class to blend together and guess the word.",
+            "Use your fingers to prompt for each phoneme. For children who find this challenging, encourage them to identify just the first sound, then help sound out the word together as a class.",
+            "Aim for 10 items segmented and blended.",
+            "Choose one word to write on the board using segmentation skills, e.g. \"I will write the word dog — listen for the sounds as I write the word /d-o-g/. This word is dog. Some people have a dog for their pet.\""
+          ],
+          "words": [
+            { "word": "mop", "phonemes": ["m", "o", "p"] },
+            { "word": "mat", "phonemes": ["m", "a", "t"] },
+            { "word": "map", "phonemes": ["m", "a", "p"] },
+            { "word": "men", "phonemes": ["m", "e", "n"] },
+            { "word": "dog", "phonemes": ["d", "o", "g"] },
+            { "word": "dad", "phonemes": ["d", "a", "d"] },
+            { "word": "dot", "phonemes": ["d", "o", "t"] },
+            { "word": "den", "phonemes": ["d", "e", "n"] },
+            { "word": "dig", "phonemes": ["d", "i", "g"] },
+            { "word": "mad", "phonemes": ["m", "a", "d"] }
+          ],
+          "extension": "Invite children to take the teacher's role and write one of the target m or d words on the board for the class to read, then use it in a sentence."
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities.",
+          "teacherScript": [
+            "Select an appropriate decodable text for children to read in a small group, following the separate lesson plan."
+          ]
+        }
+      ]
+    }
+  ]
+}

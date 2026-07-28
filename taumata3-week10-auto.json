@@ -1,0 +1,398 @@
+{
+  "taumataId": "taumata5",
+  "taumata": "Taumata 5",
+  "week": "8",
+  "weekLabel": "Week 8",
+  "weeklyOverview": {
+    "teachingSummary": "In the Oral Narrative section, teaching focuses on retelling stories revising the use of adverbs to describe the characters actions. Consider a book choice for a story where adverbs are used frequently to describe characters actions and movements e.g. ‘The Fidgety Itch’, ‘You Must Bring a Hat’, ‘Tumeke Tūī’.",
+    "resources": [
+      "Teaching phrase/kīwaha: Koia kei a koe (you are awesome)"
+    ]
+  },
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "The suffix ‘-ly’ added to base words ending in a consonant",
+      "day": "DAY 1",
+      "teachingSummary": "This lesson will introduce the suffix ‘-ly’ and the spelling pattern to use when adding it to a base word ending in a consonant.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning new words, developing knowledge of story elements",
+          "teacherScript": [
+            "DAY 1: Retelling stories",
+            "“Haere mai tamariki mā”",
+            "Contextualise Read the story: Use written prompts in the book to introduce and elaborate new vocabulary words.",
+            "Unpack (part): List adverbs from the story that describe the characters actions. Encourage children to act out or mime these actions.",
+            "Invite pairs of children to recall something from the story about how the characters were speaking and why they might have been speaking that way.",
+            "Ask some additional comprehension questions (literal and inferential). See example comprehension questions for selected books (available on Learn via the following pathway: Rauemi|Resources/Tier 1 Teaching Resources>Taumata 5>Hardcopy Teaching Resources).",
+            "Use the kīwaha/teaching phrase “Koia kei a koe (you are awesome)” to encourage students in discussion."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Phoneme Manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "Revise ‘ear’.",
+            "Write the ‘ear’ trigraph on the board. Then say “Today we’re going to do two chains that use ‘ear’ to make the /ear/ sound. See how fast you can write these words. We will time to see how fast we can do it as a class”.",
+            "Complete chains using the wording from previous lessons, “if this says ___, spell ___”.",
+            "Chain 1: (vowel prompts: ear, ay) pear > tear > bear > bay > way > wear > swear > sway > swear > wear",
+            "Chain 2: (vowel prompts: ear, ay, ar) bear > bee > bay > way > wear > tear > bear > bar > bark"
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "pear",
+              "tear",
+              "bear",
+              "bay",
+              "way",
+              "wear",
+              "swear",
+              "sway",
+              "swear",
+              "wear"
+            ],
+            [
+              "bear",
+              "bee",
+              "bay",
+              "way",
+              "wear",
+              "tear",
+              "bear",
+              "bar",
+              "bark"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Introduction of Target Pattern",
+            "Say, “Today we’re going to talk about words that have an ‘-ly’ ending. The ‘–ly’ ending is also called a ‘suffix’ If we put ‘-ly’ onto a base word, we are usually changing it to mean something that describes an action or verb.  We call these words ‘adverbs’. Watch me and see if you can describe how I’m moving”. Get up off your chair very slowly. “Yes, that’s right, I’m moving slowly. Can you hear the ‘ly’ on the end of that word?” Write the word on the board. “Who can see the base word? Yes, it’s ‘slow’. When I say that I’m moving ‘slowly’ I’m describing the way I’m moving. We’ve talked about adverbs in our Oral Narrative lessons, and ‘slowly’ is an adverb”. If possible, relate this back to today’s oral narrative lesson by using one of the target words to describe how one of the characters moved.",
+            "Repeat with other words if necessary.",
+            "Target words – slowly, carefully, finally, quickly, swiftly, highly",
+            "Write the target words on the MUBs and read through them together. “Clever reading. Let me tell you a sentence with the word ‘carefully’ in it – The baboon carefully carried the man’s backpack.  The word ‘carefully’ is an adverb that describes how the backpack was carried”.",
+            "Teaching Activity: Word Sums for Morphemes (‘-ly’ suffix)",
+            "Use the morphology grid (available on Learn) to break ‘-ly’ words into their parts. Refer to the words written on MUBs.  “Let’s look at these two words and see if we can break them into parts so that we see the base word and the suffix. Let's look at ‘slowly’. I can see two parts in this word ‘slow’ and ‘ly’. Let’s use our grid to write it.”",
+            "Model three chosen targets words, getting children to repeat on their own board after each item. Then choose three more word sums for children to work in pairs or independently (with the teacher providing feedback).  If morphology grids are not available, children can use mini-whiteboards or their books.",
+            "When you have completed the word sums, say “Who notices a pattern in these words?  Yes, that’s right, when we added ‘-ly’ to these words we just put it on the end and didn’t change the spelling of the base word”."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Links to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Teaching Activity: Sentence writing",
+            "Make sure today’s target words are written on MUBs and are on the class whiteboard. Read these together and draw their attention to the meaning of the ‘-ly’ suffix.",
+            "Say, “We’re going to look at some sentence starters. You need to add an appropriate adverb.  You can either choose one from our list, or make up your own.  You then need to finish the sentence. We’ll read these sentences together one at a time and then you can have a turn at finishing the sentence”. Write the following sentence starters on the board (or show them digitally – resource available on Learn via the following pathway: Rauemi|Resources/Tier 1 Teaching Resources>Taumata 5>Hardcopy Teaching Resources).",
+            "The cheetah ran ____ ….",
+            "The shark swam ____....",
+            "The sloth crawled ____ ….",
+            "Hand out MUBs to pairs and ask them to finish the first sentence by adding an adverb and writing an ending. Children can share their sentence ending with another pair while they wait for everyone to finish. Select one ending and place it with the sentence beginning. Read the sentence together. If time permits, repeat with sentences 2 and 3."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "The suffix ‘-ly’ added to base words ending in ‘e’",
+      "day": "DAY 2",
+      "teachingSummary": "This lesson will introduce the suffix ‘-ly’ and the spelling pattern to use when adding it to a base word ending in ‘e’.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning new words, developing knowledge of story elements",
+          "teacherScript": [
+            "DAY 2: Vocabulary Deep Dive",
+            "Contextualise (whole): Summarise the story and include target vocabulary. Include descriptions in your summary about how the characters were thinking, feeling or speaking in the story.",
+            "Unpack (part) Word study: Choose one of the elaborated vocabulary targets from the story. Select an adjective if appropriate to the target vocabulary words.  Select some or all of the vocabulary learning strategies below to deepen children’s understanding of the selected word.",
+            "Reconstruct (part): Invite children to use the target vocabulary in a sentence about the story and share it with their buddy."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Teaching Activity: Word Chain",
+            "Revise an earlier vowel chain that the class needs further practice with. Aim for increasing speed and accuracy as they write the words in the chain.",
+            "Complete chains using the wording from previous lessons, “if this says ___, spell ___”.",
+            "Easier chain: (vowel prompts: oi, a) join > joint > point > pant > pan > jan > join > coin > can",
+            "Harder chain: (vowel prompts: oi, u) hoist > moist > must > musk > husk > hoisk > hoint > point > pant"
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "join",
+              "joint",
+              "point",
+              "pant",
+              "pan",
+              "jan",
+              "join",
+              "coin",
+              "can"
+            ],
+            [
+              "hoist",
+              "moist",
+              "must",
+              "musk",
+              "husk",
+              "hoisk",
+              "hoint",
+              "point",
+              "pant"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Target Pattern: Adding ‘-ly’ to base words ending in ‘e’.",
+            "Say, “In our next activity we will be using words that have the ‘-ly’ suffix.  Who can remember what kind of word most words ending in ‘-ly’ are? Yes, that’s right, they are adverbs. Adverbs are words that describe the way an action is done”. Ask children to come up with sentences that describe the ways characters moved in this week’s quality children’s picture book using words ending in ‘-ly’. NB: not all words ending in ‘-ly’ are adverbs. In today’s list the word ‘lovely’ is an adjective. The other words are adverbs that describe states of being rather than actions – e.g., ‘she was hugely successful’; ‘He was barely awake’.",
+            "Target words: lovely, barely, lately, closely, largely, hugely",
+            "Write the target words on MUBs and read through them together. Ask the children to tell a peer a sentence with one of the target words in it and then get them to share with the class.  If time is short, finish going through the list by telling the children sentences that contain the target words.",
+            "Teaching Activity: Word Sums for Morphemes (‘-ly’ suffix)",
+            "Use the morphology grid (available on Learn) to break ‘-ly’ words into their parts. Refer to the words written on MUBs.  “Let’s look at these two words and see if we can break them into parts so that we see the base word and the suffix. Let's look at ‘lovely’. I can see two parts in this word ‘love’ and ‘ly’. Let’s use our grid to write it.”",
+            "Model three chosen targets words, getting children to repeat on their own board after each item. Then choose three more word sums for children to work in pairs or independently (with the teacher providing feedback).  If morphology grids are not available, children can use mini-whiteboards or their books.",
+            "When you have completed the word sums, say “What do you notice when you look at the word sum and the word? Yes, the base word doesn’t change when we add the ‘-ly’ suffix, we can just put it on the end”."
+          ]
+        },
+        {
+          "type": "word-reveal",
+          "title": "Morphological Awareness and Orthographic Patterns — Target Words",
+          "words": [
+            "lovely",
+            "barely",
+            "lately",
+            "closely",
+            "largely",
+            "hugely"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Links to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Teaching Activity: Link to Reading and Writing",
+            "Writing: Play the game ‘beetle’. Hand out MUBs to pairs and say “I’m going to read a story aloud to you.  Every time you hear a word with an ‘-ly’ suffix I want you to write it down on your MUB and then hold it up. I’m going to choose someone who has spelt the word correctly to come up and draw part of a beetle on the whiteboard. We’ll need to draw the body, tail, six legs, and a head, so we’ll need to write down 9 words altogether.” Each time a child comes up to draw a beetle part, write the ‘-ly’ word on the board and talk about the spelling pattern you have used so that children who spelt it incorrectly can see how to spell it correctly.",
+            "Use the ‘Animals’ Fun Fact (available on Learn via the following pathway: Rauemi|Resources/Tier 1 Teaching Resources>Taumata 5>Hardcopy Teaching Resources). Note, there are a lot of challenging words in this text. You may need to supply the base word to help children.",
+            "Once the beetle is completely drawn and the completed list of words is written on the board, read through the list of words together."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 3,
+      "title": "The suffix ‘-ly’ added to base words ending in ‘le’",
+      "day": "DAY 3",
+      "teachingSummary": "This lesson will cover adding the suffix -ly to words ending in ‘le’.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 3: Retelling stories",
+            "“Haere mai tamariki mā”",
+            "Contextualise: Read the story: Use written prompts in the book to review and elaborate new vocabulary words. Point to the story structure elements as you read the story. Pause at various points in the story to describe how the characters moved. Highlight the adverbs in the story.",
+            "Unpack (part): Ask some additional comprehension questions (literal and inferential). See example comprehension questions for selected books (available on Learn via the following pathway: Rauemi|Resources/Tier 1 Teaching Resources>Taumata 5>Hardcopy Teaching Resources).",
+            "Reconstruct (part). Divide the children into groups and encourage them to discuss one aspect of the story structure (each group having a different story structure element to discuss). Invite children to share their part of the story, reconstructing the story in order from the beginning of the story to the end."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Phoneme Manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "Revise ‘ou’.",
+            "Complete chains using the wording from previous lessons, “if this says ___, spell ___”.",
+            "Easier chain: (vowel prompts: ou, a_e, a) pouch > vouch > ouch > out > at > rat > rate > late > lout > loud",
+            "Harder chain: (vowel prompts: ou, oa, a) grouch > crouch > couch > coach > poach > pouch > patch > pad > lad > loud"
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "pouch",
+              "vouch",
+              "ouch",
+              "out",
+              "at",
+              "rat",
+              "rate",
+              "late",
+              "lout",
+              "loud"
+            ],
+            [
+              "grouch",
+              "crouch",
+              "couch",
+              "coach",
+              "poach",
+              "pouch",
+              "patch",
+              "pad",
+              "lad",
+              "loud"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Teaching Activity: Word Bingo with 12 target ‘-ly’ words",
+            "12 target words:",
+            "slowly, carefully, finally, quickly",
+            "lovely, barely, lately, closely",
+            "terribly, wobbly, gently, sparkly",
+            "The teacher or children write the 12 words onto the MUBs. Segment and sound out each word as you spell the word. The teacher numbers these MUBs 1-12 and places them on the whiteboard. Invite children to help you read each word.",
+            "Working in pairs children choose any six of these words to write on their Bingo whiteboard that they are sharing (whiteboard with 6 boxes and a word written in each box).  Either a child or the teacher pulls a laminated number 1-12 out of a container.  The numbered word on a MUB that matches the card is taken off the board and read out (either by a child or the teacher).  Children who have written that word on their board cross it out.  First pair to cross off all 6 words on their whiteboard wins."
+          ]
+        },
+        {
+          "type": "word-reveal",
+          "title": "Morphological Awareness and Orthographic Patterns — Target Words",
+          "words": [
+            "slowly",
+            "carefully",
+            "finally",
+            "quickly",
+            "lovely",
+            "barely",
+            "lately",
+            "closely",
+            "terribly",
+            "wobbly",
+            "gently",
+            "sparkly"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Links to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity",
+          "teacherScript": [
+            "Teaching Activity: Read and write sentences that contain target words using the ‘ou’ digraph and ‘-ly’ adverbs and adjectives",
+            "Invite children to complete the sentences using adjectives and adverts",
+            "Examples:",
+            "The old man moved to the couch very slowly.",
+            "The _____ boy heard a loud noise so ran _______(quickly)",
+            "The _____ man crouched down and waited _______ (quietly)"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other reader for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 4,
+      "title": "Teacher Planning Revise ‘-ly’ suffix",
+      "day": "DAY 4",
+      "teachingSummary": "This lesson revises the ‘-ly’ suffix.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 4: Retelling stories",
+            "Contextualise: Briefly summarise the story: Use written prompts in the book to review and elaborate new vocabulary words.",
+            "Reconstruct: Invite children to retell the story to their buddy and encourage them to include descriptions of how the characters moved using adverbs.",
+            "Extend: to other curricular activities in the day. Invite children in from another class to listen to some of the children’s story retells at another time of the day or encourage children to act out their story retell during a drama activity or to write their story retell during a writing activity."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Phoneme Manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "Revise previously taught patterns.  Use the wording from previous lessons, “if this says ___, spell ___”."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Teaching Activity:",
+            "Repeat a favourite activity from previous weeks to revise ‘-ly’ suffix.",
+            "Morphology Grid, Spelling Bingo, Memory game, Word Sort, or Beetle game"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Links to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Teaching Activity: Sentence reading and writing",
+            "Repeat a favourite activity from previous weeks to revise ‘-ly’ suffix.",
+            "E.g., create a True/False quiz for children’s movements or invite children to create their own sentences and read together or select a Fun Fact or Ready to Read Phonics Plus book and use as a class read along on the screen."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,426 @@
+{
+  "taumataId": "taumata2",
+  "taumata": "Taumata 2",
+  "week": "5",
+  "weekLabel": "Week 5",
+  "weeklyOverview": {
+    "teachingSummary": "This week introduces the ‘ee’, and ‘s blends’ phonemes/graphemes as in ‘need’ and ‘swim’. In the oral narrative we revise the story structure elements. Over the four lessons, you will have the opportunity to revise story grammar elements: ‘character’, ‘setting’, ‘problem’, ‘plan’ and ‘ending’.",
+    "resources": [
+      "Suggested readers: Swim Day; Home Time; Which Way to Go; Spider Webs; Are Fish Smart?; Do Fish Sleep?; Kākāpō",
+      "Teaching phrase / kīwaha; Mīharo! (Wonderful)"
+    ]
+  },
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "‘ee’",
+      "day": "DAY 1",
+      "teachingSummary": "This lesson introduces the ‘ee’ grapheme, as in ‘speed’ and ‘feed’. You will focus on the story grammar element: ‘character’, during the story retell. Complete the Morphological Awareness and Orthographic Patterns activity (focused on adding -ing and -s) if appropriate for your class.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 1",
+            "Contextualize: Read the story: Use written prompts in the book to introduce and elaborate new vocabulary words.",
+            "Unpack: Who are the characters in the story? Invite children to describe or discuss with their partner one of the ‘characters’ of the story. Make a list of the words children generate to describe one or more of the characters."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme-grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Write the word ‘need’ on the board. Focus on the ‘ee’ in the middle of the word. Tell children “this is ‘ee’ and it can make the /ee/ sound.”",
+            "Let’s listen to some words that have an /e/ sound made by ‘ee’ in them”. Read through 5 target words show the children the word and use the word in a simple sentence:",
+            "need, I need to go to bed.",
+            "screen, the book is displayed on the screen.",
+            "Lee, Miss Lee is Tane and Nat’s teacher.",
+            "feed, Mum asked me to feed the dog.",
+            "speed, I like to speed on my bike.",
+            "Teaching Activity: Class Snap",
+            "Explain to the class that you are going to say some words. When they hear a word that contains an /ee/ sound they should clap their hands or put their hand up (whatever you prefer). Sound out each word as a group. Draw attention to the target phoneme/grapheme sound in each word. Encourage children to watch your mouth and slightly exaggerate the articulation of ‘ee’.",
+            "Word list: need, six, screen, Lee, swim, feed, hatch, speed, splash, stitch, weed",
+            "Segmenting and Blending: Encourage children to segment and blend words.",
+            "Teaching Activity: Individual Segmentation Boards",
+            "Support children to use individual segmentation boards and segment out target words. Read out the target word. E.g., “Listen for the sounds in speed, ‘s-p-ee-d. Show me on your segmentation boards how many sounds you can hear in speed” The children drag a token down from the larger square on their individual board to the smaller squares – one for each sound. Once segmented, blend the sounds together to read the word. E.g., “s-p-ee-d, speed!” Children then hold up their fingers to show the numbers of sounds in the word. Demonstrate on a main teacher segmentation board as required.",
+            "Words: n-ee-d, s-p-ee-d, b- ee, s-l-a-p, s-w-i-m, f- ee, s-l-ee-p, s-p-l-a-sh",
+            "Aim for 6 items each, segmented and blended.",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "Using the class whiteboard, complete a manipulation chain activity.",
+            "Always explicitly draw attention to the letter, sound, and where the change in the word has happened and use consistent language through the activity. Write the vowels they will need on the board to prompt as necessary.",
+            "If this says fee, make it say bee",
+            "If this says bee, make it say been",
+            "Vowel prompts:  ee, u",
+            "Easier chain:",
+            "fee > bee > been > bun > run > sun > seen > seed > seep > jeep",
+            "Vowel prompts: ee, i, o",
+            "Harder chain:",
+            "cheek > seek > seep > sip > dip > deep > jeep > jop > jog > jot > mot > meet > meek",
+            "Aim for at least 2 manipulation chains with 6 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme-grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "fee",
+              "bee",
+              "been",
+              "bun",
+              "run",
+              "sun",
+              "seen",
+              "seed",
+              "seep",
+              "jeep"
+            ],
+            [
+              "cheek",
+              "seek",
+              "seep",
+              "sip",
+              "dip",
+              "deep",
+              "jeep",
+              "jop",
+              "jog",
+              "jot",
+              "mot",
+              "meet",
+              "meek"
+            ],
+            [
+              "fee",
+              "bee",
+              "been"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Teaching Activity: Suffix Search",
+            "Support children to identify the suffixes ‘-ing’ and ‘-s’ within /ee/ target words: beeping, meeting, sleeping, feeding, screening, needing, sleeps, feeds, screens, needs, beeps, meets.",
+            "Explain the meaning of the target suffixes.",
+            "Provide one written word at a time for the children to break into its morphemes by writing it on the whiteboard. Remind children that a suffix is a group of letters at the end of the word that makes a new word. Tell them the suffix/suffixes you’re looking for in this game, e.g., “Help me find the–ing on the end of words. The -ing on the end of words is a suffix and can tell us an action is happening right now or is happening continuously. The -s suffix can also tell us that the action is happening now” Have children come up and read the word off the board, and then circle the suffix."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "’s’ blends",
+      "day": "DAY 2",
+      "teachingSummary": "This lesson introduces ‘s’ blends as in ‘sleep’. You will revise the following story grammar elements ‘character’, ‘setting’, ‘problem’, ‘plan’ and ‘ending’ during the reading of your quality children’s book. Complete the Morphological Awareness and Orthographic Patterns activity (focused on adding -ing) if appropriate for your class.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 2",
+            "Contextualise (whole): Summarise the story as a whole using the story elements. Place 5 story structure element word cards on the whiteboard (characters, setting, problem, plan ending). Bring attention to the story structure element of as you summarise the story.",
+            "Unpack (part): Focus on the story structure element setting. Where did the story take place? Encourage children to describe the setting with their partners.",
+            "Reconstruct (whole): Reconstruct the story using the story structure elements words to support children. You could pass one story element word card to differing pairs or small groups of children. Each group could be asked to retell that part of the story in the correct order."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme-grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Introduce consonant ‘s’ blends. “A consonant blend is when two consonants are next to each other in a word. Let’s read some words that have blends with a /s/ sound at the start.”",
+            "Read through 5 target words, show the children the word and say the word in a sentence:",
+            "slap, I slap my arm to shoo the sandfly away.",
+            "swim, I like to swim on hot days.",
+            "slip, ‘I am careful not slip on the wet floor",
+            "step, I step carefully off the high fort.",
+            "splash, I love to make a big splash in puddles.",
+            "Teaching Activity: Word sort",
+            "Write two words on the board wide apart ask the children to point to the word you say.",
+            "lip             slip",
+            "slap          lap",
+            "wim         swim",
+            "sip            slip",
+            "stop         top",
+            "lash          splash",
+            "Teaching Activity: Individual Segmentation Boards",
+            "Support children to use individual segmentation boards and segment out target words. Read out the target word. E.g., “Listen for the sounds in speed, ‘s-p-ee-d. Show me on your segmentation boards how many sounds you can hear in speed” The children drag a token down from the larger square on their individual board to the smaller squares – one for each sound. Once segmented, blend the sounds together to read the word. E.g., “s-p-ee-d, what does this say? speed!” Children then hold up their fingers to show the numbers of sounds in the word. Demonstrate on a main teacher segmentation board as required.",
+            "Words: s-l-a-p; l-a- p, s-w-i-m; s-l-i-p; l-i-p, s-p-l-a-sh; s-t-e-p; s-l-e-p-t",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "Using the class whiteboard, complete a manipulation chain activity.",
+            "Draw 3‐4 large squares to use as spaces to write the letter/s (grapheme) that represent each phoneme in the word. Write the grapheme in each square, modelling the phoneme as you write, and start a manipulation chain, changing one sound each time. Encourage children to write the words on their own personal whiteboards as your work through the manipulation chain with you demonstrating the correct answer on the whiteboard for children to check they have a match e.g., write ‘stop’ on the board in large squares, one grapheme per square. Always explicitly draw attention to the letter, sound, and where the change in the word has happened.",
+            "Use consistent language",
+            "If this says stop, make it say steep",
+            "If this says steep, make it say sleep",
+            "Vowel prompts: ee a i",
+            "Easier chain:",
+            "stop > steep > sleep > slap > slam > slat > sleet > sleep > slip > slim",
+            "Harder chain:",
+            "steep > sleep > slip > slim > sim > seem > seed > feed > speed > sped",
+            "Aim for at least 2 manipulation chains with 6 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme-grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "stop",
+              "steep",
+              "sleep",
+              "slap",
+              "slam",
+              "slat",
+              "sleet",
+              "sleep",
+              "slip",
+              "slim"
+            ],
+            [
+              "steep",
+              "sleep",
+              "slip",
+              "slim",
+              "sim",
+              "seem",
+              "seed",
+              "feed",
+              "speed",
+              "sped"
+            ],
+            [
+              "stop",
+              "steep",
+              "sleep"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Teaching Activity: Simon Says",
+            "Revise the target morpheme: “Yesterday we talked about the suffix -ing. Remember, a suffix is a combination of letters that is added onto the end of a base word to slightly change its meaning. -ing at the end of a word means an action is happening right now.”",
+            "Word List: step, sleep, speed, slip, stepping, sleeping, speeding, slipping, stopping",
+            "Explain to the class that you are going to play a game of Simon Says. When they hear a word with an ‘ing’ ending they should do that action that Simon says. If the word does not have an ‘ing’ at the end, they should stay still. Listen carefully to the words Simon Says.",
+            "“Simon says:  stepping” (complete a stepping action like climbing up the stairs)",
+            "“Simon says:  slept” (no action)",
+            "“Simon says: sleeping” (complete action like you are sleeping)",
+            "“Simon says: slipping” (complete action like you are slipping on the floor)",
+            "“Simon says: stopped” (no action)",
+            "“Simon says: swimming” (complete action like you are swimming in water)",
+            "“Simon says:  speed” (no action)",
+            "Can extend the activity by using other action words such as waving, climbing, wriggling"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 3,
+      "title": "‘ee’ and ‘s’ blends",
+      "day": "DAY 3",
+      "teachingSummary": "This lesson revises the ‘ee’, and ‘s blends’ as in ‘need’ and ‘swim’. You will revise the following story grammar elements ‘character’, ‘setting’, ‘problem’, ‘plan’ and ‘ending’ during the reading of your quality children’s book. Complete the Morphological Awareness and Orthographic Patterns activity (focused on adding -ed) if appropriate for your class.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 3",
+            "Contextualise: Read the story: Use written prompts in the book to elaborate new vocabulary words.",
+            "Unpack: Invite children to recall an aspect of the story with their partner. For example, ask children to describe the problem in the story with their partner and what the characters plan was to resolve the problem."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme-grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Bring children’s attention to the target graphemes in words (s blends and ee). Write the week’s target sound/s on the board and run through the target word cards associated with that target sound.",
+            "Let’s listen to some words that have the /ee/ and s blend sounds in them”. Read through the target words, reinforcing the target sound (s blends or /ee/).",
+            "Teaching Activity: Word Circle",
+            "Use word cards for ‘ee’ and ‘s’: (need, feed, Lee, slip, swim, splash).",
+            "Have children sit in a circle and close their eyes. Lay the large letter cards for ‘ee’ and ‘s’ on the floor and have a helper distribute the word cards to children by dropping a card in some of the children’s lap. Children open their eyes and if they have a word card, take turns to decode the word on the card and then place their word card on the correct large letter card in the centre of the circle. Incorporate movement by asking students to ‘skip’ to the /s/ pile and ‘freeze’ at the /ee/ pile.",
+            "Support children to decode their word using their segmentation and blending skills. You can extend the activity by providing children with a model of a sentence that uses their target word.",
+            "Teaching Activity: Bingo",
+            "Work with the whole class or a large group. Pass out the Taumata 1, Week 5 bingo boards (words only) to small groups of children and ask them to help each other identify the words on their board as you segment them. Segment a word. Ask children to blend the word as a group. If the word is on their bingo board, they can put a counter on the square. Repeat with other words from bingo boards until you have a winner. Aim to segment and find 6-8 words before a group wins.",
+            "Optional Extensions: Allow children to work in pairs or individually. Invite a child who needs practice at segmenting words to help you be the “bingo caller” and help the child segment the word for the class to guess the word.",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "Using the class whiteboard, complete a manipulation chain activity.  Always explicitly draw attention to the letter, sound, and where the change in the word has happened.",
+            "Use consistent language throughout",
+            "This says tee,",
+            "If this says tee, make it say bee",
+            "If this says bee, make it say been, etc…",
+            "Vowel prompts: ee, u, i",
+            "Easier chain: tee > bee > been > seen > sun > sum > seem > sim > slim > slip",
+            "Vowel prompts: ee, o, i",
+            "Harder chain: seep > sleep > slop > slip > skip > kip > kit > lit > slit > sleet > sleep > slop > lop > top > stop",
+            "Aim for at least 2 manipulation chains with 6 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme-grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "tee",
+              "bee",
+              "been",
+              "seen",
+              "sun",
+              "sum",
+              "seem",
+              "sim",
+              "slim",
+              "slip"
+            ],
+            [
+              "seep",
+              "sleep",
+              "slop",
+              "slip",
+              "skip",
+              "kip",
+              "kit",
+              "lit",
+              "slit",
+              "sleet",
+              "sleep",
+              "slop",
+              "lop",
+              "top",
+              "stop"
+            ],
+            [
+              "tee",
+              "bee",
+              "been"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Teaching Activity: Simon Says",
+            "Revise the target morpheme: “Today we are going to learn about a new suffix -ed. -ed at the end of a word means an action has happened in the past.”",
+            "Word List: Write the following words on the board in large print underneath each other",
+            "peeped, sleep, rushed, helped, show, bumped, pulled, fetch.",
+            "“Let’s play Simon Says again. This time only do what Simon says if the word ends with -ed. I’ll point to the word on the board so you can look to see if it ends in -ed.  When you hear a word with -ed at the end then do the action. Are you ready? Listen carefully to Simon.",
+            "“Simon says: peeped” (complete action of peeping through hands)",
+            "“Simon says: sleep” (no action)",
+            "“Simon says: rushed” (complete action of rushing around)",
+            "“Simon says: helped” (complete action of offering to help someone)",
+            "“Simon says: show” (no action)",
+            "“Simon says: bumped” (complete action of bumping into someone - gently!)",
+            "“Simon says: pulled” (complete action of pulling on something)",
+            "“Simon says: fetch” (no action)",
+            "Rub out all the words that don’t have -ed at the end and then read the -ed words in the list together."
+          ]
+        },
+        {
+          "type": "word-reveal",
+          "title": "Morphological Awareness and Orthographic Patterns — Target Words",
+          "words": [
+            "peeped",
+            "sleep",
+            "rushed",
+            "helped",
+            "show",
+            "bumped",
+            "pulled",
+            "fetch"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 4,
+      "title": "Teacher to complete ‘ee’ and ‘s’ blends",
+      "day": "DAY 4",
+      "teachingSummary": "This lesson revises the ‘ee’, and ‘s blends’ phonemes/graphemes as in ‘need’ and ‘swim’. You will revise the following story grammar elements ‘character’, ‘setting’, ‘problem’, ‘plan’ and ‘ending’ during the reading of your quality children’s book. Complete the optional Morphological Awareness and Orthographic Patterns activity (focused on adding -es, -ing, -s, and -ed) if appropriate for your class.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 4",
+            "Contextualise: Summarise the story as a whole pointing to each story element word card as you summarize the story. Remember to use the target vocabulary.",
+            "Unpack: Pass out the story structure element word cards to children and invite them to tell their partner about that aspect of the story.",
+            "Reconstruct: Support children to reconstruct the story in order using the story element cards as prompts."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge:",
+            "Segmenting and Blending: Encourage children to segment and blend words.",
+            "Teaching Activity:",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity:",
+            "Easier chains:",
+            "Harder chains:",
+            "Aim for at least 2 manipulation chains with 10 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Teaching Activity:"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    }
+  ]
+}

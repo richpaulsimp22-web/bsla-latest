@@ -1,0 +1,347 @@
+{
+  "taumataId": "taumata5",
+  "taumata": "Taumata 5",
+  "week": "3",
+  "weekLabel": "Week 3",
+  "weeklyOverview": {
+    "teachingSummary": "Children continue to practise using metacognitive verbs in their oral retells. This week introduces the consonant doubling orthographic pattern.",
+    "resources": [
+      "Target single syllable words:",
+      "‘ff:’ cliff, huff, sniff,",
+      "‘ss:’ moss, less, hiss,",
+      "‘ll:’ hill, bell, doll,",
+      "‘zz:’ buzz, fizz, jazz;",
+      "Target Two syllable words: lesson, muffin, button, ladder, ribbon, puppet",
+      "Readers for small group reading that align with students’ learning goals",
+      "Teaching phrase/kīwaha: Ka pai tō pānui (good reading)",
+      "Teaching phrase/kīwaha: Koia kei a koe (you are awesome)"
+    ]
+  },
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "Consonant doubling for syllables ending in /f/ and /s/",
+      "day": "DAY 1",
+      "teachingSummary": "This lesson introduces the consonant doubling orthographic pattern for syllables that end with /f/ and /s/ as in “cliff” and “moss”.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning new words, developing knowledge of story elements",
+          "teacherScript": [
+            "DAY 1: Metacognitive verbs",
+            "“Haere mai tamariki mā”",
+            "Read the story: Use written prompts in the book to introduce and elaborate new vocabulary words. Integrate the use of metacognitive verbs as you reflect on what the characters are thinking at various points in the story.",
+            "Unpack: Using the MUBs break children into groups with individuals or pairs within the groups writing a description about one aspect of either character / setting / problem. Select one of the sentences to write up on the Narrative Organiser under characters, setting, plan.",
+            "Use the kīwaha/teaching phrase “Ka pai tō pānui” (good reading) throughout the lesson."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Teaching Activity: Word Chain",
+            "Phoneme manipulation with short vowels- practice with ‘ff’, ‘ss’, ‘zz’",
+            "Spell the word ‘puff’ (sound out as you write it on the board and children write it on their whiteboards).",
+            "If this says puff, spell huff",
+            "If this says huff, spell hiff",
+            "If this says hiff, spell hiss",
+            "If this says hiss, spell huss",
+            "If this says huss, spell fuss",
+            "If this says fuss, spell fuzz",
+            "If this says fuzz, spell buzz",
+            "If this says buzz, spell buff",
+            "If this says buff, spell bluff",
+            "If this says bluff, spell bliff",
+            "If this says bliff, spell cliff",
+            "Spell ‘mull’:",
+            "If this says mull, spell hull",
+            "If this says hull, spell heal (2 changes needed - vowel and single ‘l’)",
+            "If this says heal, spell teal",
+            "If this says teal, spell tell (2 changes needed - vowel and double ‘l’)",
+            "If this says tell, spell fell",
+            "If this says fell, spell feel (2 changes needed)"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the spelling patterns within words",
+          "teacherScript": [
+            "Identify the pattern for words ending with /f/ and /s/",
+            "Word pairs: beef/buff, hull/heel or heal, miss/mouse, hiss/ house, huff /hoof, tell/ tool, fell/feel",
+            "“You are so good at finding short vowels! Let’s practise finding more short vowels.”",
+            "Put two word cards from a word pair (e.g., beef/buff) on the board (or simply write the words)",
+            "Ask children to decide if it is a long or short vowel",
+            "Help children to decode the word, e.g., “This word says /b-u-ff/ - ‘buff’ - does it have a short or long vowel sound? Listen again /b-u-ff/ - ‘buff’. It has a short /u/ vowel sound.” Contrast with a similar word with a long vowel (e.g., ‘beef’).",
+            "Draw attention to the double consonant at the end of the word (e.g., ‘ff’). E.g., “this word has two ‘fs’ at the end of it - the double consonant comes after a short vowel sound.”",
+            "Work through more examples of target words (with short vowels) contrasted with similar words with long vowels.",
+            "Organise the short vowel and long vowel words into two columns.",
+            "Teaching Activity: Word Sort with Movement",
+            "Word List: ‘ff:’ cliff, buff, huff, sniff, ‘ss:’ moss, less, hiss, press",
+            "Distractors: beef, house, mouse, horse, heel",
+            "Write the target words and a few distractor words on MUBs and place them on the floor. Draw two to three squares on the class whiteboard. Get children to sit in a circle.",
+            "Explain to the children that you are going to read out a word, and one child is going to jump/ hop/ walk /spider walk to the word that has been called out and then read the word out loud.",
+            "Draw attention to whether the vowel in the word is short or long.",
+            "Once the child has read out the word they can take the word back to their place in the circle.",
+            "After all of the words have been picked up, direct children to read out their word with the person beside them and make up a sentence using their word. Together, they should decide if the word has a short or long vowel in it.",
+            "Get all children with words with short vowels to place their words in a line under each other- draw attention to the final doubling of the consonant in words with short vowel sounds. E.g., “Sam and Tim have the word ‘sniff’. Do you think this word has a short or long vowel sound - let’s segment the word and figure it out - /s-n-i-ff/. ‘Sniff’ has a short vowel sound. The consonant sound /f/ on the end of the word stops the sound of the vowel. We use two consonants (‘ff’) to spell the word ‘sniff’ because it has a short vowel.”",
+            "Links to Reading and Writing",
+            "Objective: Transfer PA knowledge to reading and spelling activity.",
+            "Teaching Activity: Link to Reading and Writing",
+            "Target 1: Read and write sentences that contain ‘ff’ and ‘ss’’ words.",
+            "Display and read the sentence below as a group. Draw attention to the target words and invite children to find and read the words aloud. Point out the word ‘and’ used to extend the sentence. Use the sentence below.",
+            "A snake can hiss.",
+            "A dog can sniff.",
+            "A bell can ring.",
+            "A bee can buzz.",
+            "Extension:",
+            "As a shared writing activity or individually, ask students to write a sentence that contains a target word from the day’s lesson. See if children are able to use the word ‘and’ to extend the sentence further."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "Single syllable words ending with ‘ll’ and ‘zz’",
+      "day": "DAY 2",
+      "teachingSummary": "This lesson introduces the consonant doubling orthographic pattern for single syllable words that end with /l/ and /z/.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning new words, developing knowledge of story elements",
+          "teacherScript": [
+            "DAY 2:",
+            "Contextualise (whole): Summarise the story as a whole including target vocabulary and include some discussion around what the characters might have been thinking.",
+            "Unpack (part): Focus on the last 3 story elements: plan, action, ending. Divide the class into pairs or small groups and ask them to write a sentence on their MUBs about the plan, action or ending. Select one of the sentences to write in the Narrative Organiser."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Phoneme Manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "Say, “The first word we are going to write today is ‘sniff’. I can hear a /s/ sound at the start so I need the letter ‘s’. Then I hear a /n/ sound so I need the letter ‘n’. Next, I hear an /i/ sound so I need the letter ‘I’. The /i/ is a short vowel sound. The last sound in ‘sniff’ is /f/. I need to two ‘f’s for the last /f/ sound in ‘sniff’.”",
+            "If this says sniff, spell snuff",
+            "If this says snuff, spell stuff",
+            "If this says stuff, spell stiff",
+            "If this says stiff, spell, tiff",
+            "If this says tiff, spell miff",
+            "If this says miff, spell miss",
+            "If this says miss, spell moss",
+            "If this says moss, spell loss",
+            "If this says loss, spell less",
+            "If this says less, spell mess",
+            "Harder chains:",
+            "Spell ‘mull’",
+            "If this says mull, spell hull",
+            "If this says hull, spell heal (2 changes needed)",
+            "If this says heal, spell peal",
+            "If this says peal, spell pell (as in pellet) (2 changes needed - vowel and double ‘l’)",
+            "If this says pell, spell tell",
+            "If this says tell, spell fell",
+            "If this says fell, spell sell",
+            "If this says sell, spell seal (2 changes needed)",
+            "After the chain is completed, get children to read back their list of words to their buddies. Show children your list of the words in the chain. Show children that they all have short vowel sounds so the /f/ and the /s/ sounds use double consonants."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Teaching Activity: Word Sort with Movement",
+            "Target Word List: ‘ll’: hill, bell, doll, dull, hull; ‘zz’: buzz, fizz, jazz, fuzz;",
+            "Distractors: hail, boil, heel, daze, maze",
+            "Write the target words and a few distractor words on MUBs and place them on the floor. Draw two to three squares on the class whiteboard. Get children to sit in a circle.",
+            "Explain to the children that you are going to read out a word, and they are going to jump/ hop/ walk /spider walk to the word that has been called out. When they get to the word they need to read the word.",
+            "Draw attention to whether the vowel in the word is short or long.",
+            "Once the child has read out the word they can take the word back to their place in the circle.",
+            "After all of the words have been picked up, direct children to read out their word with the person beside them. They could also make up a sentence using their word. Together, they should decide if the word has a short or long vowel in it.",
+            "Get all children with words with short vowels to place their words in a line under each other - draw attention to the final doubling of the consonant in words with short vowel sounds. E.g. “Sam and Tim have the word ‘buzz’. Do you think this word has a short or long vowel sound - let’s segment the word and figure it out - /b-u-zz/. ‘Buzz’ has a short vowel sound. The consonant sound /z/ on the end of the word stops the sound of the vowel. We use two consonants (‘zz’) to spell the word ‘buzz’ because it has a short vowel.”"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Links to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Teaching Activity: Link to Reading and Writing",
+            "Reading: Display 4 target words on MUBs (e.g., buzz, fill, tell, fizz). Write a simple sentence or ask children to create a sentence that contains a target word. Read the sentence together with children and draw their attention to the punctuation you have used in the sentence."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 3,
+      "title": "Consonant doubling in two-syllable words",
+      "day": "DAY 3",
+      "teachingSummary": "This lesson introduces the consonant doubling orthographic pattern.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning new words, developing knowledge of story elements",
+          "teacherScript": [
+            "DAY 3:",
+            "“Haere mai tamariki mā”",
+            "Read the story: Use written prompts in the book to introduce and elaborate new vocabulary words. Before you read, generate 3 or 4 metacognitive verbs and list these on the board (e.g., think, know, decide, reflect, guess, suspect, assume, consider, realise, believe, imagine, expect).",
+            "During reading, stop occasionally and make a comment about characters’ thoughts using one of the words generated above. Each time you write up a sentence, ask the children to show you the facial expression or stance that goes with that thought (refer to pictures if appropriate). Give children an opportunity to use the same word in a sentence about the character, e.g., for the story, Song of the River, you might generate the following sentences:",
+            "Cam wanted to see the sea, but thought the river was too busy to take him there. Mime appropriately.",
+            "Cam realised the trickle of water was the beginning of the sea. Mime appropriately",
+            "Retell the story: Invite the children to retell the story to their buddy. Put up the completed Narrative Organiser from previous lessons that the children can use as a prompt if necessary."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Phoneme Manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "Review consonant doubling pattern for words ending in /l/.",
+            "Let’s spell ‘tell’. The first sound in ‘tell’ is /t/ so I need the letter ‘t’. Then there is a /e/ sound so I need to the letter ‘e’. Is the /e/ sound short or long? That’s right it’s short. The last sound in tell is /l/. I need ‘ll’ to write the /l/ sound at the end of tell because it has a short /e/ sound in the middle.",
+            "Now it’s your turn children. Spell ‘tell’ on your board.” Provide scaffolding as required.",
+            "Once children have written the first word, continue through the chain.",
+            "If this says tell, spell tail (2 changes needed - vowel and single ‘l’)",
+            "If this says tail, spell bail",
+            "If this says bail, spell, bell (2 changes needed)",
+            "If this says bell, spell fell",
+            "If this says fell, spell fail (2 changes needed)",
+            "If this says fail, spell pail",
+            "If this says pail, spell poll (2 changes needed)",
+            "If this says poll, spell toll",
+            "If this says toll, spell doll",
+            "At the end of the activity display the word chain and ask children to read through all the words aloud. Draw attention to short and long vowel sounds. Highlight to children that for these words that there are two ‘l’s to spell the /l/ sound when the vowel is short."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Identify doubled medial consonants in target words, and apply this to spelling.",
+            "Word List: lesson, muffin, button, swimming, ladder, ribbon, puppet",
+            "Display the target word and read the word together. “Let’s practise finding the double consonant in the middle of the word.” Read out a target word (e.g. ‘button’). Ask the children to identify what the double consonant is. “We can break these words up into syllables to help us spell the word.”  Write the two syllables on two separate MUBs and push them together to show how the word is broken into syllables. Emphasise that we need to separate the two consonants. Ask the children to listen for, and count, the number of syllables in the target word. They should repeat the word, clap when saying each syllable, and then say how many syllables are in each word. Ask children to work in pairs and write one word on two MUB’s as two syllables. Practise pushing them together and pulling them apart. Draw attention to why the syllables are divided this way e.g., “If the consonant in the middle of the word comes after a short vowel it is often doubled. We can hear the two consonants when we segment a word like ‘ladder’ into syllables.”"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Links to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Teaching Activity: Sentence types",
+            "Reading: Display and read the sentences together.",
+            "Draw children’s attention to any relevant punctuation. Draw attention to the target sound (double consonant in the middle rule) and invite children to find and say the word/s aloud. See if children can identify the target words.",
+            "It was a banana muffin.",
+            "Do you want a lesson in baking muffins?",
+            "“My muffin looks better with a ribbon around it,” said Nat.",
+            "Optional Extension: Ask children to create their own sentences using a target word on a MUB board. Invite children to read back their sentences",
+            "Link to Small Group Reading Instruction",
+            "Link to Small Group Reading Instruction",
+            "Objective: Transfer skills to other literacy activities",
+            "Objective: Transfer skills to other literacy activities",
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other text for children to read in a small group reading activity, following the separate lesson plan.",
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 4,
+      "title": "Review of the Floss pattern (syllables ending in f, l, s, z)",
+      "day": "DAY 4",
+      "teachingSummary": "In the Oral Narrative section, children will use metalinguistic verbs to describe the way characters speak. This week introduces words that have the ‘ch’ and ‘tch’ as a final ending sound. Lessons will identify how we use ‘ch’ after a long vowel and ‘tch’ after a short vowel in a single syllable word.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning new words, developing knowledge of story elements",
+          "teacherScript": [
+            "DAY 4: Metacognitive Verbs",
+            "Contextualise (whole): Summarise the story as a whole with the story book pictures as a prompt - remember to use the target vocabulary.",
+            "Unpack (part):  Discuss what the characters might have been thinking at the beginning middle and end of the story.",
+            "Reconstruct (whole): Chorally read the entire summary of the story from the Narrative Organiser developed in the previous lessons."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Phoneme Manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "Spell puff on your board.” Provide scaffolding as required.",
+            "Once children have written the first word, continue through the chain.",
+            "If this says puff, spell huff",
+            "If this says huff, spell hull",
+            "If this says hull, spell heel (Make sure that children have just one ‘l’ at the end of heel because of the long vowel sound in the middle)",
+            "If this says heel, spell heed",
+            "If this says heed, spell hid",
+            "If this says hid, spell hill (Make sure that children have used the ‘ll’ grapheme at the end of ‘hill’ because of the short vowel sound in the middle).",
+            "If this says hill, spell bill",
+            "If this says bill, spell fill",
+            "If this says fill, spell fizz",
+            "At the end of the activity display the word chain and ask children to read through all the words aloud. Draw attention to short and long vowel sounds. Highlight to children that the double consonants are needed for words that end in ‘f’ ‘l’ and ‘z’ when they have a short vowel."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Review double consonants in two-syllable words",
+            "Write words on MUBs: lesson, loosen, muffin, button, sweeping, swimming, rabbit, ladder, swarming, swooping, flossing, blossom, tossing",
+            "Read the words out to children, pointing to them as you go.",
+            "Say “We are going to sort these words into words that have a short vowel or a long vowel in their first syllable”",
+            "Teaching Activity: Tossing game - sort into long and short vowel words.",
+            "Place the MUBs on the floor. Children stand behind a line away from the boards. Children partner up with a buddy (or trio depending on class size). Each duo/trio takes a turn at tossing a counter or bean bag and tries to land on a board. If they land on a board, they pick up the board the counter lands on, read the word and decide if it goes into a short vowel column on the white board or long vowel column. Provide scaffolding as needed."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Links to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Present children with the sentence starter: “My fluffy rabbit likes to…”",
+            "Ask children for their ideas about how to finish the sentence. Write their ideas on the board as they are generated (e.g., hop, eat etc.).",
+            "Finally, model to children how you can write a long sentence that lists some of the things that the rabbit likes to do (using the children’s ideas). For example, ‘My fluffy rabbit likes to play, sleep and wear sparkles’. Draw children’s attention to spelling patterns, punctuation and the use of the conjunction ‘and’ in the sentence."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other text for children to read in a small group reading activity, following the separate lesson plan.",
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other text for children to read in a small group reading activity, following the separate lesson plan.",
+            "Taumata 5",
+            "Week 4",
+            "Weekly Overview",
+            "‘tch’ and ‘ch’ final sounds"
+          ]
+        }
+      ]
+    }
+  ]
+}

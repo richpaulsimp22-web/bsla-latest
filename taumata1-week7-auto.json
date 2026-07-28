@@ -1,0 +1,332 @@
+{
+  "taumataId": "taumata1",
+  "taumata": "Taumata 1",
+  "week": "6",
+  "weekLabel": "Week 6",
+  "weeklyOverview": {
+    "teachingSummary": "This lesson introduces the ‘g’ phoneme/grapheme as in ‘gran’. It revises the short /a/ vowel as in ‘gap’ (introduced in Week 4). You will develop recall skills and elaborate on target vocabulary during the reading of your quality children’s book.",
+    "resources": [
+      "Target picture card words (English): gum, gap, gran, grub, glad, rat, rug, ram, run, ramp",
+      "Target picture card words (te reo Māori): roto, rā, rama",
+      "Large harakeke picture, Tūī picture (consider printing this onto card), blu-tack",
+      "Individual segmentation boards and counters",
+      "Suggested readers: Rat in a Rug; Fun Facts About a Pig; Ika the Mudfish; The Big Wind; A New Zealand Frog; Rat’s Ride; Kate Makes a Cake; Kate’s Big Game",
+      "Teaching phrase/kīwaha: Tino pai! (great stuff)"
+    ]
+  },
+  "lessons": [
+    {
+      "lessonNumber": 2,
+      "title": "‘r’",
+      "day": "DAY 2",
+      "teachingSummary": "This lesson introduces the ‘r’ phoneme/grapheme as in ‘rat’. You will introduce te reo Māori kupu starting with the ‘r’ phoneme/grapheme. You will develop summarising skills and revise target vocabulary during the reading of your quality children’s book.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Oral Narrative and Vocabulary Development with Book",
+          "objective": "Learning about new words, developing listening and oral narrative skills.",
+          "teacherScript": [
+            "DAY 2",
+            "Summarise the story: Retell the story in summary form, using the pictures as prompts, be sure to include the pages with target vocabulary - provide a definition of the word and use it in a sentence as per the post-it note prompts.",
+            "Encourage children to help you retell the story. E.g., “This is a story about _____. Let’s remember what happened at the start of the story (summarise the beginning). Then what happened?” Use appropriate pages from the story as you summarise. Support children with limited oral language skills by using the story book pictures as prompts. E.g., open a page of the story and ask “what can we see on this page?” Encourage any verbal response and use language elicitation and scaffolding strategies to extend children’s language. Use the kīwaha/teaching phrase “tino pai” (great stuff) to praise students’ ideas throughout the lesson."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phonological Awareness (PA) Skill Building",
+          "objective": "Identifying sounds in words (including words from story) and matching phoneme with grapheme.",
+          "teacherScript": [
+            "Phoneme identity: Teach target phonemes and graphemes (initially use lowercase letters), and support children to identify the first sound in target words.",
+            "Introduce Target Letter Sounds",
+            "“This is the letter ‘r’ (letter name) and it makes a /r/ sound.” (holding up the ‘r’ letter card). Write the letter ‘r’ on the board and reinforce the sound it makes. Ensure you say /r/ cleanly; avoid adding a vowel such as ‘ri’ or ‘ru’.",
+            "“Let’s listen to some words that start with /r/: rat, rug, ram, run, ramp.” Use each word in a short sentence when pictures are first introduced to support children’s understanding of each word. Ensure you show the word side of the card when introducing the word, and draw attention to the graphemes.",
+            "“Now let’s listen to some Māori words that start with the /r/ sound.” Repeat the same process with the 3 te reo Māori words, drawing attention to the first sound /r/: roto, rā, rama. Note the pronunciation of the /r/ in te reo Māori is different to that in English. Use www.maoridictionary.com to hear the pronunciation of the te reo Māori target words.",
+            "Extension:  Invite children to segment and spell the target /r/ words on their personal whiteboards – Prompt for success and praise them for their skills. Ka pai!",
+            "Teaching Activity: Word Wizard",
+            "Generate words that start with /g/ and /r/. You can do this as a class, or ask individual children for their own ideas. “Let’s think of words that start with /g/.” Leave the target /g/ picture cards on the board for prompts. Repeat, thinking of words that start with /r/.",
+            "Aim for at least 6 words that start with the /g/ and /r/ sounds.",
+            "Segmenting and Blending: Encourage children to segment and blend words during the game. Choose easier or harder words depending on the level of children in your class.",
+            "Teaching Activity: Leaves",
+            "Hide the ‘g’ and ‘r’ target word cards under the large leaf cards. Add in some word cards with more challenging words to segment such as grub: /g-r-u-b/.",
+            "Have children choose a leaf, find the picture card underneath and segment the word out for the class to blend together and guess.  Model on the class segmentation board to provide extra support. For children who find this challenging, encourage them to identify the first sound in the word they find and then help them sound out the word.",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words.",
+            "Teaching Activity: Word Chains with Personal Whiteboards",
+            "Using individual whiteboards for each child or pair, run a manipulation chain activity focused on spelling. Read out a target word and have children repeat the word clearly, segment the sounds and then write on their whiteboards. Then, say the next target word and ask children to identify where the change happened. E.g., rat to rag to rug. You may like to model this on the board as children complete the activity on their own whiteboards.",
+            "Always explicitly draw attention to the letter, sound, and where the change in the word has happened.",
+            "Chain examples:",
+            "Easier: rat>rag>rug>rut>rot>rod>sod>sad>rad>rid>rig",
+            "Harder: grab>grub>rub>rib>rid>grid>grad>glad>glat>flat"
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phonological Awareness (PA) Skill Building — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "rat",
+              "rag",
+              "rug",
+              "rut",
+              "rot",
+              "rod",
+              "sod",
+              "sad",
+              "rad",
+              "rid",
+              "rig"
+            ],
+            [
+              "grab",
+              "grub",
+              "rub",
+              "rib",
+              "rid",
+              "grid",
+              "grad",
+              "glad",
+              "glat",
+              "flat"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Reading and spelling game: Use your chosen activity to explicitly link the skill building activities (identifying phonemes, blending and segmenting words) to a reading or writing activity.",
+            "Teaching Activity: Pin the Tūī on the Harakeke",
+            "Play Pin the Tūī on the Harakeke again but this time attach the cards showing the words. Attach the ‘r’ word cards to the large harakeke picture.",
+            "Attach blu-tack to the back of the Tūī card. One at a time, children close their eyes and ’pin’ the Tūī card on the harakeke. The picture card the child lands closest to becomes the target word to read. Proceed with decoding each word as a class or invite individual students to read the word for the class.",
+            "Invite the children to think of a sentence to use each word.",
+            "Write one short sentence with a target word on the board for the class to read together.",
+            "Extension: Invite children to “record” the target words on their white board that other children land on during the game.",
+            "Link to writing: Focus on r and g in your handwriting lesson."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "transfer skills to other literacy activities.",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 3,
+      "title": "‘g’ ‘r’ ‘a’, optional split digraph",
+      "day": "DAY 3",
+      "teachingSummary": "This lesson revises the ‘g’, ‘r’, and ‘a’ phonemes/graphemes as in ‘gran’ and ‘rat’. You will revise te reo Māori kupu starting with the ‘r’ phoneme/grapheme. Complete the optional extension activity introducing the split digraph rule. You will develop recall skills and revise target vocabulary during the reading of your quality children’s book.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Oral Narrative and Vocabulary Development with Book",
+          "objective": "Learning about new words, developing listening and oral narrative skills.",
+          "teacherScript": [
+            "DAY 3",
+            "Read the story: Use written prompts in the book to elaborate new vocabulary words.",
+            "Recall the story: Ask children to share something they remember from the story with a friend. Support children with limited oral language skills by using the story book pictures as prompts. E.g., open a page of the story and ask “what can we see on this page?” Encourage any verbal response and use language elicitation and feedback strategies to extend children’s language."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phonological Awareness (PA) Skill Building",
+          "objective": "Identifying sounds in words (including words from story) and matching phoneme with grapheme.",
+          "teacherScript": [
+            "Phoneme identity: Reinforce target phonemes and graphemes, and support children to identify the first sound in target words.",
+            "Revise Target Sounds",
+            "“Let’s listen to words that start with /g/” (holding up the large ‘g’ letter card). Quickly work through all the ‘g’ target words, saying each word as you hold up the picture card, and then show the word on the other side of the card.",
+            "“Now let’s listen to words that start with /r/” (Holding up the large ‘r’ letter card). Quickly work through all the ‘r’ target words (remember to include the te reo Māori kupu), saying each word as you hold up the picture card, and then show the word on the other side of the card.",
+            "Teaching Activity: Sound Sort",
+            "(optional at this level, only for children still working at the initial phoneme level)",
+            "Use /g/ words and /r/ words as targets.",
+            "Pick out the picture: Place picture cards inside a “special” container (e. g., a kete or bag, or an object related to the story e.g., a ‘honey jar’). Hold the container up so the child can’t see the cards inside the container and ask a child to pull out a word. Ask the child to say the name of the picture and the class help to identify if the word starts with the target sound. “Does glad start with /r/? No! Does rat start with /r/? Yes!” (Turn the card over and draw attention to the ‘r’ at the beginning of the word rat). Continue until all cards are used up. Then, put the words that start with /r/ under the letter ‘r’, and all the words that start with /g/ under the letter ‘g’, on the whiteboard, and read together ‐ pointing to the letters ‘g’ and ‘r’, and emphasising the /g/ and /r/ sounds at the start of the word.",
+            "Aim to sort at least 6 words that start with the /g/ and /r/ sounds.",
+            "Optional Extension:  Use other letters and target cards from previous weeks as distractors.",
+            "Option 1. Segmenting and Blending: Encourage children to segment and blend words. Choose easier or harder words depending on the level of children in your class.",
+            "Teaching Activity: Individual Segmentation Boards",
+            "Invite children to sit in a circle so you can see their boards. Distribute a phoneme segmentation board and 5 counters to each child or pair of children. “Listen to the word I say, gap. Now show me the number of sounds with your counters.” The children drag a token down from the larger square on their board to the smaller squares – saying each phoneme as they bring down the counter /g-a-p/. Once segmented, blend the sounds together to say the word. “/g-a-p/, gap.”",
+            "Easier words: go /g-o/; gum /g-u-m/; /g-a-p/ gap; /g-o-t/ got; rat /r-a-t/; rug /r-u-g/; ram /r-a-m/; run /r-u-n/",
+            "Harder words: gran /g-r-a-n/; grub /g-r-u-b/; glad /g-l-a-d/; grin /g-r-i-n/; ramp /r-a-m-p/",
+            "rust/ r- u- s- t/; grunt/ g- r-u-n- t/; glint, /g-l-i-n-t/",
+            "Mix up 2, 3, 4, and 5 phoneme words for segmenting to encourage focused listening for the number of phonemes in the words.",
+            "Optional 2. Listening for long and short vowel sounds",
+            "Introduce split digraph: Introduce the split digraph using a word sort game (Word Sort cards available on Learn).",
+            "Explain the difference between short and long vowel sounds. E.g., “Some of the sounds we hear around us are short sounds; they don’t last for long, and some are long sounds”",
+            "Explain the concept of short and long vowel sounds.  E.g., “the sounds made by letters can be short or long. Listen to these short sounds. Present the five short vowel sounds: /a/ /e/ /i/ /o/ /u/). Write each sound in a word, and underline it (e.g. cat, bun, sit, wet, hot). “We’ve learned about these letters and sounds already.”",
+            "“Now let’s listen to some long sounds, these are long vowel sounds”. “/a-e/, /i-e/, /e-e/, /o-e, /u-e/”. Write each sound in a word, and underline it (e.g. cake, bite, nose, cute, these).",
+            "“Let’s look at some words that have short and long sounds.” Using the word sort split digraph cards to help children sort words into short and long vowel sounds. Read the word and have them identify if the vowel sound is short or long. Once the words are sorted into short and long words, ask children if they can identify what is different about the two sets of words – the long vowel words have an ‘e’ at the end, which is making the middle sound long; it makes the middle vowel say its own name."
+          ]
+        },
+        {
+          "type": "segmenting",
+          "title": "Phonological Awareness (PA) Skill Building — Sound Practice",
+          "words": [
+            {
+              "word": "counter",
+              "phonemes": [
+                "g",
+                "a",
+                "p"
+              ]
+            },
+            {
+              "word": "go",
+              "phonemes": [
+                "g",
+                "o"
+              ]
+            },
+            {
+              "word": "gum",
+              "phonemes": [
+                "g",
+                "u",
+                "m"
+              ]
+            },
+            {
+              "word": "rat",
+              "phonemes": [
+                "r",
+                "a",
+                "t"
+              ]
+            },
+            {
+              "word": "rug",
+              "phonemes": [
+                "r",
+                "u",
+                "g"
+              ]
+            },
+            {
+              "word": "ram",
+              "phonemes": [
+                "r",
+                "a",
+                "m"
+              ]
+            },
+            {
+              "word": "run",
+              "phonemes": [
+                "r",
+                "u",
+                "n"
+              ]
+            },
+            {
+              "word": "gran",
+              "phonemes": [
+                "g",
+                "r",
+                "a",
+                "n"
+              ]
+            },
+            {
+              "word": "grub",
+              "phonemes": [
+                "g",
+                "r",
+                "u",
+                "b"
+              ]
+            },
+            {
+              "word": "glad",
+              "phonemes": [
+                "g",
+                "l",
+                "a",
+                "d"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Reading and spelling game: Use your chosen activity to explicitly link the skill building activities (identifying phonemes, blending and segmenting words) to a reading or writing activity.",
+            "Teaching Activity: Class Read Aloud",
+            "Use one of the decodable texts or a book from previous weeks, as a class reading activity. Read a page or pages as appropriate to your class. Use a data projector, TV screen or print out the story in a large print form.",
+            "Draw children’s attention to the words that include the target sounds.",
+            "Use phoneme segmenting and blending skills to practice decoding target words.",
+            "Draw attention to print concepts as appropriate.",
+            "Suggested reader: A Fun Run",
+            "See here for digital version to share on big screen.",
+            "Book can also be located on https://www.betterstartapproach.com/educators/readers"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "transfer skills to other literacy activities.",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 4,
+      "title": "Teacher to plan ‘g’ ‘r’",
+      "day": "DAY 4",
+      "teachingSummary": "This lesson revises the ‘g’, ‘r’, and ‘a’ phonemes/graphemes as in ‘gran’ and ‘rat’. You can choose to focus further on the split vowel digraph if appropriate for your learners. You will revise te reo Māori kupu starting with the ‘r’ phoneme/grapheme. You will develop summarising skills and revise target vocabulary during the reading of your quality children’s book.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Oral Narrative and Vocabulary Development with Book",
+          "objective": "Learning about new words, developing listening and oral narrative skills.",
+          "teacherScript": [
+            "DAY 4",
+            "Summarise the story: Retell the story in summary form, using the pictures as prompts, be sure to include the pages with target vocabulary ‐ provide a definition of the word and use it in a sentence as per the post‐it note prompts.",
+            "Encourage children to help you retell the story. E.g., “This is a story about _______. Let’s remember what happened at the start of the story (summarise the beginning). Then what happened?” Use appropriate pages from the story as you summarise. Support children with limited oral language skills by using the story book pictures as prompts. E.g., open a page of the story and ask “what can we see on this page?” Encourage any verbal response and use language elicitation and feedback strategies to extend children’s language."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phonological Awareness (PA) Skill Building",
+          "objective": "Identifying sounds in words (including words from story) and matching phoneme with grapheme.",
+          "teacherScript": [
+            "Phoneme identity: Bring children’s attention to sound in words.",
+            "Revise target ‘g’, ‘r’, and ‘a’",
+            "“Let’s listen to words that start with /g/ (holding up the large ‘g’ letter card). Quickly work through all the ‘g’ target words saying each word as you hold up the picture card and then show the word on the other side of the card.",
+            "“Let’s listen to words that start with /r. (holding up the large ‘r’ letter card). Quickly work through all the ‘r’ target words saying each word as you hold up the picture card and then show the word on the other side of the card.",
+            "Explicitly draw children’s attention to the target sound in the word as you work through the target cards.",
+            "Teaching Activity (Teacher to plan)",
+            "Segmenting and Blending: Encourage children to segment and blend words",
+            "Teaching Activity (Teacher to plan)",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Select either a 3 or 4 phoneme chains for this activity depending on class progress",
+            "Aim for at least 6 sound changes in the chain."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Reading and spelling activity: Use your chosen activity to explicitly link the skill building activities to a reading or writing activity.",
+            "Teaching Activity (Teacher to plan)"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities.",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    }
+  ]
+}

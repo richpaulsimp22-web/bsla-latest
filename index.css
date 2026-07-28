@@ -1,0 +1,34 @@
+import { useState } from 'react';
+import { pictureFor } from '../../data/wordPictures';
+
+export default function LeafGame({ section }) {
+  const [flipped, setFlipped] = useState({});
+
+  const toggle = (word) => setFlipped((f) => ({ ...f, [word]: !f[word] }));
+
+  return (
+    <div className="stage-inner">
+      <div className="section-kicker">Leaf Game</div>
+      <h2 className="section-title">{section.title}</h2>
+      <p className="center-text muted" style={{ marginBottom: '1rem' }}>
+        Tap a leaf to reveal the hidden word, then segment and blend it together as a class.
+      </p>
+
+      <div className="leaf-circle">
+        {section.words.map((w) => (
+          <div
+            key={w.word}
+            className={`leaf-tile ${flipped[w.word] ? 'flipped' : ''}`}
+            onClick={() => toggle(w.word)}
+          >
+            {flipped[w.word] ? (
+              <span>{w.phonemes.join('-')}</span>
+            ) : (
+              <span>🍃</span>
+            )}
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}

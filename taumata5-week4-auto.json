@@ -1,0 +1,225 @@
+{
+  "taumataId": "taumata5",
+  "taumata": "Taumata 5",
+  "week": "10",
+  "weekLabel": "Week 10",
+  "weeklyOverview": {
+    "teachingSummary": "In Week 10 teachers choose previously taught concepts to consolidate and review.",
+    "resources": []
+  },
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "Teacher’s choice",
+      "day": "DAY 1",
+      "teachingSummary": "Teacher’s choice.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning new words, developing knowledge of story elements",
+          "teacherScript": [
+            "DAY 1: Revision and consolidation",
+            "“Haere mai tamariki mā”",
+            "Read the story: Use written prompts in the book to introduce and elaborate new vocabulary words.",
+            "Contextualise: Choose a focus from the previous weeks to revise and consolidate learning.",
+            "If time permits, ask some additional comprehension questions (literal and inferential). See example comprehension questions for selected books (available on Learn via the following pathway: Rauemi|Resources/Tier 1 Teaching Resources>Taumata 5>Hardcopy Teaching Resources)."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Phoneme Manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "Use the wording from previous lessons, “if this says ___, spell ___”.",
+            "Easier chain:",
+            "Harder chain:"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Introduction of Target Pattern"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Links to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Teaching Activity: Sentence writing"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "Teacher’s choice",
+      "day": "DAY 2",
+      "teachingSummary": "Teacher’s choice.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning new words, developing knowledge of story elements",
+          "teacherScript": [
+            "DAY 2: Vocabulary Deep Dive",
+            "Using a word from your quality children’s picture book, or a word that relates to another curriculum area (e.g. Maths, Topic etc.) do a vocabulary deep dive using the strategies below:"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Phoneme Manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "Use the wording from previous lessons, “if this says ___, spell ___”.",
+            "Easier chain:",
+            "Harder chain:"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Target Pattern: Teacher’s choice"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Links to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Teaching Activity: Link to Reading and Writing"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 3,
+      "title": "Teacher’s choice",
+      "day": "DAY 3",
+      "teachingSummary": "Teacher’s choice",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 3: Revision and consolidation",
+            "“Haere mai tamariki mā”",
+            "Read the story: Choose a focus from the previous weeks to revise and consolidate learning."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Phoneme Manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "Use the wording from previous lessons, “if this says ___, spell ___”.",
+            "Easier chain:",
+            "Harder chain:"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Target Pattern:",
+            "Target words:",
+            "Teaching Activity:"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Links to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity",
+          "teacherScript": [
+            "Teaching Activity: Read and write sentences that contain target words",
+            "Link to Small Group Reading Instruction",
+            "Objective: Transfer skills to other literacy activities",
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other reader for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 4,
+      "title": "Teacher Planning",
+      "day": "DAY 4",
+      "teachingSummary": "Teacher’s choice",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 4: Vocabulary Deep Dive",
+            "Using a word from your quality children’s picture book, or a word that relates to another curriculum area (e.g. Maths, Topic etc.) do a vocabulary deep dive using the strategies below:"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Phoneme Manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "Use the wording from previous lessons, “if this says ___, spell ___”.",
+            "Easier chain:",
+            "Harder chain:"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Teaching Activity:"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Links to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Teaching Activity: Sentence reading and writing"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    }
+  ]
+}

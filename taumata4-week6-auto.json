@@ -1,0 +1,81 @@
+{
+  "taumataId": "taumata3",
+  "taumata": "Taumata 3",
+  "week": "6",
+  "weekLabel": "Week 6",
+  "weeklyOverview": {
+    "teachingSummary": "This lesson revises the letter ‘c’ representing the /s/ sound and the letter ‘g’ representing the /j/ sound as in in ‘place’ and ‘gel’. You will read and recall the shared story and introduce one of the target vocabulary items in more detail, in preparation for the deep dive in tomorrow’s lesson. Complete the Morphological Awareness and Orthographic Patterns activity focused on applying word-sound knowledge to reading, writing, and spelling.",
+    "resources": [
+      "target word cards (alternative ‘c’ sound and ‘g’ words)",
+      "Sound Sums teacher sheet",
+      "Fly to the Moon resources",
+      "segmentation boards",
+      "Taumata 3, Week 6 Crossword",
+      "Taumata 3, Week 6 Sentences PowerPoint",
+      "personal whiteboards and markers"
+    ]
+  },
+  "lessons": [
+    {
+      "lessonNumber": 4,
+      "title": "Teacher to complete Revision of alternative ‘g’ and ‘c’ sound’",
+      "day": "",
+      "teachingSummary": "This lesson revises the letter ‘c’ representing the /s/ sound and the letter ‘g’ representing the /j/ sound as in in ‘place’ and ‘gel’. You will complete a deep dive into one of the target vocabulary words from your shared book. Choose an appropriate Morphological Awareness and Orthographic Patterns activity to encourage transfer of letter-sound knowledge to spelling, reading, and writing.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development During Shared Reading",
+          "objective": "Learning new words, developing knowledge of story elements",
+          "teacherScript": [
+            "Vocabulary Development During Shared Reading",
+            "Objective: Learning new words, developing knowledge of story elements",
+            "Reconstruct (whole): reconstruct the story using the story structure elements words to support children. You could pass one story element word card to differing pairs or small groups of children. Each group could be asked to retell that part of the story in the correct order.",
+            "Vocabulary deep dive. Use your word that was chosen in yesterday’s lesson (i.e. ,a vocabulary item that is worthwhile teaching and is either related to the shared book and/or relevant to other classroom learning). Choose a word that either contains a morpheme or has two or more syllables.  Teach the word using the following strategies.  The word used here is ‘roaming’ from The Cat from Muzzle."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Revise ‘g’ representing the /j/ sound and ‘c’ representing the /s/ sound.",
+            "Use one of the activities from previous weeks focused on these targets. Remember to link the grapheme to the phoneme when revising target sounds.",
+            "Segmenting and Blending: Encourage children to segment and blend words.",
+            "Use segmentation boards to segment and blend words from previous weeks. Use a combination of 3, 4 and 5 phoneme words to vary the complexity.",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Use consistent language as you work through the chains.",
+            "For example:",
+            "This says x.",
+            "If this says x, spell x.",
+            "If this says x, spell x.",
+            "Aim for at least 2 manipulation chains with 10 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Repeat a favourite activity from previous weeks to give more practice at a particular grapheme or morpheme."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Reading and spelling: Use your chosen activity to explicitly link the skill building activities to a reading or writing activity."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "taumataId": "taumata2",
+  "taumata": "Taumata 2",
+  "week": "8",
+  "weekLabel": "Week 8",
+  "weeklyOverview": {
+    "teachingSummary": "This lesson revises ‘oo’ and ‘wh’. You will read and recall the shared story and introduce one of the target vocabulary items in more detail. Complete the optional Morphological Awareness and Orthographic Patterns activity as appropriate for your class.",
+    "resources": [
+      "Suggested readers: Hoot, Hoot",
+      "Teaching phrase/kīwaha: Tō kerewa hoki (you are clever)"
+    ]
+  },
+  "lessons": [
+    {
+      "lessonNumber": 4,
+      "title": "Teacher to complete ‘oo’ and ‘wh’",
+      "day": "DAY 4",
+      "teachingSummary": "This lesson revises the ‘oo’ and ‘wh’ phonemes/graphemes, as in ‘hoot’ and ‘whizz’. Choose an appropriate Morphological Awareness and Orthographic Patterns activity to encourage transfer of letter-sound knowledge to spelling, reading, and writing",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development During Shared Reading",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 4",
+            "Select one activity to reinforce character or setting concepts from this week’s story. Example ideas below (You may like to extend this activity to art or play sessions during the day).",
+            "Character",
+            "Dress up as a story character: Continue to develop children’s knowledge of story characters through drama, dress up, or play activities.",
+            "Continue to reinforce the meaning of the word character and reinforce the visual recognition of the word character, for example, bring children’s attention to how the word character has a small word, act in the middle.",
+            "Sort pictures of familiar characters by characteristics, e.g., animal characters, people characters, favourite characters, characters who are villains, etc.",
+            "Setting",
+            "Engage children in art activities that depict a story setting and reinforce children’s knowledge of how to read and spell the word setting using their phonological decoding skills.",
+            "Encourage children to talk to their peers around the setting they have drawn for their story.",
+            "Find pictures of different settings and as a class, think about what characters might be found in these settings, e.g. a kiwi in a forest, a koro or aunty at the marae."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge:",
+            "Segmenting and Blending: Encourage children to segment and blend words.",
+            "Teaching Activity:",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity:",
+            "Easier chains:",
+            "Harder chains:",
+            "Aim for at least 2 manipulation chains with 10 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Teaching Activity:"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    }
+  ]
+}

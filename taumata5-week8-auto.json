@@ -1,0 +1,433 @@
+{
+  "taumataId": "taumata4",
+  "taumata": "Taumata 4",
+  "week": "7",
+  "weekLabel": "Week 7",
+  "weeklyOverview": {
+    "teachingSummary": "This week introduces the phonemes/graphemes ‘ph’ and ‘ea’ as in ‘spread’ and ‘phone’. The activities focus on grapheme knowledge, phoneme manipulation, and the morphological pattern ‘-s’ (third person singular). In the oral narrative section, the story elements are revised and children are introduced to a range of strategies to help them remember new vocabulary.",
+    "resources": [
+      "story structure element cards",
+      "suffix cards (‘-s’)",
+      "Phoneme Segmentation teacher copy",
+      "Pin the Tūī on the Harakeke resources",
+      "Segmentation Boards",
+      "Taumata 4, Week 7 Bingo boards",
+      "Taumata 4, Week 7 Sentences PowerPoint",
+      "Taumata 4, Week 7 Memory Game",
+      "Personal whiteboards and pens",
+      "Suggested readers: Phonics Plus: Photo Time; Fun Facts: Cellphones"
+    ]
+  },
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "‘ph’",
+      "day": "DAY 1",
+      "teachingSummary": "This lesson introduces the ‘ph’ phoneme/grapheme as in ‘photo’. The story structure elements are revised. Follow the instructions to contextualise, unpack and reconstruct your story before and after the reading. Complete the morphological awareness and orthographic patterns teaching, focused on adding the ‘-s’ suffix (third person singular).",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 1",
+            "Contextualise: Read the story. Place the story structure element word cards on the whiteboard and point to these words as you summarise the story. Use vocabulary elaboration for the book’s target vocabulary as prompted.",
+            "If time permits, ask some additional comprehension questions (literal and inferential). See example comprehension questions for selected books here."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Introduce the new grapheme ‘ph’. Write some words containing ‘ph’ and demonstrate sounding them out, drawing attention to the /f/ sound.",
+            "“Today’s sound has two letters that make only one sound” (you could tell the children we call this a digraph). Display the large grapheme card ‘ph’. “Today we are looking at the letters ‘p’ and ‘h’ which together make the sound /f/. Even though there is a ‘p’ and an ‘h’ the letters make the /f/ sound. What sound do these letters make?” (wait for children to respond).",
+            "“Let’s read some words that have a ‘f’ sound in them. Write target words on the board and read through, drawing attention to the ‘ph’ digraph.",
+            "Target words: phone, photo, phase, phonics, phew",
+            "Use the words in a sentence to reinforce their meaning.",
+            "Phone. I called my nan on the phone.",
+            "Photo. Do you want to see a photo of my puppy?",
+            "Phase. Tonight, the moon will be in its full-moon phase.",
+            "Phonics. We learn about letters and sounds in phonics.",
+            "Phew. I said “phew” when I caught the ball!",
+            "Game activity: Memory pairs with MUBs",
+            "Word List: phone, photo, phase, phonics, phew",
+            "Write each word on two MUBs and place the MUBs face down on the floor so the word is not showing.",
+            "Children sit in a circle and take turns at coming into the circle to turn over two boards and read the words. If the two words are the same they keep the boards. If they are not the same they turn them back over.",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain using vowels from previous weeks in Taumata 4",
+            "Use consistent language as you work through the chains. Prompt with vowels needed as necessary",
+            "This says fair,",
+            "If this says fair, spell pair",
+            "If this says pair, spell pie",
+            "Vowel prompts: air, ie, ay",
+            "Example chains:",
+            "air > fair > pair > pie > lie > lair > chair > hair > hay",
+            "chair > fair > fee > lee > lair > pair > pie",
+            "Aim for at least 2 manipulation chains with 6 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "air",
+              "fair",
+              "pair",
+              "pie",
+              "lie",
+              "lair",
+              "chair",
+              "hair",
+              "hay"
+            ],
+            [
+              "chair",
+              "fair",
+              "fee",
+              "lee",
+              "lair",
+              "pair",
+              "pie"
+            ]
+          ]
+        },
+        {
+          "type": "word-reveal",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Target Words",
+          "words": [
+            "phone",
+            "photo",
+            "phase",
+            "phonics",
+            "phew"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns And Link to reading and writing",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Teaching Activity: Sentence Reading",
+            "Practise reading sentences aloud to encourage transfer of morphological and orthographic knowledge to reading.",
+            "Begin by revising the suffix ‘-s’ (third person singular). Explain: “We can add ‘-s’ to verbs to talk about other people's actions in the present tense eg: He phones me.",
+            "Write the sentences on the board or type and display on a big screen. As a class, read the sentences together, decoding through unknown words and re-reading a few times to build accuracy and fluency. Point out the target phonemes/graphemes and relevant spelling patterns.",
+            "My nan phones me.",
+            "I want to take a photo of the waves.",
+            "The baby is in the phase where they begin crawling.",
+            "What did you learn about in phonics today?",
+            "Phew – I was glad that we had paddled safely back to shore.",
+            "Optional Extensions:",
+            "1. Write the word and highlight the target: After reading the sentence/s aloud together, ask the children to write down the word with the target phoneme / grapheme / morpheme and underline or highlight the target.",
+            "2. Oral language sentences: Children read through a list of words using the target morpheme/s as a group. Ask the children to choose a word from the list and think of their own (simple) sentence using that word correctly. Ask the children to share their spoken sentence aloud to the group. Identify the target word / morpheme used in the sentence. Scaffold as needed."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "‘ea’",
+      "day": "DAY 2",
+      "teachingSummary": "This lesson revises the phonemes/graphemes ‘ph’ and ‘ea’ as in ‘phone and ‘ahead’. The story structure elements are revised. Follow the instructions to contextualise, unpack and reconstruct your story before and after the reading. Complete the morphological awareness and orthographic patterns teaching, focused on applying word-sound knowledge to reading, writing, and spelling.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 2",
+            "Vocabulary deep dive – target word 1. Select one target word from the shared book for the week to complete a vocabulary deep dive.  Choose a word that either contains a morpheme or has two or more syllables.  Teach the word using the following strategies.  The word used here is ‘hauling’ from Elvie and the Sheep."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Introduce the new grapheme ‘ea’. Write some words containing ‘ea’ and demonstrate sounding them out, drawing attention to the /e/ sound.",
+            "“Today’s sound has two letters that make only one sound” (you could tell the children we call this a digraph). Display the large grapheme card ‘ea’. “Before we learnt about how ‘ea’ can make a long /E/ sound in words like ‘team’. Today we are looking at the letters ‘e’ and ‘a’ which together can make the short sound /e/ in words like ‘bread’.",
+            "“Let’s read some words that have a short /e/ sound in them. Write target words on the board and read through, drawing attention to the ‘ea’ digraph.",
+            "Target words: spread, ahead, bread, head, breath",
+            "Use the words in a sentence to reinforce their meaning.",
+            "Spread. I spread the jam on my toast.",
+            "Ahead. She ran ahead of me in the cross country.",
+            "Bread. I used brown bread to make my sandwich.",
+            "Head. Ouch! The soccer ball hit me in the head.",
+            "Breath. I felt out of breath after the hockey game.",
+            "Teaching Activity: Pin the Tūi on the Harakeke",
+            "Write ‘ea’ short /e/ and ‘ph’ target words on post its and attached to or around the large harakeke picture. Place blu-tack to the back of the tūī picture.  Have children take turns at closing their eyes and ‘pinning’ the tūī onto the harakeke. The word card the child lands closest to becomes the target word for reading. E.g. if the tūī lands next to ‘head’, the child should read the word ‘head’. Once the game is finished, sort the words into piles of ‘ea’ and ‘ph’ words.",
+            "Extension: Write sentences using the target words.",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "On the board: Using the class whiteboard, complete a manipulation chain activity.",
+            "Use consistent language as you work through the chains.",
+            "For example:",
+            "This says ahead,",
+            "If this says ahead, spell head",
+            "If this says head, spell read",
+            "Example chains:",
+            "Vowel prompts: oa",
+            "ahead > head > read > road > toad > hoad > head > heads",
+            "Vowel prompts: ai, or, ee",
+            "rain > pain > paint > faint > fain > bain > born > torn > teen > been",
+            "Vowel prompts: ar, ee, or",
+            "smart > mart > mark > meek > seek > peek > pork > fork > fort",
+            "Aim for at least 2 manipulation chains with 6 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "ahead",
+              "head",
+              "read",
+              "road",
+              "toad",
+              "hoad",
+              "head",
+              "heads"
+            ],
+            [
+              "rain",
+              "pain",
+              "paint",
+              "faint",
+              "fain",
+              "bain",
+              "born",
+              "torn",
+              "teen",
+              "been"
+            ],
+            [
+              "smart",
+              "mart",
+              "mark",
+              "meek",
+              "seek",
+              "peek",
+              "pork",
+              "fork",
+              "fort"
+            ]
+          ]
+        },
+        {
+          "type": "word-reveal",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Target Words",
+          "words": [
+            "spread",
+            "ahead",
+            "bread",
+            "head",
+            "breath"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns And Link to reading and writing",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Teaching Activity: Suffix  third person singular - s",
+            "Support children to identify the suffix within different words from Taumata 4 (spreads, surfs, sneaks, floats, starts).",
+            "Remind children that a suffix is a letter or group of letters at the end of the word that makes a new word. Revise the meaning of the suffix ‘-s’ (third person singular). E.g., “We can add ‘-s’ to words to talk about other people's actions in the present tense. For eg: he phones me”.",
+            "Provide one written word at a time for the children to break into its morphemes by writing it on the whiteboard. Invite children up to read the word and circle the suffix. Create a sentence using the word and read it together.",
+            "Spreads- spread + s",
+            "He spreads the butter on his toast",
+            "My sister surfs on a long board in the waves",
+            "Invite children to write their own sentences using one of the words from above on their MUBs and share with a partner."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan.",
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan.",
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan.",
+            "Taumata 4",
+            "Week 7",
+            "Lesson 3",
+            "‘ph’ and ‘ea’"
+          ]
+        },
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 3",
+            "Contextualise:  Read the story elaborating target vocabulary",
+            "Unpack: Revise the target vocabulary. Ask comprehension questions (literal and inferential). See example comprehension questions for selected books here."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Revise this week’s target sounds: ‘ph’ and ‘ea’",
+            "“We have been looking at two different graphemes that make the /f/ and /e/ sounds: ‘ph’ like photo and phone, and ‘ea’ like head and spread. Write some of the target words on the board and underline the ‘ea’ pattern (e.g. spread) and the ‘ph’ pattern (e.g., photo).",
+            "Teaching Activity: Word Bingo",
+            "Work with the whole class or a large group. Pass out the Taumata 4, week 7 bingo boards to small groups of children and ask them to help each other identify the words. Invite a child to be the bingo caller and write the word on the MUB for the child to read. The word is -----------. Place a counter on your bingo board if you have this word on your board.",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "On the board: Using personal whiteboards, complete a manipulation chain activity.",
+            "Use consistent language as you work through the chains.",
+            "For example:",
+            "This says bread,",
+            "If this says bread, spell tread",
+            "If this says tread, spell read",
+            "Example chains:",
+            "Vowel prompt: ea, oa",
+            "bread > tread > read > road > toad > load > lead > read > dread",
+            "Vowel prompt: or, ea, oa",
+            "fork > mork > morn > moan > loan > lead > read > dread",
+            "Aim for at least 2 manipulation chains with 10 sound changes in each chain"
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "bread",
+              "tread",
+              "read",
+              "road",
+              "toad",
+              "load",
+              "lead",
+              "read",
+              "dread"
+            ],
+            [
+              "fork",
+              "mork",
+              "morn",
+              "moan",
+              "loan",
+              "lead",
+              "read",
+              "dread"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Use the Taumata 4, Week 7 PowerPoint Memory Game using ‘ph’ and ea’ words with and without the ‘-s’ suffix.",
+            "Word List: phones, phases, phones, treads, spreads, heads",
+            "Revise the meaning of the ‘-s’ suffix. Emphasise that words like ‘heads’ and ‘phones’ are made from a root word and the ‘-s’ suffix.",
+            "Explain: “We can add the suffix ‘-s’ to verbs to talk about other people's actions in the present tense eg: He phones me”.",
+            "Ask a child to choose a card by telling you the number. Drag the card away by clicking and holding the coloured part of the square (not the number itself). Reveal the card underneath. Support the child to decode the word. The child chooses a second card. Again, move the coloured square and reveal the word for them to decode. If they get a match (i.e. the root word and the root word + ‘-s’) delete the coloured squares. If they don’t get a match, drag the coloured square back over the word.",
+            "Repeat until the class has found all of the matching pairs."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing: Class Read Aloud",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Reading and spelling: Use your chosen activity to explicitly link the skill building activities to a reading or writing activity.",
+            "Teaching Activity: Class Read Aloud",
+            "Use one of the decodable texts or a book from previous weeks, as a class reading activity. Use a data projector, TV screen or print out the story in a large print form. Check the website for PowerPoint versions of the decodable texts to use on a big screen.",
+            "Draw children’s attention to the words that include the target orthographic pattern/s.",
+            "Use phoneme segmenting and blending skills to practise decoding target words.",
+            "Draw attention to print concepts as appropriate.",
+            "Remember to help children integrate their phonological and morphological awareness skills with other text and meaning cues to help them read unfamiliar words.",
+            "Suggested reader: Photo Time or Cellphones",
+            "Books can be located on https://www.betterstartapproach.com/educators/readers and https://instructionalseries.tki.org.nz/Instructional-Series/Ready-to-Read-Phonics-Plus"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 4,
+      "title": "‘ea’ and ‘ph’",
+      "day": "DAY 4",
+      "teachingSummary": "This lesson revises the phonemes/graphemes ‘ea’ and ‘ph’ as in ‘bread’ and ‘phase’. Children are introduced to a range of strategies to help them remember a single vocabulary word from this week’s picture book. Follow the instructions to contextualise, unpack and reconstruct your story before and after the reading. Complete the morphological awareness and orthographic patterns teaching, focused on applying word-sound knowledge to reading, writing, and spelling.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "Day 4",
+            "Vocabulary deep dive – review. Briefly review the word that was taught earlier in the week. Show the relevant page from the story, or act out some of the strategies used to jog the children’s memories.",
+            "Vocabulary deep dive – target word 2. Select another target word from the shared book for the week to complete a vocabulary deep dive.  Choose a word that either contains a morpheme or has two or more syllables.  Teach the word using the following strategies.  The word used here is ‘shattered’ from  The Star Maker’s Apprentice."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Revise ‘ph’ and ‘ea’",
+            "Use one of the activities from previous weeks to revise ‘ph’ /f/ and ‘ea’ /e/. Remember to link the grapheme to the phoneme when revising target sounds.",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "Revise  chain activities with vowel changes from words used in Taumata 4",
+            "Use consistent language as you work through the chains.",
+            "For example:",
+            "This says x.",
+            "If this says x, spell x.",
+            "If this says x, spell x.",
+            "Aim for at least 2 manipulation chains with 6 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Repeat a favorite activity from previous weeks to give more practice at a particular grapheme or morpheme."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing: Class Read Aloud",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Teaching Activity: Class Read Aloud",
+            "Use a page or two from the suggested decodable text to read together as a class. Draw attention to the target orthographic patterns and print concepts as appropriate.",
+            "Suggested reader: Select reader to align with target patterns you are reviewing."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,436 @@
+{
+  "taumataId": "taumata1",
+  "taumata": "Taumata 1",
+  "week": "3",
+  "weekLabel": "Week 3",
+  "weeklyOverview": {
+    "teachingSummary": "This week introduces the ‘c’, ‘l’, ‘i’ and ‘e’ phonemes/graphemes as in ‘cat’, ‘lid’, and ‘leg’. Oral narrative teaching will focus on retelling a story based on a quality children’s shared story. You will also systematically elaborate on vocabulary as you read the shared book.",
+    "resources": [
+      "Selected story book with target vocabulary on post-it notes inside the story – (This can be found on LEARN using the following pathway – Resources>Oral Narrative and Vocabulary Development Resources).",
+      "Large letter cards for c and l (lower and uppercase) i and e",
+      "Grapheme(letter) blocks for c l m p t o i e",
+      "Week 3 Target picture card words: cat, cap, cot, cup, cut, lid, lip, leg, lab, log",
+      "Container to hide picture cards (e.g., magic hat, kete, or colourful box)",
+      "Class segmentation board and magnetic counters",
+      "Student segmentation boards and counters",
+      "Leaves from resource kete for leaf game activity",
+      "Personal white boards and markers for advanced learners",
+      "Week 3 bingo boards (pictures with words written underneath)",
+      "Suggested readers: Tāne and the Bug; Nan in a Net; In the Bin; I am In; Nat and Pip; Maggie Boston; A New Cup; Mot and the Cap."
+    ]
+  },
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "‘c’ ‘l’",
+      "day": "DAY 1",
+      "teachingSummary": "This lesson introduces ‘c’, as in cat, and ‘l’ as in leg. You will develop recall skills and elaborate target vocabulary during the reading of your children’s book.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Oral Narrative and Vocabulary Development with Book",
+          "objective": "Learning about new words, developing listening and oral narrative skills.",
+          "teacherScript": [
+            "DAY 1",
+            "“Haere mai tamariki mā (come here children)”.",
+            "Read the story: Use written prompts in the book to introduce and elaborate new vocabulary words.",
+            "Recall the story: Ask children to share something they remember from the story with a friend. Support children with limited oral language skills by using the story book pictures as prompts. E.g., open a page of the story and ask “what can you see on this page?”. Use language elicitation and feedback strategies to extend children’s language. Use the teaching phrase/kīwaha “kimihia” (look for it) to encourage children to look for specific parts (e.g. look for the dog)."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phonological Awareness (PA) Skill Building",
+          "objective": "Identifying sounds in words (including words from story) and matching phoneme with grapheme.",
+          "teacherScript": [
+            "Phoneme identity:  Reinforce target phonemes and graphemes, and support children to identify the first sound in target words.",
+            "Introduce Target grapheme- phoneme",
+            "“This is the letter ‘c’ (letter name) and it makes a /k/ sound (holding up the c letter card)",
+            "“Watch me write the letter c.” (use lower case to begin with and write c on white board)",
+            "“This is the letter ‘c’ that makes the /k/ sound. Let’s say the sound together:  /k/” (use clear articulation, -encourage children to watch your mouth as you make the /k/ sound.",
+            "“Let’s listen to some words that start with /k/” cat, cap, cot, cup, cut. Use each word in a short sentence when pictures are first introduced to support children’s understanding of each word. E.g., Showing picture side of the card: “cap: I wear a cap on my head”.  “cap starts with /k/ - cap” (turn card over to show the word cap). “See the letter ‘c’ at the beginning of the word, this letter makes the /k/ sound. This word says cap”.",
+            "“This is the letter ‘l’ (letter name) and it makes a /l/ sound” (holding up the l letter card).",
+            "“Watch me write the letter ‘l’.” (use lower case to begin with and write l on white board)",
+            "“This is the letter ‘l’ that makes the /l/ sound. Let’s say the sound together:  /l/” (use clear articulation, -encourage children to watch your mouth as you make the /l/ sound.",
+            "“Let’s listen to some words that start with /l/” lid, lip, leg, lab, log.",
+            "Use each word in a short sentence when pictures are first introduced to support children’s understanding of each word.  E.g.,  Showing picture side of the card:  “log: a log of wood.” (turn card over to show the word log). “See the letter ‘l’ at the beginning of the word, this letter makes the /l/ sound. This word says log”.",
+            "Extension:  Invite children to segment and spell the target /l/ words or /k/ words on their personal whiteboards – Prompt for success and praise them for their skills. Ka pai!",
+            "Teaching Activity: Sound Teams",
+            "Make two ‘teams’ of sounds e.g. (/k/ and /l/). Pick two children - one to ‘lead’ each letter team.  They should each hold up their letter card (e.g. the leader of the /k/ team holds up a ‘c’ card, and the leader of the /l/ team holds up a ‘l’ card). Hand out ‘c’ and ‘l’ picture cards to children. Take turns with each child saying the name of their picture and which of the target sounds /k/ or /l/ it starts with. The child then joins either the ‘c’ team leader or the ‘l’ team leader with their card (i.e. stands up behind the leader of that team). At the end of the activity, ask the team leaders to confirm that the correct children have joined their group (i.e. do all the words in their team match the letter shown on the card they are holding?).",
+            "Aim to work through all target ‘c’ and ‘l’ picture cards.",
+            "Segmenting and Blending: Encourage children to segment and blend words.",
+            "Teaching Activity:  Individual Segmentation Boards",
+            "Invite children to sit in a circle so you can see their boards. Distribute a phoneme segmentation board and 5 counters to each child or pair of children. “Listen to the word I say, leg, now show me the number of sounds with your counters.”   The children drag a token down from the larger square on their board to the smaller squares – saying each phoneme as they bring down the counter – e- g. “/l/-/e/-/g/”. Once segmented, blend the sounds together to say the word, “leg”.",
+            "Teacher “Ka pai! Yes leg has 3 sounds”. Children then hold up their fingers to show the number of sounds in the word.",
+            "Easier words: ‘c’ and ‘l’ target words: Introduce a few 2 phoneme words for distractors so the answer is either 2 or 3 phonemes:   /l-e-g/; /c- u-t/; /c-a-t/; /l- ie/; /L- ee/; /l- o- g/; /c- a -p/.",
+            "Extension: generate words with 4 phonemes or blends as appropriate to learners’ abilities: plug /p- l- u- g/; plan /p- l- a- n/; crop /c- r- o- p/; clip /c- l- i- p/; clop /c- l- o- p/.",
+            "Mix up 2, 3 and 4 phoneme words for segmenting to encourage focused listening for the number of phonemes in the words.",
+            "Sound manipulation: Support children to add, move and manipulate sounds in words.",
+            "Teaching Activity: Word Chain (Phoneme manipulation)",
+            "On the board: Using the class whiteboard, complete a manipulation chain activity.",
+            "Put out the letter blocks c l m p t o e or write these letters on the top of the board to use as prompts through the activity. Revise the phonemes and graphemes before you begin as necessary.",
+            "Write ‘cot’ on the board in large squares, one letter per square. “This says ‘cot’, let’s make it say ‘lot’. Which letter should I rub out?”",
+            "“Ka pai! we rub out the ‘c’ because the first sound changed. Let’s replace it with an ‘l’. Now it says ‘lot’. Let’s make it say ‘pot’.”",
+            "Continue the chain.",
+            "If this says cot make it say lot",
+            "If this says lot make it say pot",
+            "If this says pot, make it say pet (support vowel sound change as necessary)",
+            "If this says pet, make it say let",
+            "If this says let, make it say met",
+            "If this says met, make it say mot (support vowel sound change as necessary)",
+            "If this says mot, make it say cot",
+            "If this says cot, make it say lot",
+            "If this say lot, make it say let",
+            "If this says let, make it say met",
+            "If this says met make it say mot",
+            "If this say mot make it say mop.",
+            "Aim for at least 8 sound changes in the chain.",
+            "Extension activity:  Invite children to spell the word on their personal whiteboards"
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phonological Awareness (PA) Skill Building — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "cot",
+              "lot",
+              "pot",
+              "pet",
+              "let",
+              "met",
+              "mot",
+              "cot",
+              "lot",
+              "let",
+              "met",
+              "mot"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Reading and spelling game: Use your chosen activity to explicitly link the skill building activities (identifying phonemes, blending and segmenting words) to a reading or writing activity.",
+            "Teaching Activity: Find the Target Word",
+            "Work with the whole class or a large group.",
+            "Forced choice Level 1",
+            "Select two cards from the ‘c’ and ‘l’ target words (e.g. cat, leg) and place on the white board well apart from each other, word side of the card showing.",
+            "Read the two words to the children then ask the children to shut their eyes while you shuffle the cards around on the board. Ask the children to open their eyes and then point to the word you say. “Which words says cat?” Reinforce how you know the word says cat “Yes this word says cat. I hear /k/ at the start of cat and this letter makes the /k/ sound” - pointing to the first letter in the word.",
+            "Easier task: words with wide contrasts e.g. cut log",
+            "Harder task: words that are similar e.g. log leg",
+            "Link to writing: Introduce ‘c’ and ‘l’ into your hand writing lesson."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities.",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "‘l’ ‘c’ revision",
+      "day": "DAY 2",
+      "teachingSummary": "This lesson revises words that start with l and c phonemes/graphemes. You will develop summarising skills and revise target vocabulary during the reading of your quality children’s book.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Oral Narrative and Vocabulary Development with Book",
+          "objective": "Learning about new words, developing listening and oral narrative skills.",
+          "teacherScript": [
+            "DAY 2",
+            "“Haere mai tamariki mā (come here children).”",
+            "Summarise the story: Retell the story in summary form, using the pictures as prompts, be sure to include the pages with target vocabulary ‐ provide a definition of the word and use it in a sentence as per the post‐it note prompts.",
+            "Encourage children to help you retell the story.  E.g., “This is a story about _______. Let’s remember what happened at the start of the story (summarise the beginning). Then what happened?” Use appropriate pages from the story as you summarise. Support children with limited oral language skills by using the story book pictures as prompts. E.g., open a page of the story and ask “what can we see on this page?” Use the kīwaha/teaching phrase “kimihia!” (look for it!) during this activity."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phonological Awareness (PA) Skill Building",
+          "objective": "Identifying sounds in words and matching phoneme with grapheme.",
+          "teacherScript": [
+            "Phoneme identity: Teach target phonemes and graphemes, and support children to identify the first sound in target words.",
+            "Revise target  ‘c’ and ‘l’ words",
+            "“Let’s listen to words that start with ‘c’” (holding up the large letter card ‘c’). Quickly work through all the ‘c’ target words saying each word as you hold up the picture card and then show the word on the other side of the card.",
+            "“Let’s listen to words that start with ‘l’” (holding up the large letter card ‘l’). Quickly work through all the ‘l’ target words saying each word as you hold up the picture card and then show the word on the other side of the card.",
+            "Teaching Activity: Sound Sort",
+            "Use /l/ and /k/ picture cards as target words. Place the large letter ‘c’ and ‘l’ cards on the white board. As children pick out cards help them identify if the word starts with a /k/ or /l/",
+            "Place picture cards inside a “special” container (e. g., a kete or bag). Hold the container up so the child can’t see the cards inside the container and ask a child to pull out a word. Ask the child to say the name of the picture and the class help to identify if the word starts with /k/ or /l/, “cup - what sound do we hear at the start of cup /k/ or /l/?  Ka pai! Cup starts with /k/. Lets check” (turn card over and point to the c). Ask the child to place the word under the letter ‘c’.",
+            "Continue until all cards are used up. Then read the words together that start with /k/ and then the words that start with /l/ pointing to the letter ‘c’ or ‘l’ at the start of the word.",
+            "Aim for 10 items – 5 cards for /k/ and 5 cards for /l/.",
+            "Segmenting and Blending: Encourage children to segment and blend words.",
+            "Teaching Activity: Leaf Game",
+            "Hide /l/ and /k/ picture cards under the large leaf cards. Have children choose a leaf, find the picture card underneath and segment the word out for the class to blend together and guess the word.  Model on the class segmentation board to provide extra support. For children who find this challenging, encourage them to identify the first sound in the word they find (/k/ or /l/) and then encourage them to sound out the word with you using fingers as a prompt. Add in some extra cards with word and sketch drawing to ensure there are some 4 phonemes words e.g. clip /c- l- i- p/",
+            "clap /c- l- a p/ , land /l- a- n- d/.",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Put out the letter blocks  c l m p t o e  or write these letters on the board to use as prompts through the activity. Revise the phoneme graphemes before starting the activity as necessary.",
+            "Write ‘lot’ on the board in large squares, one letter per square. “This says ‘lot’, let’s make it say ‘cot’. Which letter should I rub out?”",
+            "“Ka pai! we rub out the ‘l’ because the first sound changed. Let’s replace it with a ‘c’. Now it says ‘cot’. Let’s make it say ‘pot’.” Continue the chain.",
+            "If this says lot make it say cot",
+            "If this says cot make it say pot",
+            "If this says pot, make it say pet (support vowel sound change as necessary)",
+            "If this says pet, make it say let",
+            "If this says let, make it say met",
+            "If this says met, make it say mot (support vowel sound change as necessary)",
+            "If this says mot, make it say mop",
+            "If this says mop, make it say mot",
+            "If this says mot make it say lot",
+            "If this says lot, make it say let",
+            "If this says let, make it say pet",
+            "If this says pet make it say met",
+            "Aim for at least 6 sound changes in the chain.",
+            "Extension activity:  Invite children to spell the word on their personal whiteboards"
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phonological Awareness (PA) Skill Building — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "lot",
+              "cot",
+              "pot",
+              "pet",
+              "let",
+              "met",
+              "mot",
+              "mop",
+              "mot",
+              "lot",
+              "let",
+              "pet",
+              "met"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Teaching Activity: Phoneme/grapheme line game.",
+            "Place the large letter cards   c l p t on the floor in a line (you could play game outside for more space or place letter cards onto the white board if space limited).",
+            "Use some of the ‘p’ and ‘t’ target words from week 2 as well as the new ‘c’ and ‘l’ target words.  Hand out the cards to the children. Ask the children to look at their picture and read the word on the back of their card to their friend. Then invite children individually or in pairs to jump/ hop up to the letter card that their word starts with and place their word on the letter. Reinforce each response for the class.",
+            "Child:  jumps up to the front and puts the picture/word cat onto the letter ‘c’",
+            "Teacher: “Ka pai! Yes your word is cat. Cat starts with /k/ and this is the letter that makes the /k/ sound”.",
+            "Easier task: Grapheme matching.",
+            "Give the child a letter block. “This is the letter ‘c’ that makes a /k/ sound. Can you put this letter on one that looks the same?”- pointing to the large letter ‘c’ at the front. Prompt as necessary for success and reinforce “Ka pai!  You found the letter ‘c’ that makes a /k/ sound”.",
+            "Advanced learners: Invite children to have their turn first.  Then ask them to stay up the front and be the record keeper and to “record” all the words that start with one of the target sounds onto their personal whiteboards during the activity.  One child could be record keeper for /k/ words another could be record keeper for /l/ words. Then invite the children to read the words back to the class at the end of the game.",
+            "Link to writing: focus on ‘c’ and ‘l‘ in  your handwriting lesson."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities.",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 3,
+      "title": "Introduces ‘i’",
+      "day": "DAY 3",
+      "teachingSummary": "This lesson revises the ‘c’, ‘l’, and phonemes/graphemes and introduces short vowel ‘i’ as in lid. You will develop recall skills and revise target vocabulary during the reading of your quality children’s book.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Oral Narrative and Vocabulary Development with Book",
+          "objective": "Learning about new words, developing listening and oral narrative skills.",
+          "teacherScript": [
+            "DAY 3",
+            "“Haere mai tamariki mā (come here children).”",
+            "Read the story: Use written prompts in the book to elaborate new vocabulary words.",
+            "Recall the story: Ask children to share something they remember from the story with a friend. Support children with limited oral language skills by using the story book pictures as prompts. E.g., open a page of the story and ask “what can we see on this page?” Encourage any verbal response and use language elicitation and feedback strategies to extend children’s language."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phonological Awareness (PA) Skill Building",
+          "objective": "Identifying sounds in words and matching phoneme with grapheme.",
+          "teacherScript": [
+            "Phoneme identity: Bring children’s attention to the sound in words.",
+            "“This is the letter ‘i’ that makes an /i/ sound (short vowel /i/ sound - hold up the letter ‘i’ or write ‘i’ on the board). Let’s listen for this sound in the middle of the words: lid (picture cards): /l/–/i/-/d/; lip (picture card) – /l/-/i/-/p/. Let’s write these words on the board. Sound out the words as you spell the word with one phoneme in each box, lid lip (draw attention to the middle i sound). Listen to other words that have /i/ : din pin pip clip tip pit",
+            "Teaching Activity: Auditory discrimination activity",
+            "“Put your thumbs up if the word has /i/ in the middle.” Say the word slowly; pin, tin lid, loop, lip, cape Exaggerate long /oo/ and long /a_e/ sound in distractor words to support success.",
+            "Target word: Place the word ‘lip’ on the right side of the board and help the children segment and read the word. This word says /l/-/i/-/p/ = lip.",
+            "Place the word log on the other side of the board and help the children segment and read the word. This word says /l/-/o/-/g/ = log",
+            "Ask children to shut their eyes- shuffle the two cards and then ask them to point to lip",
+            "Reshuffle and ask them to find lip again. Repeat a third time.",
+            "Aim for 6 words, generated and read together.",
+            "Segmenting and Blending:",
+            "Teaching Activity: Old MacDonald",
+            "Sing the song ‘Old MacDonald had a farm’ once through. Then, sing it again, and use a segmentation board to segment and blend easy, familiar words such as ‘dog’. E.g., Sing (or ask the children to sing) “Old MacDonald had a farm, eieio, and on his farm he had a dog”. Verbally segment the sounds /d-o-g/. Count with your fingers, or use a token, to represent each sound in the word. Once segmented, blend the sounds together to read the word “/d/-/o/-/g/”. “What animal did Old MacDonald have? Children blend /d-o-g/ together to answer “a dog!” Include words like goat, pig duck, sheep, chick, cat.",
+            "Aim for 6 items each, segmented and blended.",
+            "Phoneme manipulation:",
+            "Put out the letter blocks c l p t m d e o i or write these letters on the top of the white board to use as prompts. Revise the phoneme graphemes before starting the activity as necessary",
+            "Write ‘lip’ on the board in large squares, one letter per square. “This says ‘lip’, let’s make it say ‘tip’. Which letter should I rub out?”",
+            "“Ka pai! We rub out the ‘l’ because the first sound changed. Let’s replace it with a ‘t’. Now it says ‘tip’. Let’s make it say ‘dip’.” Continue the chain",
+            "If this says lip, make it say tip",
+            "If this says tip, make it say dip",
+            "If this says dip, make it say lip",
+            "If this says lip, make it say lid",
+            "If this says lid, make it say mid (as in midnight)",
+            "If this says mid, make it say mod (as in modern) (support vowel sound change as necessary)",
+            "If this says mod, make it say pod",
+            "If this says pod, make it say ped (as in pedal)",
+            "If this says ped make it say led",
+            "If this says led make it say lid",
+            "If this say lid make it say lip",
+            "If this says lip make it say pip",
+            "If this say pip make it say dip",
+            "Aim for at least 8 sound changes in the chain.",
+            "Extension activity:  Invite children to spell the words in the chain on their personal whiteboards"
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phonological Awareness (PA) Skill Building — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "lip",
+              "tip",
+              "dip",
+              "lip",
+              "lid",
+              "mid",
+              "mod",
+              "pod",
+              "ped",
+              "led",
+              "lid",
+              "lip",
+              "pip"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Reading and spelling game: Use your chosen activity to explicitly link the skill building activities (identifying phonemes, blending and segmenting words) to a reading or writing activity.",
+            "Teaching Activity: Bingo",
+            "Work with the whole class or a large group. Pass out the week 3 bingo boards (pictures with words written underneath) to small groups of children and ask them to help each other identify the words on their board as you segment them. Segment a word. Ask children to blend the word as a group. If the word is on their bingo board, they can put a counter on the square and read the word. Repeat with other words from bingo boards until you have a winner. Aim to segment and read 6 words before a group wins.",
+            "Optional Extensions: Allow children to work in pairs or individually. Invite a child who needs practice at segmenting words to help you be the “bingo caller” and help the child segment the word for the class to guess the word."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities.",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading, following the separate lesson plan.",
+            "Class read together",
+            "Consider adding in a class read together using one of the decodable texts that has ‘c’ or ‘l’ words",
+            "(eg A New Cup or Mot and the Cap). Introduce lower- and upper-case letters Cc and Ll using the large letter cards and placing the cards together on the white board.",
+            "Use a TV screen or print out the story in a large print form. Draw children’s attention to the words that start with the ‘c’ and ‘l’. Bring attention to when it is an uppercase C or L."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 4,
+      "title": "‘c’ ‘l’ ‘i’ ‘e’",
+      "day": "",
+      "teachingSummary": "This lesson revises the ‘c’, ‘l’, ‘i’ and ‘e’ phonemes/graphemes as in ‘cat’, ‘lid’, and ‘leg’. Phonemes/graphemes that have been introduced in previous lessons (m, d, p, t, a, o) can also be revisited throughout this lesson. You will develop summarising skills and revise target vocabulary during the reading of your quality children’s book.",
+      "sections": [
+        {
+          "type": "generic",
+          "title": "Phonological Awareness (PA) Skill Building",
+          "objective": "Identifying sounds in words and matching phoneme with grapheme.",
+          "teacherScript": [
+            "Phoneme identity: Teach target phonemes and graphemes, and support children to identify the first sound in target words.",
+            "Revise:  m d p t c l o i e",
+            "Place the large letter cards (lowercase) around the room of the letters above (or some of these letters including ‘c’ and ‘l’). Alternatively, use an outdoor space for this activity.",
+            "Invite children in pairs/individuals to hop/jump/move to the letter name and sound that you call out. When the child/pair land on the letter ask them to think of a word that starts with the phoneme they have landed (for the consonant sounds).",
+            "“Jump to ‘m’, /m/” (say letter name and letter sound). “Ka pai! Now think of a word that starts with /m/” (prompt with picture cards if necessary).",
+            "Segmenting and Blending:",
+            "Teaching Activity:  Individual Segmentation Boards",
+            "Invite children to sit in a circle so you can see their boards. Distribute a phoneme segmentation board and 5 counters to each child or pair of children. “Listen to the word I say, ‘leg’. Now show me the number of sounds with your counters.”   The children drag a token down from the larger square on their board to the smaller squares – saying each phoneme as they bring down the counter “/l/–/e/-/g/”. Once segmented, blend the sounds together to say the word. “leg”",
+            "Teacher “Ka pai! Yes leg has 3 sounds”. Children then hold up their fingers to show the number of sounds in the word.",
+            "Easier words: ‘c’ and ‘l’ target words: Introduce a few 2 phoneme words for distractors so the answer is either 2 or 3 phonemes:  /l-e-g/; /c- u-t/; /c-a-t/; /l- ie/; /L- ee/; /l- o- g/; /c- a – p/",
+            "Extension: generate words with 4 phonemes or blends as appropriate to learners’ abilities: plug /p- l- u- g/; plan /p- l- a- n/; crop /c- r- o- p/; clip /c- l- i- p/; clap /c- l- a- p/; land /l- a- n- d/; mend /m- e- n- d/.",
+            "Mix up 2, 3, and 4 phoneme words for segmenting to encourage focused listening for the number of phonemes in the words. Interlace some of the target words with other words.",
+            "Sound manipulation: Support children to add, move and manipulate sounds in words.",
+            "Teaching Activity: Word Chain (Phoneme manipulation)",
+            "On the board: Using the class whiteboard, complete a manipulation chain activity.",
+            "“This says ‘let’, make it say ‘met ’. Which letter should I rub out?”",
+            "“That’s right, we rub out the ‘l’ because the first sound changed. Let’s replace it with an ‘m’. Now it says ‘met’. Let’s make it say ‘pet’.”",
+            "If this says let make it say pet",
+            "If this says pet, make it say ped (first syllable in pedal)",
+            "If this says ped, make it say led",
+            "If this says led, make it say ted",
+            "If this says ted, make it say tod (first syllable in toddler)",
+            "If this says tod, make it say cod (cod fish)",
+            "If this says cod, make it say cot",
+            "If this says cot, make it say lot",
+            "If this says lot, make it say lit",
+            "If this says lit make it say lip",
+            "If this says lip make it say dip",
+            "If this says dip make it say pip",
+            "If this says pip make it say tip",
+            "Aim for at least 8 sound changes in the chain.",
+            "Extension activity:  Invite children to spell the words in the chain on their personal whiteboards"
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phonological Awareness (PA) Skill Building — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "let",
+              "pet",
+              "ped",
+              "led",
+              "ted",
+              "tod",
+              "cod",
+              "cot",
+              "lot",
+              "lit",
+              "lip",
+              "dip",
+              "pip",
+              "tip"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Reading and spelling activity: Use your chosen activity to explicitly link the skill building activities to a reading or writing activity.",
+            "Teaching Activity: Bingo",
+            "Work with the whole class or a large group. Pass out the week 3 bingo boards (pictures with words written underneath) to small groups of children and ask them to help each other identify the words on their board as you segment them. Segment a word. Ask children to blend the word as a group. If the word is on their bingo board, they can put a counter on the square and read the word. Repeat with other words from bingo boards until you have a winner. Aim to segment and read 6 words before a group wins.",
+            "Optional Extensions: Allow children to work in pairs or individually. Invite a child who needs practice at segmenting words to help you be the “bingo caller” and help the child segment the word for the class to guess the word.",
+            "Link to writing: Practice c and l in handwriting lesson"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities.",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan.",
+            "Class read together",
+            "Consider adding in a class read together using TV screen or print out large version of reader. Select one of the decodable texts that has ‘c’ or ‘l’ words (e.g. Mot and the Cap, The new Cup) Revise lower- and upper-case letters Cc and Ll using the large letter cards and placing the cards together on the white board. Draw children’s attention to the upper and lower case ‘C’ ‘L’ during the story."
+          ]
+        }
+      ]
+    }
+  ]
+}

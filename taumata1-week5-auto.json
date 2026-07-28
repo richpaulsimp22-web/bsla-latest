@@ -1,0 +1,500 @@
+{
+  "taumataId": "taumata4",
+  "taumata": "Taumata 4",
+  "week": "5",
+  "weekLabel": "Week 5",
+  "weeklyOverview": {
+    "teachingSummary": "This week introduces the phonemes/graphemes ‘ir’ and ‘er’ as in ‘first’ and ‘dinner’. The activities focus on grapheme knowledge, phoneme manipulation, and the morphological patterns ‘er’ and ‘est. The oral narrative focus is on elaborating noun phrases.",
+    "resources": [
+      "Fly to the Moon resources",
+      "Story structure element cards",
+      "Suffix cards (‘-er’ and ‘-est’)",
+      "Pin the Tūī on the Harakeke",
+      "Segmentation Boards",
+      "Taumata 4, week 5 Sentences PowerPoint",
+      "Taumata 4, week 5 Bingo boards",
+      "Personal whiteboards and pens",
+      "Suggested readers: Phonics Plus: Letter to Samoa; Fun Facts: Te Moana"
+    ]
+  },
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "‘ir’",
+      "day": "DAY 1",
+      "teachingSummary": "This lesson introduces the ‘ir’ phoneme/grapheme as in ‘shirt’. Children also verbally elaborate a noun phrase. Follow the instructions to contextualise, unpack and reconstruct your story before and after the reading. Complete the morphological awareness and orthographic patterns teaching, focused on adding the ‘-er’ and ‘-est’ suffixes to indicate comparison, with your class.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 1",
+            "Contextualise: Read the story: Use written prompts in the book to introduce and elaborate new vocabulary words.",
+            "Unpack: This week, the focus is on elaborated noun phrases with two modifiers preceding the noun. Elaborated noun phrases (pre-noun modification) (e.g., the big green monster) as well as the use of qualifiers such as prepositional phrases or relative clauses following the noun (e.g., the boy with the green eyes).",
+            "Model the use of elaborated noun phrases “The main character in this story is a big woolly sheep. The sheep is called Elvie.” Explicitly point out the use of two adjectives before each character, e.g., on the whiteboard.",
+            "Reconstruct: Children might then like to retell the story to a peer, in a small group or to the class, after the teacher’s model.",
+            "If time permits, ask some additional comprehension questions (literal and inferential). See example comprehension questions for selected books here."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Introduce the new grapheme ‘ir’. Write some words containing ‘ir’ and demonstrate sounding them out, drawing attention to the /ir/ sound.",
+            "“Today’s sound has two letters that make only one sound” (you could tell the children we call this a digraph). “Today we are looking at the letters ‘i’ and ‘r’ which together make the sound /ir/. We usually find ‘ir’ in the middle of words. Let’s read some words that have the /ir/ sound.",
+            "Write each target word on a MUB sounding out the phonemes as you write the word, place on the white board, read together and then use the word in a short sentence  - Draw attention to the ‘ir’ digraph.",
+            "Select 5 target words: first, shirt, birds, girl, chirp, dirt",
+            "“ I will write the word first:  f- ir s- t : This word says first. Monday is the first day of our school week.",
+            "Follow the same pattern for each target word",
+            "Use the words in a short sentence to reinforce their meaning.",
+            "First. Monday is the first day of our school week.",
+            "Shirt. The boy’s shirt is white",
+            "Birds. The birds are flying high.",
+            "Girl. The girl has long hair.",
+            "Chirp. The chick can chirp loudly.",
+            "Teaching Activity: Sorting  “ir”  and “or” words",
+            "Use ‘ir’ words written on MUBs from first activity",
+            "You can also write some other “ir” words such as firm, dirt, squirt, third.",
+            "Select 4 “or” words from last week as distractors to write on other MUBs (fork torch short horn).",
+            "Children sit in a circle. Place all the MUBs face down in the middle of the circle. Invite two children at a time to stand up and pick up MUB. Read the word and place it on the white board under “ir” or “or”",
+            "Extension: Children write the “ir” words on their personal whiteboards when someone finds an “ir” word.",
+            "Teaching Activity: Word Chain",
+            "On the board: Using the class whiteboard, complete a manipulation chain activity.",
+            "Draw 3‐4 large squares to use as spaces to write the letter/s (grapheme) that represent each phoneme in the word. Write the grapheme in each square, modelling the phoneme as you write, and start a manipulation chain, changing one sound each time. Focus mostly on changes to the initial and final sounds in each word. Children should be writing the target words on their whiteboard as the teacher models the chain on the board. Ensure children write the new word before you demonstrate, so they don’t just copy what’s on the board.",
+            "Continue modelling sound changes on the class whiteboard as children write the chains on their whiteboards, as necessary. Always explicitly draw attention to the letter, sound, and where the change in the word has happened. You may like to use a helper to rub out the letter and/or write new letters in, or run this as a teacher‐led activity.",
+            "Use consistent language as you work through the chains.",
+            "For example:",
+            "This says bird,",
+            "If this says bird, spell birch",
+            "If this says birch, spell birth",
+            "Example Chains:",
+            "Easier chain: bird > birch > birth > girth > mirth > firth > fir > firt > shirt > dirt",
+            "Harder chain: swirl > twirl > whirl* > girl > girls > whirls > twirls > twirl > swirl",
+            "*prompt for the different grapheme representing the “w” sound.",
+            "Aim for at least 2 manipulation chains with 6 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "bird",
+              "birch",
+              "birth",
+              "girth",
+              "mirth",
+              "firth",
+              "fir",
+              "firt",
+              "shirt",
+              "dirt"
+            ],
+            [
+              "swirl",
+              "twirl",
+              "whirl"
+            ],
+            [
+              "girl",
+              "girls",
+              "whirls",
+              "twirls",
+              "twirl",
+              "swirl"
+            ]
+          ]
+        },
+        {
+          "type": "word-reveal",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Target Words",
+          "words": [
+            "first",
+            "shirt",
+            "birds",
+            "girl",
+            "chirp",
+            "dirt"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Teaching Activity: Sentence Reading",
+            "Practise reading sentences aloud to encourage transfer of morphological and orthographic knowledge to reading.",
+            "Begin by explicitly teaching the meaning of the target suffixes: ‘-er’ and ‘-est’. Explain “‘-er’ and ‘-est’ are suffixes that we add to describing words (adjectives) to show comparison. For example: this beanbag is firm, this beanbag  is firmer, and this beanbag is the firmest (use objects to demonstrate).”",
+            "Use MUBs to show the word firm and then add on either er or est.",
+            "Write the sentences on the board or type and display (from LEARN) on a big screen. As a class, read the sentences together, decoding through unknown words and re-reading a few times to build accuracy and fluency. Point out the target phonemes/graphemes and relevant spelling patterns. Draw attention to the addition of an ‘i’ before the ‘-er’ in ‘dirtier’.",
+            "My rugby ball is firm.",
+            "Manu’s rugby ball is firmer.",
+            "Sam’s rugby ball is the firmest.",
+            "Introduce how when words finish with y we change the y to i before adding the ending",
+            "Read the following sentences together and bring children’s attention to the orthographic pattern",
+            "Nat’s shirt is dirty.",
+            "Jack’s shirt is dirtier than mine.",
+            "Her shirt is the dirtiest.",
+            "Use MUBs to decide if word will change to ier or stay as er.",
+            "hard harder hardest",
+            "high higher highest",
+            "short shorter shortest",
+            "fussy fussier fussiest",
+            "bossy bossier bossiest",
+            "messy messier messiest"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing: Class Read Aloud",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Reading and spelling: Use your chosen activity to explicitly link the skill building activities to a reading or writing activity.",
+            "Teaching Activity: Class Read Aloud",
+            "Use one of the decodable texts or a book from previous weeks, as a class reading activity. Use a data projector, TV screen or print out the story in a large print form. Check the website for PowerPoint versions of the decodable texts to use on a big screen.",
+            "Draw children’s attention to the words that include the target orthographic pattern/s.",
+            "Use phoneme segmenting and blending skills to practise decoding target words.",
+            "Draw attention to print concepts as appropriate.",
+            "Remember to help children integrate their phonological and morphological awareness skills with other text and meaning cues to help them read unfamiliar words.",
+            "Suggested reader: ‘ir’ loaded sentences",
+            "Download from Learn – Resources>Teaching Resources>Taumata 4>Digital Teaching Resources>Week 5 Loaded Sentences"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "Schwa ‘er’",
+      "day": "DAY 2",
+      "teachingSummary": "This lesson introduces the schwa sound /u/ or ‘Ə’ represented by the grapheme ‘er’ as in ‘dinner’. Children verbally elaborate a noun phrase by adding adjectives. Follow the instructions to contextualise, unpack and reconstruct your story before and after the reading. Complete the morphological awareness and orthographic patterns teaching, focused on sentence reading.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 2:  Elaborated noun phrases (pre-noun modification)",
+            "Contextualise: Summarise the story.",
+            "Unpack: After summarising the story, use questions to elicit two adjectives for 2-3 of the characters in the story. Write the characters’ names on the board and next to this, write what the character is (e.g., dog, donkey, pig). Ask the children for two adjectives for each character. Model how to describe the character with the elaborated noun phrase.",
+            "For example, for Peka and the Koro, the whiteboard might look like this:",
+            "Peka- bat: young, black",
+            "Pūpū Rangi- snail: giant, brown",
+            "Kākāpō- bird: large, green",
+            "Wētā Punga- weta: giant, brown",
+            "You might say, “I’m going to use these words in a short sentence about each character. See if you can guess which character I’m describing: A young black bat (Peka); A giant brown snail (Pūpū Rāngi); A large green bird (Kākāpō)."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Introduce the new grapheme ‘er’. Write some words containing ‘er’ and demonstrate sounding them out, drawing attention to the schwa sound.",
+            "“Today we are looking at the letters ‘e’ and ‘r’ which together make the sound /er/. In some words, we say this sound quickly, and it sounds like a short /u/ or /i/. We hear his sound at the end of lots of different words. Even though there is an ‘e’ and r’ the letters make a short /u/ sound.",
+            "“Let’s read some words where the ‘er’ make an /u/ sound.” Write target words on the board and read through, drawing attention to the schwa sound.",
+            "Select 5 Target words:  dinner, summer, letter, under, butter,",
+            "Use the words in a sentence to reinforce their meaning.",
+            "Dinner. We had a delicious dinner.",
+            "Summer. I like to swim in the summer.",
+            "Letter. I got a letter in the mail.",
+            "Under. Can you see under the table?",
+            "Butter. We need butter to make the cake.",
+            "Teaching Activity: Pin the Tūī on the Harakeke",
+            "Write ‘er’ target words on post its and attached to or around the large harakeke picture. Place blu-tack to the back of the tūī picture.  Have children take turns at closing their eyes and ‘pinning’ the tūī onto the harakeke. The word card the child lands closest to becomes the target word for reading. E.g. if the tūī lands next to ’dinner’, the child should read the word ‘dinner’. Once the game is finished, read through the ‘er’ words and draw attention to the schwa sound.",
+            "Extension: Write sentences using the target words.",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain using vowel patterns from Taumata 4",
+            "Continue modelling sound changes on the class whiteboard as children write the chains on their whiteboards, as necessary. Always explicitly draw attention to the letter, sound, and where the change in the word has happened. You may like to use a helper to rub out the letter and/or write new letters in, or run this as a teacher‐led activity.",
+            "Use consistent language as you work through the chains.",
+            "For example:",
+            "This says night,",
+            "If this says night, spell right",
+            "If this says right, spell bright",
+            "Example Chains:",
+            "night > right > bright > right > sight > sigh",
+            "beam > seam > team > tim > trim > strim > stream",
+            "surf > turf > turn > urn > burn > bean > mean"
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "night",
+              "right",
+              "bright",
+              "right",
+              "sight",
+              "sigh"
+            ],
+            [
+              "beam",
+              "seam",
+              "team",
+              "tim",
+              "trim",
+              "strim",
+              "stream"
+            ],
+            [
+              "surf",
+              "turf",
+              "turn",
+              "urn",
+              "burn",
+              "bean",
+              "mean"
+            ]
+          ]
+        },
+        {
+          "type": "word-reveal",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Target Words",
+          "words": [
+            "dinner",
+            "summer",
+            "letter",
+            "under",
+            "butter"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Read sentences aloud to encourage transfer of morphological and orthographic knowledge to reading.",
+            "Write sentences on MUBs using target words and place down on the floor. Invite children to select a MUB and read with their partner or share with the class",
+            "For example:",
+            "The dinner was yummy.",
+            "It is hot in summer.",
+            "Look! The butter is melting.",
+            "Can you see under it?",
+            "Re read sentences for accuracy and fluency",
+            "Optional Extension: Write the word and highlight the target: After reading the sentence/s aloud together, ask the children to write down the word with the target phoneme/grapheme/morpheme and underline or highlight the target."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing: Class Read Aloud",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Reading and spelling: Use your chosen activity to explicitly link the skill building activities to a reading or writing activity.",
+            "Teaching Activity: Class Read Aloud",
+            "Use one of the decodable texts or a book from previous weeks, as a class reading activity. Use a data projector, TV screen or print out the story in a large print form. Check the website for PowerPoint versions of the decodable texts to use on a big screen.",
+            "Draw children’s attention to the words that include the target orthographic pattern/s.",
+            "Use phoneme segmenting and blending skills to practise decoding target words.",
+            "Draw attention to print concepts as appropriate.",
+            "Remember to help children integrate their phonological and morphological awareness skills with other text and meaning cues to help them read unfamiliar words.",
+            "Suggested reader: Letter to Samoa",
+            "See here for digital version to share on big screen.",
+            "Book can also be located on https://instructionalseries.tki.org.nz/Instructional-Series/Ready-to-Read-Phonics-Plus"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 3,
+      "title": "Schwa ‘er’ and ‘ir’",
+      "day": "DAY 3",
+      "teachingSummary": "This lesson revises the phonemes/graphmes ‘ir’ and ‘er’ as in ‘birds’ and ‘summer’. Children verbally elaborate a noun phrase by adding adjectives. Follow the instructions to contextualise, unpack and reconstruct your story before and after the reading. Complete the morphological awareness and orthographic patterns teaching, focused on applying word-sound knowledge to reading, writing, and spelling.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 3: Elaborated noun phrases (pre-noun modification)",
+            "Contextualise: Read the story: Use written prompts in the book to introduce and elaborate new vocabulary words.",
+            "Unpack: Photocopy 3-4 character pictures from the story. Put them into a hat or bag. Put your hand into the bag and pull out a picture. Put the picture on the board. Ask the children what the character is (e.g., snail, bird). Continue with this, creating a column of pictures and common nouns on the left-hand side of the board. Then on the right-hand side of the board, write a list of adjectives that could describe the nouns (include some that do not describe the characters, so children have to think carefully about character traits and features). Ask the children to take turns to come up and draw a line from two listed adjectives to one noun. They then create an elaborated noun phrase using the two adjectives and given noun. It might look like this:",
+            "If time permits, ask some additional comprehension questions (literal and inferential). See example comprehension questions for selected books here."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Revise this week’s target sounds: ‘ir’ and ‘er’ (schwa)",
+            "Teaching Activity: Word Bingo",
+            "Work with the whole class or a large group. Pass out the Taumata 4, Week 5 bingo boards to small groups of children and ask them to help each other identify the words on their board as you segment them. Segment a word. Ask children to blend the word as a group. If the word is on their bingo board, they can put a counter on the square. Repeat with other words from bingo boards until you have a winner. Aim to segment and find 6-8 words before a group wins. E.g., “I am going to sound out a word and you are going to look for it on your bingo boards. Listen as I sound out the word: /f-ir-st/. What word did I sound out? (children say ‘first’). If ‘first’ is on your bingo board you can cover it with a counter”.",
+            "Optional Extensions: Allow children to work in pairs or individually. Invite a child who needs practice at segmenting words to help you be the “bingo caller” and help the child segment the word for the class to guess the word.",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "On the board: Using personal whiteboard, complete a manipulation chain activity.",
+            "Use consistent language as you work through the chains.",
+            "For example:",
+            "This says firm,",
+            "If this says firm, spell fir",
+            "If this says fir, spell firth",
+            "Example chains:",
+            "firm > fir > firth > birth > bird > birds",
+            "girth > girl > whirl > swirl > swirls > twirls > twirl",
+            "fork > fort > ford > cord > cork",
+            "burn > burnt > burst > bust > must",
+            "Aim for at least 2 manipulation chains with 6 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "firm",
+              "fir",
+              "firth",
+              "birth",
+              "bird",
+              "birds"
+            ],
+            [
+              "girth",
+              "girl",
+              "whirl",
+              "swirl",
+              "swirls",
+              "twirls",
+              "twirl"
+            ],
+            [
+              "fork",
+              "fort",
+              "ford",
+              "cord",
+              "cork"
+            ],
+            [
+              "burn",
+              "burnt",
+              "burst",
+              "bust",
+              "must"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Teaching Activity: Suffix Search",
+            "Use the MUBs to make new words. Write a number of words from Taumata 4 and a few -er -est endings on the MUBs:",
+            "e.g. hard firm short long sharp smart    er  est  er  est  er  est",
+            "Let children select two MUBs to make a new word. Select a new word to write on the board in a sentence."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing: Class Read Aloud",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Teaching Activity: Class Read Aloud",
+            "Use one of the decodable texts or a book from previous weeks, as a class reading activity. Use a data projector, TV screen or print out the story in a large print form. Check the website for PowerPoint versions of the decodable texts to use on a big screen.",
+            "Draw children’s attention to the words that include the target orthographic pattern/s.",
+            "Use phoneme segmenting and blending skills to practise decoding target words.",
+            "Draw attention to print concepts as appropriate.",
+            "Remember to help children integrate their phonological and morphological awareness skills with other text and meaning cues to help them read unfamiliar words.",
+            "Suggested reader: Letter to Samoa",
+            "See here for digital version to share on big screen.",
+            "Book can also be located on https://instructionalseries.tki.org.nz/Instructional-Series/Ready-to-Read-Phonics-Plus"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan.",
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan.",
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan.",
+            "Taumata 4",
+            "Week 5",
+            "Lesson 4",
+            "‘ir’ and schwa ‘er’"
+          ]
+        },
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 4: Elaborated noun phrases (pre-noun modification)",
+            "Contextualise: Summarise the story.",
+            "Unpack: After summarising the story, use questions to elicit two adjectives for 2-3 of the characters in the story. Write the characters’ names on the board and next to this, write what the character is (e.g., dog, donkey, pig). Ask the children for two adjectives for each character. Model how to describe the character with the elaborated noun phrase.",
+            "For example, for Peka and the Koro, the whiteboard might look like this:",
+            "Peka- bat: young, black",
+            "Pūpū Rangi- snail: giant, brown",
+            "Kākāpō- bird: large, green",
+            "Wētā Punga- weta: giant, brown",
+            "You might say, “I’m going to use these words in a short sentence about each character. See if you can guess which character I’m describing: A young black bat (Peka); A giant brown snail (Pūpū Rāngi); A large green bird (Kākāpō).",
+            "Reconstruct: Invite children to retell the story to their friend. Encourage them t use elaborated noun phrases in their retells."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Revise ’er’ (schwa) and ‘ir’.",
+            "Use one of the activities from previous weeks to revise /er/ (schwa) and /ir/. Remember to link the grapheme to the phoneme when revising target sounds.",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your selected chains.",
+            "Use consistent language as you work through the chains.",
+            "For example:",
+            "This says x.",
+            "If this says x, spell x.",
+            "If this says x, spell x.",
+            "Aim for at least 2 manipulation chains with 10 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Repeat a favourite activity from previous weeks to give more practice at a particular grapheme or morpheme."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing: Class Read Aloud",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Teaching Activity: Class Read Aloud",
+            "Use a page or two from the suggested decodable text to read together as a class. Draw attention to the target orthographic patterns and print concepts as appropriate.",
+            "Suggested reader: Select reader to align with target patterns you are reviewing."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    }
+  ]
+}

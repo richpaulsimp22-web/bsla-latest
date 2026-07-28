@@ -1,0 +1,172 @@
+{
+  "taumataId": "taumata1",
+  "taumata": "Taumata 1",
+  "week": "10",
+  "weekLabel": "Week 10",
+  "weeklyOverview": {
+    "teachingSummary": "DAY 1 Read the story: Use written prompts in the book to introduce and elaborate new vocabulary words. Recall the story: Ask children to share something they remember from the story with a friend. Support children with limited oral language skills by using the story book pictures as prompts. E.g., open a page of the story and ask “what can you see on this page?” Use language elicitation and feedback strategies to extend children’s language.",
+    "resources": [
+      "Chosen target picture card words",
+      "Suggested readers: Readers to match your chosen phoneme/graphemes",
+      "Teaching phrase/kīwaha: Koia kei a koe (you’re awesome) or another relevant phrase."
+    ]
+  },
+  "lessons": [
+    {
+      "lessonNumber": 2,
+      "title": "Teacher to complete",
+      "day": "DAY 2",
+      "teachingSummary": "",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Oral Narrative and Vocabulary Development with Book",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 2",
+            "Summarise the story: Retell the story in summary form, using the pictures as prompts, be sure to include the pages with target vocabulary ‐ provide a definition of the word and use it in a sentence as per the post‐it note prompts.",
+            "Encourage children to help you retell the story. E.g., “This is a story about _______. Let’s remember what happened at the start of the story (summarise the beginning). Then what happened?” Use appropriate pages from the story as you summarise. Support children with limited oral language skills by using the story book pictures as prompts. E.g., open a page of the story and ask “what can we see on this page?” Encourage any verbal response and use language elicitation and scaffolding strategies to extend children’s language."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phonological Awareness (PA) Skill Building",
+          "objective": "Identifying sounds in words (including words from story) and matching phoneme with grapheme.",
+          "teacherScript": [
+            "Phoneme identity: Revise target phonemes and graphemes.",
+            "Revise Target Letter Sound",
+            "Teaching Activity:",
+            "Segmenting and Blending: Encourage children to segment and blend words.",
+            "Teaching Activity:",
+            "Phoneme manipulation:  Support children to add, move and manipulate sounds in words.",
+            "On the board: Using the class whiteboard, complete a manipulation chain activity.",
+            "Aim for at least 8 sound changes",
+            "Extension activity",
+            "Invite children to use their personal white boards to spell the words in the chain."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Reading and spelling activity: Use your chosen activity to explicitly link the skill building activities (identifying phonemes, blending and segmenting words) to a reading or writing activity.",
+            "Teaching Activity:"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 3,
+      "title": "Teacher to complete",
+      "day": "DAY 3",
+      "teachingSummary": "",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Oral Narrative and Vocabulary Development with Book",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 3",
+            "Read the story: Use written prompts in the book to elaborate new vocabulary words.",
+            "Recall the story: Ask children to share something they remember from the story with a friend. Support children with limited oral language skills by using the story book pictures as prompts. E.g., open a page of the story and ask “what can we see on this page?” Encourage any verbal response and use language elicitation and feedback strategies to extend children’s language."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phonological Awareness (PA) Skill Building",
+          "objective": "Identifying sounds in words (including words from story) and matching phoneme with grapheme.",
+          "teacherScript": [
+            "Phoneme identity: Revise target phonemes and graphemes.",
+            "Revise Target Letter Sound",
+            "Teaching Activity:",
+            "Segmenting and Blending: Encourage children to segment and blend words.",
+            "Teaching Activity:",
+            "Phoneme manipulation:  Support children to add, move and manipulate sounds in words.",
+            "On the board: Using the class whiteboard, complete a manipulation chain activity.",
+            "Aim for at least 8 sound changes",
+            "Extension activity",
+            "Invite children to use their personal white boards to spell the words in the chain."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Reading and spelling activity: Use your chosen activity to explicitly link the skill building activities (identifying phonemes, blending and segmenting words) to a reading or writing activity.",
+            "Teaching Activity:"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 4,
+      "title": "Teacher to complete",
+      "day": "DAY 4",
+      "teachingSummary": "",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Oral Narrative and Vocabulary Development with Book",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 4",
+            "Summarise the story: Retell the story in summary form, using the pictures as prompts, be sure to include the pages with target vocabulary ‐ provide a definition of the word and use it in a sentence.",
+            "Encourage children to help you retell the story.  E.g., “This is a story about ______. Let’s remember what happened at the start of the story (summarise the beginning). Then what happened?” Use appropriate pages from the story as you summarise. Support children with limited oral language skills by using the story book pictures as prompts.  E.g., open a page of the story and ask “what can we see on this page?” Encourage any verbal response and use language elicitation and feedback strategies to extend children’s language."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phonological Awareness (PA) Skill Building",
+          "objective": "Identifying sounds in words (including words from story) and matching phoneme with grapheme.",
+          "teacherScript": [
+            "Phoneme identity: Revise target phonemes and graphemes.",
+            "Revise Target Letter Sound",
+            "Teaching Activity:",
+            "Segmenting and Blending: Encourage children to segment and blend words.",
+            "Teaching Activity:",
+            "Phoneme manipulation:  Support children to add, move and manipulate sounds in words.",
+            "On the board: Using the class whiteboard, complete a manipulation chain activity.",
+            "Aim for at least 8 sound changes",
+            "Extension activity",
+            "Invite children to use their personal white boards to spell the words in the chain."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Reading and spelling activity: Use your chosen activity to explicitly link the skill building activities (identifying phonemes, blending and segmenting words) to a reading or writing activity.",
+            "Teaching Activity:"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    }
+  ]
+}

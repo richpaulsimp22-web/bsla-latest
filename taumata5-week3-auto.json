@@ -1,0 +1,469 @@
+{
+  "taumataId": "taumata4",
+  "taumata": "Taumata 4",
+  "week": "6",
+  "weekLabel": "Week 6",
+  "weeklyOverview": {
+    "teachingSummary": "This week introduces the phonemes/graphemes ‘air’ as in ’hair’, and ‘ear’ as in ‘bear’, The activities focus on grapheme knowledge, phoneme manipulation, and the morphological pattern ‘-s’ (third person singular). In the oral narrative section children continue to revise the story structure elements and elaborate noun phrases.",
+    "resources": [
+      "story structure element cards",
+      "suffix cards (‘-s’)",
+      "Phoneme Segmentation teacher copy",
+      "Fly to the Moon resources",
+      "Pin the Tūī on the Harakeke resources",
+      "Taumata 4, Week 6 Sentences PowerPoint",
+      "Taumata 4, Week 6 Memory Game",
+      "Personal whiteboards and pens",
+      "Suggested readers: Phonics Plus: Tinā Visits, a Playdate for Huhu"
+    ]
+  },
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "‘air’",
+      "day": "DAY 1",
+      "teachingSummary": "This lesson introduces the ‘air’ phoneme/grapheme as in ‘chair’. Children will also elaborate noun phrases using adjectives. Follow the instructions to contextualise, unpack and reconstruct your story before and after the reading. Complete the Morphological Awareness and Orthographic Patterns activity focused on applying word-sound knowledge to reading.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 1 Elaborated noun phrases (post-noun modification)",
+            "Contextualise: Read the story: Use written prompts in the book to introduce and elaborate new vocabulary words.",
+            "Unpack This week, the focus is on elaborated noun phrases with a prepositional phrase after the noun. When summarising the story, choose 2-3 of the characters and include a prepositional phrase in your description of the character (e.g., the boy with the green eyes, the dog in the blue kennel). For example, if you were using the book Elvie the Sheep, you might say “The main character in this story is Elvie. Elvie is a sheep with a blue collar.”"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Introduce the new grapheme ‘air’. Write some words containing ‘air’ and demonstrate sounding them out, drawing attention to the long /air/ sound.",
+            "“Today’s sound has three letters that make only one sound” (you could tell the children we call this a trigraph). Write ‘air’ on a MUB . These three letters together make the ‘air’ sound “What sound do these letters make?” (wait for children to respond).",
+            "“Let’s read some words that have an ‘air’ sound in them. Write target words on the board and read through, drawing attention to the ‘air’ trigraph.",
+            "Target words: chair, pair, hair, stair, lair",
+            "Use the words in a sentence to reinforce their meaning.",
+            "Chair. I sit on a chair.",
+            "Pair. Two socks that match are called a pair of socks",
+            "Hair. My hair was wet from swimming.",
+            "Stair. The dog jumped up the stair.",
+            "Lair. A place where a wild animal lives is called a lair.",
+            "Teaching Activity: Phoneme-Grapheme Segmentation",
+            "Word List: chair, pair, hair, stair, lair",
+            "Display the teacher copy of the Phoneme Segmentation sheet on the board, (available on the Learn site).",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "On the board: Using the class whiteboard or children’s personal whiteboards, complete a manipulation chain activity.",
+            "For example:",
+            "This says air,",
+            "If this says air, spell fair",
+            "If this says fair, spell lair",
+            "Prompt as necessary with other vowel sounds they will need: ay, ee",
+            "Example Chains:",
+            "air > fair > pair > pay > lay > lair > chair > hair > hay",
+            "chair > fair > fee > lee > lair > pair > hair",
+            "Aim for at least 2 manipulation chains with 6 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "air",
+              "fair",
+              "pair",
+              "pay",
+              "lay",
+              "lair",
+              "chair",
+              "hair",
+              "hay"
+            ],
+            [
+              "chair",
+              "fair",
+              "fee",
+              "lee",
+              "lair",
+              "pair",
+              "hair"
+            ]
+          ]
+        },
+        {
+          "type": "word-reveal",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Target Words",
+          "words": [
+            "chair",
+            "pair",
+            "hair",
+            "stair",
+            "lair"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing: Morphological patterns",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Teaching Activity: Sentence Reading",
+            "Practise reading sentences aloud to encourage transfer of morphological and orthographic knowledge to reading.",
+            "Begin by revising meaning of a suffix. Explain: “A suffix is a small word part that is added to the end of a base word to slightly change its meaning. ‘-ing’ ‘-ed’ and -s’ are all suffixes.”",
+            "Write the sentences on the board or type and display (from LEARN) on a big screen. As a class, read the sentences together, decoding through unknown words and re-reading a few times to build accuracy and fluency. Point out the target phonemes/graphemes and relevant spelling patterns.",
+            "I sat on the chair.",
+            "He is chairing the group.",
+            "I have three pairs of shoes.",
+            "She paired up the shoes.",
+            "The air is warm.",
+            "Dad is airing out the laundry."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "‘ear’",
+      "day": "DAY 2",
+      "teachingSummary": "This lesson introduces the phoneme/grapheme ‘ear’ as in ‘bear’. Noun phrases are elaborated using adjectives. Follow the instructions to contextualise, unpack and reconstruct your story before and after the reading. Complete the morphological awareness and orthographic patterns teaching, focused adding the suffix ‘-s’ (third person singular)",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 2 Elaborated noun phrases (post-noun modification)",
+            "Contextualise: Summarise the story as a whole using the six story elements. Place the story structure element word cards on the whiteboard and point to these words as you summarise the story.",
+            "Unpack: Use prepositional phrases to help children identify characters on the pages of the storybook. After the children have responded, use the prepositional phrase with the identified noun.",
+            "For example, on page 6 of Elvie the Sheep, you might say:",
+            "What is the animal by the red car? (a dog)- “the dog is by the red car”",
+            "Who is in the garden? (a neighbour)- “the neighbor is in the garden”",
+            "Who is on the ladder? (a neighbour)- “the neighbour is on the ladder”"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Introduce the new grapheme ‘ear’. Write some words containing ‘ear’ and demonstrate sounding them out, drawing attention to the long /ear/ sound.",
+            "“Today’s sound has three letters that make only one sound” (you could tell the children we call this a trigraph). Display the large grapheme card ‘ear’. “These letters make the /ear/ sound. What sound do these letters make?” (wait for children to respond).",
+            "Note: In NZ English for most children air and ear will be the same phoneme so you can bring this to their attention. Yesterday we learnt that air can make the /air/ sound and now we will learn ear can also make the /ear/ sound. Both of these letter patterns can make the same sound.",
+            "“Let’s read some words that have an ‘ear’ in them. Write target words on the board and read through, drawing attention to the ‘ear’ trigraph.",
+            "Target words: bear, pear, tear, wear",
+            "Use the words in a sentence to reinforce their meaning.",
+            "Bear. The bear looked after its cub.",
+            "Pear. The pear was juicy and sweet.",
+            "Tear. Can you help me tear up this paper?",
+            "Wear. I wear a uniform to school.",
+            "Teaching Activity: Fly to the Moon sorting air and ear words",
+            "Use /ear/ and /air/ words written on bits of paper or post-it notes.",
+            "Hide the ‘ear’ words and air words under stars. Have children take turns looking under a star. If they find an ‘ear’ card they ‘fly’ it to the moon (sitting on the whiteboard) and then they read the word out. If they find an ‘air’ card they can ‘zoom’ it to a star (also sitting on the whiteboard). The teacher and the rest of the children write the word on their whiteboards. Read through the list of words together and sort them into piles of ‘ear’ and ‘air’ words.",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "On the board: Using the class whiteboard, complete a manipulation chain activity.",
+            "Draw 3‐4 large squares to use as spaces to write the letter/s (grapheme) that represent each phoneme in the word. Write the grapheme in each square, modelling the phoneme as you write, and start a manipulation chain, changing one sound each time. Focus mostly on changes to the initial and final sounds in each word. Children should be writing the target words on their whiteboard as the teacher models the chain on the board. Ensure children write the new word before you demonstrate, so they don’t just copy what’s on the board.",
+            "Continue modelling sound changes on the class whiteboard as children write the chains on their whiteboards, as necessary. Always explicitly draw attention to the letter, sound, and where the change in the word has happened. You may like to use a helper to rub out the letter and/or write new letters in, or run this as a teacher‐led activity.",
+            "Use consistent language as you work through the chains.",
+            "For example:",
+            "This says pear,",
+            "If this says pear, spell tear",
+            "If this says tear, spell bear",
+            "Remind children of the vowel prompts: ay and ee",
+            "Example chains:",
+            "pear > tear > bear > bay > way > wear > swear > sway > swear > wear",
+            "bear > bee > bay > way > wear > tear > bear",
+            "Other chains for practice:",
+            "night > right > bright > right > sight > sigh",
+            "beam > seam > team > tim > trim > strim > stream",
+            "surf > turf > urn > burn > bean > mean",
+            "Aim for at least 2 manipulation chains with 10 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "pear",
+              "tear",
+              "bear",
+              "bay",
+              "way",
+              "wear",
+              "swear",
+              "sway",
+              "swear",
+              "wear"
+            ],
+            [
+              "bear",
+              "bee",
+              "bay",
+              "way",
+              "wear",
+              "tear",
+              "bear"
+            ],
+            [
+              "night",
+              "right",
+              "bright",
+              "right",
+              "sight",
+              "sigh"
+            ],
+            [
+              "beam",
+              "seam",
+              "team",
+              "tim",
+              "trim",
+              "strim",
+              "stream"
+            ]
+          ]
+        },
+        {
+          "type": "word-reveal",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Target Words",
+          "words": [
+            "bear",
+            "pear",
+            "tear",
+            "wear"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Use the Taumata 4, Week 6 PowerPoint Memory Game using ‘ear’ and ‘air’ words with and without the ‘s’ suffix.",
+            "Word List: bears, tears, wears, chairs, pairs",
+            "Begin by explicitly teaching the meaning of the suffix ‘-s’. E.g., “This suffix is used to talk about other people's actions. It tells us that the action is happening in the present tense. For example: he tears the paper, she wears her shirt.”",
+            "Ask a child to choose a card by telling you the number. Drag the card away by clicking and holding the coloured part of the square (not the number itself). Reveal the card underneath. Support the child to decode the word. The child chooses a second card. Again, move the coloured square and reveal the word for them to decode. If they get a match, delete the coloured squares. If they don’t get a match, drag the coloured square back over the word.",
+            "Repeat until the class has found all of the matching pairs."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing: Class Read Aloud",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Reading and spelling: Use your chosen activity to explicitly link the skill building activities to a reading or writing activity.",
+            "Teaching Activity: Class Read Aloud",
+            "Use one of the decodable texts or a book from previous weeks, as a class reading activity. Use a data projector, TV screen or print out the story in a large print form. Check the website for PowerPoint versions of the decodable texts to use on a big screen.",
+            "Draw children’s attention to the words that include the target orthographic pattern/s.",
+            "Use phoneme segmenting and blending skills to practise decoding target words.",
+            "Draw attention to print concepts as appropriate.",
+            "Remember to help children integrate their phonological and morphological awareness skills with other text and meaning cues to help them read unfamiliar words.",
+            "Suggested reader: Tinā Visits",
+            "See here for digital version to share on big screen.",
+            "Book can also be located on https://www.betterstartapproach.com/educators/readers"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 3,
+      "title": "air ear",
+      "day": "DAY 3",
+      "teachingSummary": "This introduces the phoneme/grapheme ‘ere’ as in ‘here’. Noun phrases are elaborated using adjectives. Follow the instructions to contextualise, unpack and reconstruct your story before and after the reading. Complete the Morphological Awareness and Orthographic Patterns activity focused on applying word-sound knowledge to reading, writing, and spelling.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 3 Elaborated noun phrases (post-noun modification)",
+            "Contextualise: Read the story: Use written prompts in the book to introduce and elaborate new vocabulary words.",
+            "Unpack: Open up a page in the book and provide a clue about the character you are thinking of using a prepositional phrase, e.g.,",
+            "The man on a tractor (farmer)",
+            "The man in the green car (Mr. Pollock)",
+            "Ask some comprehension questions (literal and inferential). See example comprehension questions for selected books here."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme knowledge",
+          "teacherScript": [
+            "Teaching Activity: Phoneme Segmentation",
+            "Revise the word sum activity to spell words with air or ear",
+            "Word List: chair, pair, hair, stair, bear, tear, wear,",
+            "Display the teacher copy of the Phoneme Segmentation sheet on the board, (available on the Learn site).",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "Use consistent language as you work through the chains.",
+            "For example:",
+            "This says pear,",
+            "If this says pear, spell tear",
+            "If this says tear, spell bear",
+            "Remind children of the vowel prompts: ay and ee",
+            "Example chains:",
+            "pear > tear > bear > bay > way > wear > swear > sway > swear > wear > wee",
+            "bear > bee > bay > way > wear > tear > bear",
+            "Other chains for practice:",
+            "air > fair > pair > pay > lay > lair > chair > hair > hay",
+            "chair > fair > fee > lee > lair > pair > hair",
+            "Aim for at least 2 manipulation chains with 6 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme knowledge — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "pear",
+              "tear",
+              "bear",
+              "bay",
+              "way",
+              "wear",
+              "swear",
+              "sway",
+              "swear",
+              "wear",
+              "wee"
+            ],
+            [
+              "bear",
+              "bee",
+              "bay",
+              "way",
+              "wear",
+              "tear",
+              "bear"
+            ],
+            [
+              "air",
+              "fair",
+              "pair",
+              "pay",
+              "lay",
+              "lair",
+              "chair",
+              "hair",
+              "hay"
+            ],
+            [
+              "chair",
+              "fair",
+              "fee",
+              "lee",
+              "lair",
+              "pair",
+              "hair"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Teaching Activity: Crossword",
+            "Download the crossword for Taumata 4, Week 6 or create a simple crossword in which the answers are words with ‘air’, and ‘ear’ sounds. Read (or support the children to read) the clues and ask them to tell you the word. Write the word (or support children to write the word) into the crossword on the whiteboard (example below). Use phoneme segmentation skills as you sound out the word when writing into the crossword squares. After sufficient modelling, children could do this as individuals or in pairs.",
+            "Clues and answers:"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing: Link to quality story book",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Reading and spelling: Use your chosen activity to explicitly link the skill building activities to a reading or writing activity",
+            "Using the MUBs to write a sentence using one of the target words with air or ear",
+            "Working in pairs invite children to read each other’s sentence"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 4,
+      "title": "Lesson 4",
+      "day": "DAY 4",
+      "teachingSummary": "This lesson is the teachers choice lesson to revise air and ear . Noun phrases are elaborated with adjectives. Follow the instructions to contextualise, unpack and reconstruct your story before and after the reading. Complete the morphological awareness and orthographic patterns teaching, focused on adding the suffix ‘-s’ (third person singular).",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 4: Elaborated noun phrases (post-noun modification)",
+            "Contextualise: Summarise the story as a whole using the six story elements. Place the story structure element word cards on the whiteboard and point to these words as you summarise the story.",
+            "Unpack: After summarising the story, you could make a list of characters and nouns from the story and, a list of prepositional phrases on the board. Children take turns at matching these. They then use the prepositional phrase after the noun to describe the character, e.g., for the book, Elvie the Sheep, children might match the words and phrase below to come up with: “Mrs. Pollock is the lady with the spotty dress.”"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Select your preferred activity to reinforce air and ear patterns",
+            "Teaching Activity: Word Chain",
+            "Revise phoneme manipulation chains",
+            "Use consistent language as you work through the chains.",
+            "For example:",
+            "This says x.",
+            "If this says x, spell x.",
+            "If this says x, spell x.",
+            "Aim for at least 2 manipulation chains with 10 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Revisit the suffix ‘-s’ (third person singular)."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing: Class Read Aloud",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Select your preferred activity"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,539 @@
+{
+  "taumataId": "taumata2",
+  "taumata": "Taumata 2",
+  "week": "2",
+  "weekLabel": "Week 2",
+  "weeklyOverview": {
+    "teachingSummary": "This week introduces the ‘y’ and ‘z’, phonemes/graphemes as in ‘yum’ and ‘zip’. The short vowel sounds are also revised this week. You will develop vocabulary knowledge and retelling, recalling, and summarising skills during your reading of a quality children’s book. You will continue to link learning to reading and writing activities.",
+    "resources": [
+      "Target word cards: zip, zap, zig, zest, yum, yam, yap",
+      "Fun facts about a Yam",
+      "Suggested readers to select from for small group reading: Wet Kai; Huhu in the Mud; Bug Hunt; Animals with Long Necks.",
+      "Teaching phrase/kīwaha: Karawhiua (Give it heaps! Go hard!)"
+    ]
+  },
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "‘y’",
+      "day": "DAY 1",
+      "teachingSummary": "This lesson introduces the ‘y’ phoneme/grapheme as in ‘yum’. You will develop recall skills and elaborate on target vocabulary during the reading of your quality children’s book.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development with Book",
+          "objective": "Learning about new words, developing listening and oral narrative skills.",
+          "teacherScript": [
+            "DAY 1",
+            "Read the story: Use written prompts in the book to introduce and elaborate new vocabulary words.",
+            "Recall the story: Ask children to share something they remember from the story with a friend. Support children with limited oral language skills by using the story book pictures as prompts, e.g., open a page of the story and ask “what can we see on this page?” Encourage any verbal response and use language elicitation and feedback strategies to extend children’s language. You may like to draw attention to a Māori value that relates to this story. Use the kīwaha/teaching phrase “karawhiua (Give it heaps! Go hard!)” to encourage students in discussion."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Introduce the new graphemes using the large letter card ‘y’. Tell children “This is the letter ‘y’ and it can make the /y/ sound”.  Display the large lowercase letter ‘y’. “Yam starts with the /y/ sound. Let’s write the letter together. What sound does it make? /y/. Now let’s listen to some words that start with a /y/ sound”. Read through the target word cards, using the word in a short sentence and showing the children the word:",
+            "yum, yum, I love chocolate.",
+            "yam, A yam grows in the ground.",
+            "yap, yap is a noise a dog makes.",
+            "Teaching Activity: Class Snap",
+            "Use ‘z and y’ word cards.",
+            "Explain to the class that you are going to say some words. When they hear a word that starts with a /y/ sound they should clap their hands, put their hand up, or point to the large letter card (whatever you prefer). Slowly read through a list of words, scattering the target words throughout.",
+            "Initial /y/ words: yum, zap yam, yap, yak, zip yes.",
+            "Segmenting and Blending: Encourage children to segment and blend words.",
+            "Teaching Activity: Segmentation Board",
+            "Class Segmentation Board: Using a segmentation board on the whiteboard, segment target words and/or some words from a relevant story.  Say the word (e.g., yum), and then demonstrate how to segment the word into phonemes by placing a token on the segmentation board to match each phoneme (e.g., “Listen for the sounds in yum: /y‐u‐m/” - represent each phoneme with a block or counter - “yum ‐ there are three sounds in yum”). After you’ve demonstrated a couple of words, work together as a class to segment words and then blend together again. Choose one of the words you have segmented to write on the board using segmentation skills e.g., “I will write the word yum ‐ listen for the sounds as I write the word, /y-u-m/. This word says ‘yum’”.",
+            "Include a mix of 3-4 phoneme words.",
+            "Suggested words for phoneme segmentation",
+            "3 phonemes: /y-a-p/, /y-u-m/, /y-e-s/, /y-e-t/",
+            "4 phoneme:  /y-a-m-s/, /y-a-p-s/, /y-i-p-s/, /y-a-n-k/",
+            "Extension 5 phonemes: /y-a-n-k-s/",
+            "Aim for 6 items, segmented and blended.",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "On the board: Using the class whiteboard, complete a manipulation chain activity.",
+            "Draw 3‐4 large squares to use as spaces to write the letter/s (grapheme) that represent each phoneme in the word. Write the grapheme in each square, modelling the phoneme as you write, and start a manipulation chain, changing one sound each time. Children should be writing the target words on their whiteboard as the teacher models the chain on the board. Ensure children write the new word before you demonstrate, so they don’t just copy what’s on the board. Remember to be consistent with your language and keep activity focused on hearing the sound changes - building speed as children’s skills improve.",
+            "If this says jam, show me yam",
+            "If this says yam, show me yap",
+            "3 phoneme chains:",
+            "jam > yam > yap > yip > hip > hit > hot > hut > mut > mud > thud",
+            "yes > yen > yet > yut > yum > yam > jam > jab > jag",
+            "3-4 phoneme chains:",
+            "let > lest > test > zest > west > jest > best > bet > yet",
+            "thick > thin > yin > yan > yam > yams",
+            "Aim for at least 2 manipulation chains with 6 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "jam",
+              "yam",
+              "yap",
+              "yip",
+              "hip",
+              "hit",
+              "hot",
+              "hut",
+              "mut",
+              "mud",
+              "thud"
+            ],
+            [
+              "yes",
+              "yen",
+              "yet",
+              "yut",
+              "yum",
+              "yam",
+              "jam",
+              "jab",
+              "jag"
+            ],
+            [
+              "let",
+              "lest",
+              "test",
+              "zest",
+              "west",
+              "jest",
+              "best",
+              "bet",
+              "yet"
+            ],
+            [
+              "thick",
+              "thin",
+              "yin",
+              "yan",
+              "yam",
+              "yams"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Reading and spelling: Use your chosen activity to explicitly link the skill building activities (identifying phonemes, blending and segmenting words) to a reading or writing activity.",
+            "Teaching Activity: Read Together Fun facts about a Yam",
+            "Read the Fun Facts about a Yam (or use one of the decodable texts, e.g., Zip and Zap from previous weeks), as a class reading activity. Use a data projector, TV screen or print out the fun fact in a large print form. Check the website for PowerPoint versions of the decodable texts to use on a big screen.",
+            "Draw children’s attention to the words that start with the target sounds.",
+            "Use phoneme segmenting and blending skills to practise decoding target words.",
+            "Read the story together and then select a teaching activity to use as a follow up.",
+            "Remember to help children integrate their phonological and morphological awareness skills with other text and meaning cues to help them read unfamiliar words."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "‘z’",
+      "day": "DAY 2",
+      "teachingSummary": "This lesson introduces the ‘z’ phoneme/grapheme as in ‘zip’.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development with Book",
+          "objective": "Learning about new words, developing listening and oral narrative skills.",
+          "teacherScript": [
+            "DAY 2",
+            "Summarise the story: Retell the story in summary form, using the pictures as prompts, be sure to include the pages with target vocabulary ‐ provide a definition of the word and use it in a sentence as per the post‐it note prompts.",
+            "Encourage children to help you retell the story. For example, “This is a story about _______. Let’s remember what happened at the start of the story” (summarise the beginning). “Then what happened?” Use appropriate pages from the story as you summarise. Support children with limited oral language skills by using the storybook pictures as prompts, e.g., open a page of the story and ask “what can we see on this page?” Encourage any verbal response and use language elicitation and feedback strategies to extend children’s language. Use the kīwaha/teaching phrase “karawhiua (Give it heaps! Go hard!)” to encourage students in discussion."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Introduce the new grapheme using the large letter card ‘z’. Tell children “This is ‘z’ and it can make the /z/ sound.”  Show them the large lowercase letter ‘z’. ”Zap starts with the /z/ sound. Let’s write the letter together. What sound does it make? /z/”.",
+            "“Now let’s listen to some words that start with a /z/ sound”. Read through the target word cards, using the word in a short sentence and showing the children the word:",
+            "zip, I can do up the zip on my jacket.",
+            "zap, zap went the lightning bolt!",
+            "zig, the fish went zig zag in the river.",
+            "zest, mum grated the zest off the lemon.",
+            "Teaching Activity: Word Wizard - Grapheme knowledge",
+            "Generate words that start with the /z/ phoneme.",
+            "Display the /z/ grapheme card on the class board. Encourage children to think and share new words that begin with the /z/ grapheme. Write the suggested words on the board, read them together, and draw attention to the /z/ sound. Point to the /z/ grapheme card displayed and reinforce which letter makes the new sound /z/. For an extension, you could ask children to generate words starting with the sounds covered in last week’s lesson (j and th).",
+            "Segmenting and Blending: Encourage children to segment and blend words.",
+            "Teaching Activity: Personal Segmentation Boards",
+            "Support children to use individual segmentation boards and segment out target words. Read out the target word, e.g., “/z-i-p/, this says ‘zip’”. The children drag a token down from the larger square on their individual board to the smaller squares – one for each sound. Once segmented, blend the sounds together to read the word, e.g., “/z-i-p/, and what does it say? Zip!” Children then hold up their fingers to show the numbers of sounds in the word. Demonstrate on a main teacher segmentation board as required. Choose one of the words you have segmented to write on the board using segmentation skills e.g., “I will write the word ‘zip’ ‐ listen for the sounds as I write the word, /z-i-p/. This word says `zip’''.",
+            "E.g., /z-i-p/, /z-a-p/, /th-i-ck/, /z-e-s-t/, /s-p-o-t/, /j-o-g-s/",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "On the board: Using the class whiteboard, complete a manipulation chain activity. Draw 3‐4 large squares to use as spaces to write the letter/s (grapheme) that represent each phoneme in the word. Write the grapheme in each square, modelling the phoneme as you write, and start a manipulation chain, changing one sound each time. Children should be writing the target words on their whiteboard as the teacher models the chain on the board. Ensure children write the new word before you demonstrate, so they don’t just copy what’s on the board.",
+            "Continue modelling sound changes on the class whiteboard as necessary to support children to write the chains on their whiteboards. Draw attention to the vowel when it is the target vowel. Always explicitly draw attention to the letter, sound, and where the change in the word has happened. You may like to use a helper to rub out the letter and/or write new letters in, or run this as a teacher‐led activity.",
+            "Build speed by recording class “bests” and trying to beat this in subsequent chains. This activity can be done with some children using their own whiteboard and writing each word in the chain. You could write one chain on the board and ask children to read this back.",
+            "Easier chains:",
+            "zip > zig > zag > zap > yap > yam > yap > yip > hip > hit",
+            "yin > yen > yet > yut > yum > yam > yap > zap > zip",
+            "Harder chains:",
+            "yum > yuck > yut > yet > jet > jit > jig > zig > zag > tag > tug",
+            "zest > best > bet > yet > yat > yam > yap > zap > zag > zig > zip",
+            "Aim for at least 2 manipulation chains with 10 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "zip",
+              "zig",
+              "zag",
+              "zap",
+              "yap",
+              "yam",
+              "yap",
+              "yip",
+              "hip",
+              "hit"
+            ],
+            [
+              "yin",
+              "yen",
+              "yet",
+              "yut",
+              "yum",
+              "yam",
+              "yap",
+              "zap",
+              "zip"
+            ],
+            [
+              "yum",
+              "yuck",
+              "yut",
+              "yet",
+              "jet",
+              "jit",
+              "jig",
+              "zig",
+              "zag",
+              "tag",
+              "tug"
+            ],
+            [
+              "zest",
+              "best",
+              "bet",
+              "yet",
+              "yat",
+              "yam",
+              "yap",
+              "zap",
+              "zag",
+              "zig",
+              "zip"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing",
+          "objective": "Transfer PA knowledge to a reading and spelling activity.",
+          "teacherScript": [
+            "Reading and spelling: Use your chosen activity to explicitly link the skill building activities (identifying phonemes, blending and segmenting words) to a reading or writing activity.",
+            "Teaching Activity: Bingo",
+            "Work with the whole class or a large group. Pass out the bingo boards to small groups of children and ask them to help each other identify the words on their board as you segment them. Segment a word. Ask children to blend the word as a group. If the word is on their bingo board, they can put a counter on the square. Repeat with other words from bingo boards until you have a winner. Aim to segment and find 6-8 words before a group wins.",
+            "E.g., “We are going to listen and look for the words on the bingo board. I’m going to segment the words out and you need to blend the sounds together to figure out the word. Let’s try one, /z-a-p/. What word have I said?” Child blends the word ‘zap’. “Ka pai. Now we can put a counter on the word ‘zap’ on your bingo board. We are going to play until someone has crossed off 6 words on their bingo board.”",
+            "Optional Extension: Allow children to work in pairs or individually. Invite a child who needs practice at segmenting words to help you be the “bingo caller” and help the child segment the word for the class to guess the word."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 3,
+      "title": "‘z’, ‘y’ and revision of short vowel sounds",
+      "day": "DAY 3",
+      "teachingSummary": "This lesson revises the ‘z’ and ‘y’ phoneme/graphemes as in ‘zip’ and ‘yum’ and revises the short vowels. You will develop recall skills and revise target vocabulary during the reading of your quality children’s book.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development with Book",
+          "objective": "Learning about new words, developing listening and oral narrative skills.",
+          "teacherScript": [
+            "DAY 3",
+            "Read the story: Use written prompts in the book to introduce and elaborate new vocabulary words.",
+            "Recall the story: Ask children to share something they remember from the story with a friend. Support children with limited oral language skills by using the storybook pictures as prompts, e.g., open a page of the story and ask “what can we see on this page?” Encourage any verbal response and use language elicitation and feedback strategies to extend children’s language. Use the kīwaha/teaching phrase “karawhiua (Give it heaps! Go hard!)” to encourage students in discussion."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge:",
+            "Revise Target Letter Sounds",
+            "Bring children’s attention to all of this week's target sounds in target words (/y/, /z/, and all short vowel sounds). Write the week’s target sound/s on the board (or use the large letter cards) and run through the picture cards associated with that target sound. Emphasise the target sound in the word and link back to the large letter card or letter you’ve drawn on the board.",
+            "“Let’s listen to some words that have the /z/ and the /y/ sound in them. Let’s match them with their letter.”  Read through the target word cards, have children identify the first sound and the matching grapheme. Once identified, show the children the word to reinforce the grapheme/phoneme pair.",
+            "Teaching Activity: Centre Line",
+            "Use ‘z’ and ‘y’ letter cards. Draw a line down the middle of the classroom and display one large letter card on each side of the line. Use the target words from this weeks’ word cards. Target words from previous weeks can be used as distractors. Have children stand in the middle and listen carefully as you read out words. The children move to the side of the line with the letter card that matches the letter that the target word starts with.",
+            "E.g., “Listen carefully. Yam. What is the first sound in ‘yam’? What side of the line should you move to? Good job, you moved to the side with the ‘y’ card because ‘yam’ starts with a /y/ sound that is made by the letter ‘y’.”",
+            "Segmenting and Blending: Encourage children to segment and blend words.",
+            "Teaching Activity:  Pin the Tūī on the Harakeke",
+            "Play Pin the Tūī on the Harakeke with word side of target words.  Attach the ‘z’ and ‘y’ word cards to the large harakeke picture.",
+            "Attach blu-tack to the back of the tūī card. One at a time, children close their eyes and ’pin’ the tūī card on the harakeke. The word card the child lands closest to becomes the target word to read. Proceed with decoding each word as a class or invite individual students to read the word for the class. Invite the children to think of a sentence to use for each word.",
+            "Write one short sentence with a target word on the board for the class to read together.",
+            "Extension: Invite children to “record” the target words on their whiteboard that other children land on during the game.",
+            "Target words: zip, zap, zig, zest, yum, yam, yap",
+            "Extension: include other ‘z’ and ‘y’ words not explicitly taught. Help children to use their decoding skills to read the words e.g., zoo, zebra, yellow, yard, yesterday, buzz, whizz, fizz.",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "On the board: Using the class whiteboard, complete a manipulation chain activity.",
+            "Draw 3‐4 large squares to use as spaces to write the letter/s (grapheme) that represent each phoneme in the word. Write the grapheme in each square, modelling the phoneme as you write, and start a manipulation chain, changing one sound each time. Focus mostly on changes to the initial and final sounds in each word. Children should be writing the target words on their whiteboard as the teacher models the chain on the board. Ensure children write the new word before you demonstrate, so they don’t just copy what’s on the board.",
+            "Continue modelling sound changes on the class whiteboard as children write the chains on their whiteboards, as necessary. Always explicitly draw attention to the letter, sound, and where the change in the word has happened. You may like to use a helper to rub out the letter and/or write new letters in, or run this as a teacher‐led activity.",
+            "Build speed by recording class “bests” and trying to beat this in subsequent chains. This activity can be done with some children using their own whiteboard and writing each word in the chain.  You could write one chain on the board and ask children to read this back.",
+            "Easier chains:",
+            "zig > zip > pip > tip > lip > lap > zap > map > yap > yam",
+            "zest > best > west > best > bet > bot > hot > lot > cot > jot",
+            "Harder chains:",
+            "rut > rot > dot > bot > bit > brit > brat > blat > slat > splat",
+            "mud > thud > bud > bid > big > zig > zag > zap > yap > yam",
+            "Aim for at least 2 manipulation chains with 10 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "zig",
+              "zip",
+              "pip",
+              "tip",
+              "lip",
+              "lap",
+              "zap",
+              "map",
+              "yap",
+              "yam"
+            ],
+            [
+              "zest",
+              "best",
+              "west",
+              "best",
+              "bet",
+              "bot",
+              "hot",
+              "lot",
+              "cot",
+              "jot"
+            ],
+            [
+              "rut",
+              "rot",
+              "dot",
+              "bot",
+              "bit",
+              "brit",
+              "brat",
+              "blat",
+              "slat",
+              "splat"
+            ],
+            [
+              "mud",
+              "thud",
+              "bud",
+              "bid",
+              "big",
+              "zig",
+              "zag",
+              "zap",
+              "yap",
+              "yam"
+            ]
+          ]
+        },
+        {
+          "type": "word-reveal",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Target Words",
+          "words": [
+            "zip",
+            "zap",
+            "zig",
+            "zest",
+            "yum",
+            "yam",
+            "yap"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Reading and spelling: Use your chosen activity to explicitly link the skill building activities (identifying phonemes, blending and segmenting words) to a reading or writing activity.",
+            "Teaching Activity: Read Together",
+            "Revise ‘Fun Facts about a Yam’ or use one of the decodable texts, e.g., Zip and Zap or a book from previous weeks, as a class reading activity. Use a data projector, TV screen or print out the story in a large print form. Check the website for PowerPoint versions of the decodable texts to use on a big screen.",
+            "Draw children’s attention to the words that start with the target sounds.",
+            "Use phoneme segmenting and blending skills to practise decoding target words.",
+            "Read the story together and then select a teaching activity to use as a follow up.",
+            "Remember to help children integrate their phonological and morphological awareness skills with other text and meaning cues to help them read unfamiliar words."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 4,
+      "title": "‘y’, ‘z’ and revision of short vowel sounds",
+      "day": "DAY 4",
+      "teachingSummary": "This lesson revises the ‘y’, and ‘z’ phonemes/graphemes as in ‘yum’ and ‘zip’. You will develop summarising skills and revise target vocabulary during the reading of your quality children’s book.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development with Book",
+          "objective": "Learning about new words, developing listening and oral narrative skills.",
+          "teacherScript": [
+            "DAY 4",
+            "Summarise the story: Retell the story in summary form, using the pictures as prompts, be sure to include the pages with target vocabulary ‐ provide a definition of the word and use it in a sentence as per the post‐it note prompts.",
+            "Encourage children to help you retell the story. For example, “This is a story about _______. Let’s remember what happened at the start of the story” (summarise the beginning). “Then what happened?” Use appropriate pages from the story as you summarise. Support children with limited oral language skills by using the story book pictures as prompts, e.g., open a page of the story and ask “what can we see on this page?” Encourage any verbal response. Use language elicitation and feedback strategies to extend children’s language. Use the kīwaha/teaching phrase “karawhiua (Give it heaps! Go hard!)” to encourage students in discussion."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge:",
+            "Revise Target Letter Sounds",
+            "Bring children’s attention to all of this week's target sounds in target words (/y/, /z/, and all short vowel sounds). Write the week’s target sound/s on the board (or use the large letter cards) and run through the picture cards associated with that target sound. Emphasise the target sound in the word and link back to the large letter card or letter you’ve drawn on the board.",
+            "“Let’s listen to some words that have the /z/ and the /y/ sound in them. Let’s match them with their letter.” Read through the target word cards, have children identify the first sound and the matching grapheme. Once identified, show the children the word to reinforce the grapheme/phoneme pair.",
+            "Teaching Activity: Class Snap",
+            "Display large letter ‘y’ and ‘z’. Explain to the class that you are going to say some words that start with /y/ and /z/.  When they hear a word that starts with the one of the target sounds they should point to the corresponding large letter. Slowly read through a list of words, scattering the /z/ and /y/ words throughout. /j/ and /th/ words could be used as further distractors.",
+            "Initial /y/ and /z/ words: yum, yam, jog, zap, thin, yak, jig, yap, zig, yes, zip, them, zig, jam, zest, zoo, zoom.",
+            "Segmenting and Blending: Encourage children to segment and blend words.",
+            "Teaching Activity: Personal Segmentation Boards",
+            "Support children to use individual segmentation boards and segment out target words. Read out the target word, e.g., “/z-e-s-t/, this says ‘zest’”. The children drag a token down from the larger square on their individual board to the smaller squares – one for each sound. Once segmented, blend the sounds together to read the word, e.g., “/z-i-p/, and what does it say? Zip!” Children then hold up their fingers to show the numbers of sounds in the word. Demonstrate on a main teacher segmentation board as required.",
+            "Target words: /z-i-p/, /z-a-p/, /z-i-g/, /z-e-s-t/, /y-u-m/, /y-a-m/, /y-a-p/",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "On the board: Using the class whiteboard, complete a manipulation chain activity.",
+            "Draw 3‐4 large squares to use as spaces to write the letter/s (grapheme) that represent each phoneme in the word. Write the grapheme in each square, modelling the phoneme as you write, and start a manipulation chain, changing one sound each time. Focus mostly on changes to the initial and final sounds in each word. Children should be writing the target words on their whiteboard as the teacher models the chain on the board. Ensure children write the new word before you demonstrate, so they don’t just copy what’s on the board.",
+            "Continue modelling sound changes on the class whiteboard as children write the chains on their whiteboards, as necessary. Always explicitly draw attention to the letter, sound, and where the change in the word has happened. You may like to use a helper to rub out the letter and/or write new letters in, or run this as a teacher‐led activity.",
+            "Build speed by recording class “bests” and trying to beat this in subsequent chains. This activity can be done with some children using their own whiteboard and writing each word in the chain.  You could write one chain on the board and ask children to read this back.",
+            "Easier chains:",
+            "zig > zip > pip > tip > lip > lap > zap > map > yap > yam",
+            "zest > west > best > bet > bot > hot > lot > slot > slat",
+            "Harder chains:",
+            "hut > but > rut > rot > dot > bot > bit > zit > mit > mat > that",
+            "mud > thud > bud > bid > big > zig > zag > zap > yap > yam",
+            "Aim for at least 2 manipulation chains with 10 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "zig",
+              "zip",
+              "pip",
+              "tip",
+              "lip",
+              "lap",
+              "zap",
+              "map",
+              "yap",
+              "yam"
+            ],
+            [
+              "zest",
+              "west",
+              "best",
+              "bet",
+              "bot",
+              "hot",
+              "lot",
+              "slot",
+              "slat"
+            ],
+            [
+              "hut",
+              "but",
+              "rut",
+              "rot",
+              "dot",
+              "bot",
+              "bit",
+              "zit",
+              "mit",
+              "mat",
+              "that"
+            ],
+            [
+              "mud",
+              "thud",
+              "bud",
+              "bid",
+              "big",
+              "zig",
+              "zag",
+              "zap",
+              "yap",
+              "yam"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Introduce song: My Marvelous Toy",
+            "Sing along to the song of ‘My Marvelous Toy’- Click here for link",
+            "Show the lyrics to the chorus on the large TV screen for children to read along as you sing. Give a few children a large card with the word ‘zip’ written on it and others the word ‘bop’ written on it – have the children hold up their card when you sing the words ‘zip’ and ‘bop’.",
+            "Chorus:",
+            "It went \"zip\" when it moved and \"bop\" when it stopped,",
+            "And \"whirr\" when it stood still.",
+            "I never knew just what it was and I guess I never will."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    }
+  ]
+}

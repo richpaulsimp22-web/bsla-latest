@@ -1,0 +1,357 @@
+{
+  "taumataId": "taumata6",
+  "taumata": "Taumata 6",
+  "week": "4",
+  "weekLabel": "Week 4",
+  "weeklyOverview": {
+    "teachingSummary": "This week reviews some of the complex vowel graphemes introduced earlier in the scope and sequence and introduces the ‘re’ bound morpheme. Oral narrative teaching focuses on linking metacognitive verbs and feelings to create causal statements.",
+    "resources": [
+      "Readers for small group reading that align with students’ learning goals",
+      "Teaching phrase/kīwaha: Katahi na te tamaiti mohio, ko koe! (What a clever child you are!)"
+    ]
+  },
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "‘re’ prefix meaning ‘again’",
+      "day": "DAY 1",
+      "teachingSummary": "Metacognitive verbs will be revised. This lesson will also cover the ‘re’ prefix meaning ‘again’.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning new words, developing knowledge of story elements",
+          "teacherScript": [
+            "DAY 1: Linking metacognitive verbs and feelings to create causal statements",
+            "“Haere mai tamariki mā”",
+            "Read the story: Before you read the story, tell the children, “Last week we used questions to help us link what one of the characters is thinking and how they are feeling.  Today we are going to find out how the characters were feeling about the problem in the story.",
+            "Read the story using written prompts in the book to introduce and elaborate new vocabulary words.  Then say “Today we’re going to look at how different characters felt about the problem in the story.  Identify the problem in this story and invite children to discuss with their partners how the characters were feeling about the problem in the story or what they were thinking about the problem.”",
+            "Unpack: Ask and answer questions related to how a character was thinking or feeling about the problem.",
+            "How do you think ________ (character) was feeling when _________ (describe problem).",
+            "What was __________ (character) thinking when __________ (describe problem).",
+            "Encourage a range of metacognitive verbs such as expected, believed, noticed, wondered, thought, assumed.",
+            "Model a sentence linking feeling with thinking using the word ‘because’.",
+            "E.g., __________ (character) was worried because he noticed that Herbert was missing.",
+            "Use the kīwaha/teaching phrase “Katahi no te temaiti mohio, ko koe!” (What a clever child you are!) to encourage students in discussion."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Phoneme Manipulation: Support children to add, move and manipulate sounds in words.",
+            "Teaching Activity: Word Chain",
+            "Revise vowels or target orthographic patterns before commencing  if necessary.",
+            "Complete chains using the wording, “if this says ___, spell ___”.  Provide grapheme tiles for any children who struggle with handwriting. Build up speed as suits the children’s competency levels.",
+            "If this says swing, spell wing",
+            "If this says wing, spell thing",
+            "If this says thing, spell bing",
+            "If this says bing, spell bring",
+            "If this says bring, spell bling",
+            "If this says bling, spell fling",
+            "If this says fling, spell flung",
+            "If this says flung, spell lung",
+            "If this says lung, spell mung",
+            "If this says mung, spell mang",
+            "If this says mang, spell math",
+            "If this says math, spell moth",
+            "If this says moth, spell mouth",
+            "If this says mouth, spell mouths",
+            "Once the chain is completed invite children to read through their word list with a partner as fast and as accurately as they can.",
+            "Play the “Time Challenge activity” from Lesson 1."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Introduce ‘re’ prefix meaning ‘again’",
+            "Say, “Today we’re going to talk about words that have a ‘re’ prefix. If we put ‘re’ at the beginning of a base word, we can change it to mean something that happens again.  Let’s look at some examples together.",
+            "Target words – renew, redo, refill, replay, reheat",
+            "Write the target words on the MUBs and read through them together. “Clever reading. Let’s see if we can work out what these words mean.”",
+            "Teaching Activity: Word detectives (‘re’ prefix)",
+            "Have a real magnifying glass to look through, or make one out of light card using the resource found on Learn via this pathway:  Rauemi|Resources/Tier 1 Teaching Resources>Taumata 6>Hardcopy Teaching Resources. Refer to the words written on MUBs.  “I’m going to ask one of you to pretend to be a detective and look at these words very closely and see what you can find out about them.” Ask a child to use the magnifying glass and look at one of the target words.  Prompt them to comment on the prefix and the root word. Prompt the class to help them work out the meaning of the word (as for Week 3 Lesson 1) explaining that the prefix ‘re’ means ‘again’.  Ask the child with the magnifying glass to put the word into a sentence.",
+            "Ask another child to come up to the board and give them the magnifying glass.  Ask them to choose a target word, tell the class the two parts, and put the word into a sentence.",
+            "Put the class into pairs and ask them to do their own detective work with the remaining  words.  Ask some children to feed back their definitions and sentences to the class."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Links to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Invite children to select several of the target ‘re’ words on the MUBs and use these words in a written sentence."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other text for children to read in a small group reading activity, following the separate lesson plan.",
+            "A suitable fun fact for readers at Rākau Plus level is ‘Quiz Time: Yes or No?’."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "‘re’ prefix meaning ‘again’",
+      "day": "DAY 2",
+      "teachingSummary": "Metacognitive verbs will be revised. This lesson will also cover the ‘re’ prefix meaning ‘again’.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning new words, developing knowledge of story elements",
+          "teacherScript": [
+            "DAY 2: Linking metacognitive verbs and feelings to create causal statements",
+            "Contextualise (whole): Summarise the story as a whole using the six story elements. Place the story structure element word cards on the whiteboard and point to these words as you summarise the story. Remember to use language structures taught previously, in your retell. Focus on including metacognitive verbs in your retell of the story.",
+            "Say “Yesterday we used four questions to help us link what one of the characters was thinking and feeling about the problem.  Today we’re going to do this again with another character in our story.”",
+            "Unpack: Ask questions about how a character was feeling and what a character was thinking from Week 4 Lesson 1.",
+            "Model the responses, then encourage children to discuss answers to these questions about another character with a buddy.",
+            "Reconstruct: Ask children to retell the story to their buddy. Encourage them to focus on how the characters were feeling in their story retells."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Phoneme Manipulation: Support children to add, move and manipulate sounds in words.",
+            "Revise vowels or target orthographic patterns before commencing  if necessary. Complete chains using the wording, “if this says ___, spell ___”.  Provide grapheme tiles for any children who struggle with handwriting. Build up speed as suits the children’s competency levels.",
+            "Teaching Activity: Word Chain",
+            "If this says shin, spell thin",
+            "If this says thin, spell think",
+            "If this says think, spell thank",
+            "If this says thank, spell tank",
+            "If this says tank, spell mank",
+            "If this says mank, spell man",
+            "If this says man, spell mash",
+            "If this says mash, spell sash",
+            "If this says sash, spell slash",
+            "If this says slash, spell sloosh",
+            "If this says sloosh, spell slooth",
+            "If this says slooth, spell looth",
+            "If this says looth, spell loth",
+            "If this says loth, spell cloth",
+            "If this says cloth, spell clog",
+            "Once the chain is completed invite children to read through their word list with a partner as fast and as accurately as they can."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Target Pattern: ‘re’ prefix meaning ‘again’",
+            "Say, “Who can remember what the prefix ‘re’ can mean? Yes, that’s right, it can mean an action that is done again.  Can anyone remember the words we talked about yesterday?”",
+            "Target words: renew, redo, refill, replay, reheat",
+            "Write the target words on MUBs and read through them together. Ask the children to find a partner and act out one of the target words. The partner has to guess the word and put it in a sentence.  Ask a few children to share their sentences with the class.",
+            "Teaching Activity: Word Sums for Morphemes (‘re’ prefix)",
+            "Use the morphology grid (available on Learn) to break ‘re’ words into their parts. Refer to the words written on MUBs.  “Let’s look at these words and see if we can break them into parts so that we see the base word and the prefix. Let's look at ‘renew’. I can see two parts in this word ‘re’ and ‘new’. Let’s use our grid to write it.”",
+            "Model three chosen targets words, getting children to repeat on their own board after each item. Then choose three more word sums for children to work in pairs or independently (with the teacher providing feedback).  If morphology grids are not available, children can use mini-whiteboards or their books.",
+            "When you have completed the word sums, say “What do you notice when you look at the word sum and the word? Yes, the base word doesn’t change when we add the ‘re’ prefix, we can just put it on the beginning”."
+          ]
+        },
+        {
+          "type": "word-reveal",
+          "title": "Morphological Awareness and Orthographic Patterns — Target Words",
+          "words": [
+            "renew",
+            "redo",
+            "refill",
+            "replay",
+            "reheat"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Links to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Write the following sentences on the board, read the sentences together and work out which target word is the missing word.",
+            "I went online to _________ my library book. (renew)",
+            "We had to ______ our water bottles at the fountain. (refill)",
+            "We watched the ______ of the rugby game. (replay)"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other text for children to read in a small group reading activity, following the separate lesson plan.",
+            "A suitable fun fact for readers at Rākau Plus level is ‘Quiz Time: Yes or No?’."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 3,
+      "title": "‘re’ prefix meaning ‘again’",
+      "day": "DAY 3",
+      "teachingSummary": "Metacognitive verbs will be revised. This lesson will also cover the ‘re’ prefix meaning ‘again’.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 3: Linking metacognitive verbs and feelings to create causal statements",
+            "“Haere mai tamariki mā”",
+            "Read the story: Use written prompts in the book to introduce and elaborate new vocabulary words.",
+            "Say “Yesterday we asked questions to help us link what one of the characters was thinking and are feeling about the problem. Today we’re going to do this again with another character in our story.”",
+            "Unpack: Ask questions about how a character was feeling and what a character was thinking from Week 4 Lesson 1.",
+            "Model the responses, then invite children to create their own sentences using the word ‘because’ based on a character’s feelings and thoughts."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Phoneme Manipulation: Support children to add, move and manipulate sounds in words.",
+            "Teaching Activity: Word Chain",
+            "Revise vowels or target orthographic patterns before commencing  if necessary.",
+            "Complete chains using the wording, “if this says ___, spell ___”.  Provide grapheme tiles for any children who struggle with handwriting. Build up speed as suits the children’s competency levels.",
+            "If this says phone, spell tone",
+            "If this says tone, spell stone",
+            "If this says stone, spell stain",
+            "If this says stain, spell steen",
+            "If this says steen, spell steep",
+            "If this says steep, spell sleep",
+            "If this says sleep, spell slap",
+            "If this says slap, spell slash",
+            "If this says slash, spell stash",
+            "If this says stash, spell stack",
+            "If this says stack, spell stick",
+            "If this says stick, spell stock",
+            "If this says stock spell tock",
+            "If this says tock, spell lock",
+            "Once the chain is completed invite children to read through their word list with a partner as fast and as accurately as they can! Ready Go: phone, tone, stone, stain, steen, etc..",
+            "Invite children to play the “Time Challenge” game."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Target Pattern: ‘re’ prefix",
+            "Say, “Yesterday we talked about words that have the prefix ‘re’.  Turn to the person next to you and tell them what the prefix ‘re’ can mean. Yes, that’s right, it can mean ‘do again’”.  Give the children clues by giving a definition of each of the target words (e.g. a word that means to heat something again – reheat).",
+            "Target words: renew, redo, refill, replay, reheat",
+            "Write the target words on MUBs and read through them together. Give definitions for the following words and see if children can guess what they are – reappear, rewrite, reenter, reread, rerecord.  Write these on MUBs",
+            "Teaching Activity: Guess My Mime",
+            "Divide the class into pairs. Ask each pair to sit facing each other side-on to the board.  They take turns miming one of the words on the board for their partner to guess.  Choose some children to share their mimes with the class."
+          ]
+        },
+        {
+          "type": "word-reveal",
+          "title": "Morphological Awareness and Orthographic Patterns — Target Words",
+          "words": [
+            "renew",
+            "redo",
+            "refill",
+            "replay",
+            "reheat"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Links to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity",
+          "teacherScript": [
+            "Invite children to select several of the new ‘re’ words on the MUBs and use these words in a written sentence."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other text for children to read in a small group reading activity, following the separate lesson plan.",
+            "A suitable fun fact for readers at Rākau Plus level is ‘Quiz Time: Yes or No?’.",
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other text for children to read in a small group reading activity, following the separate lesson plan.",
+            "A suitable fun fact for readers at Rākau Plus level is ‘Quiz Time: Yes or No?’.",
+            "Taumata 6",
+            "Week 4",
+            "Lesson 4",
+            "‘re’ prefix meaning ‘again’"
+          ]
+        },
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 4: Linking metacognitive verbs and feelings to create causal statements",
+            "Contextualise (whole): Summarise the story as a whole using the six story elements. Place the story structure element word cards on the whiteboard and point to these words as you summarise the story. Remember to use language structures taught previously, in your retell. Focus on including metacognitive verbs in your retell of the story.",
+            "Unpack (part): Repeat the TV interview scenario from Week 2 Lesson 4. Set up a TV studio. Select children to be characters from the story and interview each character about how they were feeling and what they were thinking about the problem. Then invite children in pairs to interview each other - they might like to set up their own TV studio with chairs or beanbags in a space in the classroom."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with grapheme",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Phoneme Manipulation: Support children to add, move and manipulate sounds in words.",
+            "Teaching Activity: Word Chain",
+            "Select one of the chains from previous lessons in Taumata 6 to revise building speed and accuracy.",
+            "Invite children to engage in the “Time Challenge” activity."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Target Pattern: ‘re’ prefix",
+            "Say, “Yesterday we talked about words that have the prefix ‘re’.  Turn to the person next to you and tell them what the prefix ‘re’ can mean. Yes, that’s right, it can mean ‘again’”.  Give the children clues by giving a definition of each of the target words (e.g., a word that means to read something again – reread).",
+            "Target words: renew, redo, refill, replay, reheat",
+            "Write the target words on MUBs and read through them together. Give definitions for the following words and see if children can remember them from yesterday – reappear, rewrite, reenter, reread, rerecord.  Write these on MUBs.",
+            "Teaching Activity: Word builder",
+            "Say “We have learnt about the suffix ‘-er’, and the prefixes ‘pre’ and ‘re’. Who remembers what ‘-er’ means when you put it on the end of a word? That’s right, it means a person, or it means more. Tell your neighbour what the prefix ‘pre’ can mean.  That’s right, it can mean ‘before’. Let’s see if we could find any base words in today’s words that we could add ‘re’, ‘pre’ and ‘-er’ to.  Then let’s see what those new words would mean.",
+            "Write the following headings on the whiteboard. Ask the children to help you find the baseword for each of the ‘pre’ target words.  Then discuss whether you could use that same base word and add ‘-er’ to it.",
+            "*Discuss with the children whether this means ‘more’ or ‘a person’ and if not, what does it mean instead and can they think of other words that use this meaning for ‘-er'.",
+            "Once you have written all the words into the table, ask children to tell their partner a sentence for each of the words.  Ask partners to share their sentences with other partners, or with the class."
+          ]
+        },
+        {
+          "type": "word-reveal",
+          "title": "Morphological Awareness and Orthographic Patterns — Target Words",
+          "words": [
+            "renew",
+            "redo",
+            "refill",
+            "replay",
+            "reheat"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Links to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Teaching Activity: Link to Reading and Writing",
+            "Tally game: Today we’re going to play a game called ‘Tally My Words’. You are going to listen to a story and write a tally mark every time you hear a ‘re’ word.  At the end of the story you are going to count up your tally marks and see if your number matches the number of ‘re’ words in this story.",
+            "Use the Fun Facts reader “Quiz Time: Yes or No?” (Rauemi|Resources > Tier 1 Teaching Resources > Taumata 6 > Hardcopy Teaching Resources > Fun Facts Resources).",
+            "Once you have read the story, show the Fun Fact on a large screen, or have an enlarged copy for the children to read with you and count the number of ‘re’ words.",
+            "Read the story again and invite children to tell their partner an answer to each of the quiz questions.  They can write a justification for their answer to one of the questions in the Fun Fact."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other text for children to read in a small group reading activity, following the separate lesson plan.",
+            "A suitable fun fact for readers at Rākau Plus level is ‘Quiz Time: Yes or No?’."
+          ]
+        }
+      ]
+    }
+  ]
+}

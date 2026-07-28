@@ -1,0 +1,749 @@
+{
+  "taumataId": "taumata2",
+  "taumata": "Taumata 2",
+  "week": "1",
+  "weekLabel": "Week 1",
+  "weeklyOverview": {
+    "teachingSummary": "This week introduces the ‘j’, and ‘th’ phonemes/graphemes as in ‘jog’ and ‘thud’ and ‘that’. All the short vowels are revised this week. You will develop vocabulary knowledge and retelling, recalling, and summarising skills during your reading of a quality children’s book. You will continue to link learning to reading and writing activities.",
+    "resources": [
+      "Target word cards: jog, jig, jab, jam, thin, thick, thud, that, them, this",
+      "Fun facts about Jam",
+      "Suggested readers to select from for small group reading: Wet Kai; Huhu in the Mud; Bug Hunt; Animals with Long Necks",
+      "Teaching phrase/kīwaha: Tō kerewa hoki (you are clever)"
+    ]
+  },
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "‘j’",
+      "day": "DAY 1",
+      "teachingSummary": "This lesson introduces the ‘j’ phoneme/grapheme, as in ‘jog’, and revises all the short vowel sounds. You will develop recall skills and elaborate on target vocabulary during the reading of your quality children’s book.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development with Book",
+          "objective": "Learning about new words, developing listening and oral narrative skills.",
+          "teacherScript": [
+            "DAY 1",
+            "“Haere mai tamariki mā (come here kids).”",
+            "Read the story: Use written prompts in the book to introduce and elaborate new vocabulary words.",
+            "Recall the story: Ask children to share something they remember from the story with a friend. Support children with limited oral language skills by using the story book pictures as prompts, e.g., open a page of the story and ask “what can we see on this page?” Encourage any verbal response and use language elicitation and feedback strategies to extend children’s language. You may like to draw attention to a Māori value that relates to this story. Use the kīwaha/teaching phrase “Tō kerewa hoki (you are clever)” to encourage students in discussion."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs.",
+          "teacherScript": [
+            "Grapheme knowledge: Introduce the new grapheme using the large letter card ‘j’. Tell children “this is the letter ‘j’ and it can make the /j/ sound”. Display the large lowercase letter ‘j’. “Jam starts with the /j/ sound. Let’s write the letter together. What sound does it make? /j/”.",
+            "“Let’s listen to some words that start with /j/”. Read through the target word cards, using the word in a short sentence and showing the children the word:",
+            "jog, I like to jog to the park.",
+            "jig, the dog did a jig.",
+            "jab, he gave her a jab with a stick.",
+            "jam, jam is delicious on toast.",
+            "Teaching Activity: Class Snap (5)",
+            "Explain to the class that you are going to say some words. When they hear a word that starts with a /j/ sound they should clap their hands (or put their hand up or point to the large letter card – whatever you prefer). Slowly read through a list of words, scattering the target words throughout.",
+            "Initial /j/ words: man, jog, jig, pen, jab, ted, jump, hut, juice, jam",
+            "Use the target word cards to draw attention to the print and the target letter, e.g., “this word says jog, /j-o-g/. Now let’s read the word jog together, /j-o-g/; jog.”",
+            "Segmenting and Blending: Encourage children to segment and blend words.",
+            "Teaching Activity: Personal Segmentation Boards",
+            "If necessary, first demonstrate the activity using a class Segmentation Board: Using a segmentation board on the whiteboard, segment target words and some additional words /j/ words with 4 or 5 phonemes using counter.  Say the word (e.g., jig), and then demonstrate how to segment the word into 3 phonemes by placing a token on the segmentation board to match each phoneme (e.g., “Listen for the sounds in jig: /j‐i‐g/” - represent each phoneme with a block or counter – “there are three sounds in jig”). After you’ve demonstrated a couple of words, invite the children to use their personal phoneme segmentation boards and either work together in pairs or individually to segment words you call out.  Choose one of the words you have segmented to write on the board using segmentation skills e.g., “I will write the word jump ‐ listen for the sounds as I write the word /j- u- m- p/. This word says jump''.",
+            "“Let’s read the word in a sentence:  I like to jump, I can jump high”",
+            "Suggested words for phoneme segmentation",
+            "2 phonemes:  jaw /j-aw/, jar /j-ar/",
+            "3 phonemes: jog, jig, jab, jam",
+            "4 phonemes: jump /j-u-m-p/; just /j-u-s-t/; junk /j-u-n-k/",
+            "5 phonemes:  joints /j-oi-n-t-s/; jumps /j-u-m-p-s/; jacket /j-a-ck-e-t/",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "On the board: Using the class whiteboard, complete a manipulation chain activity.",
+            "Draw 3‐4 large squares to use as spaces to write the letter/s (grapheme) that represent each phoneme in the word. Write the grapheme in each square, modelling the phoneme as you write, and start a manipulation chain, changing one sound each time. Encourage children to write the words on their own personal whiteboards as they work through the manipulation chain with you, demonstrating the correct answer on the whiteboard for children to check they have a match e.g., write ‘jog’ on the board in large squares, one letter per square. “On your whiteboards I want you to write ‘jog’. Now let’s write ‘jig’. Which sound changes? Now write ‘jig’ on your whiteboards.”",
+            "“That’s right, the middle sound changed so I’ll rub out the ‘o’ and replace it with a ‘i’. Now it says ‘jig’. Check your writing, does yours say ‘jig’ too?”",
+            "Continue modelling sound changes on the class whiteboard, as necessary, to support the children writing the chains on their personal whiteboards. Always explicitly draw attention to the letter, sound, and where the change in the word has happened. You may like to use a helper to rub out the letter and/or write new letters on the teacher whiteboard as you progress through the chain. Use consistent language as your work through the chain",
+            "Easier chain:",
+            "Draw up 3 phoneme boxes",
+            "This says jog,",
+            "If this says jog, make it say bog",
+            "If this says bog, make it say bag",
+            "If this says bag, make it say jag",
+            "If this says jag, make it say jug",
+            "If this says jug, make it say jig",
+            "If this says jig, make it say pig",
+            "If this says pig, make it say peg",
+            "If this says peg, make it say pet",
+            "If this says pet, make it say jet",
+            "Harder chains:",
+            "Draw up 4 phoneme boxes",
+            "This says just,",
+            "If this says just, make it say jest",
+            "If this says jest, make it say best",
+            "If this says best, make it say bet",
+            "If this says bet, make it say jet",
+            "If this says jet, make it jets",
+            "If this says jets, make it say jots",
+            "If this says jots, make it say jobs",
+            "If this says jobs, make it say job",
+            "Draw up 5 phoneme boxes",
+            "This says jolt, (j-o-l-t)",
+            "If this says jolt, make it say jolts (j- o- l- t- s)",
+            "If this says jolts, make it say bolts",
+            "If this says bolts, make it say bolt",
+            "If this says bolt, make it say bold",
+            "If this says bold, make is say sold",
+            "Aim for at least 10 sound changes over 1 or 2 chains"
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "jog",
+              "bog",
+              "bag",
+              "jag",
+              "jug",
+              "jig",
+              "pig",
+              "peg",
+              "pet",
+              "jet"
+            ],
+            [
+              "just",
+              "jest",
+              "best",
+              "bet",
+              "jet",
+              "jets",
+              "jots",
+              "jobs",
+              "job"
+            ],
+            [
+              "jolt",
+              "jolts",
+              "bolts",
+              "bolt",
+              "bold",
+              "sold"
+            ]
+          ]
+        },
+        {
+          "type": "segmenting",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Sound Practice",
+          "words": [
+            {
+              "word": "jaw",
+              "phonemes": [
+                "j",
+                "aw"
+              ]
+            },
+            {
+              "word": "jar",
+              "phonemes": [
+                "j",
+                "ar"
+              ]
+            },
+            {
+              "word": "jump",
+              "phonemes": [
+                "j",
+                "u",
+                "m",
+                "p"
+              ]
+            },
+            {
+              "word": "just",
+              "phonemes": [
+                "j",
+                "u",
+                "s",
+                "t"
+              ]
+            },
+            {
+              "word": "junk",
+              "phonemes": [
+                "j",
+                "u",
+                "n",
+                "k"
+              ]
+            },
+            {
+              "word": "joints",
+              "phonemes": [
+                "j",
+                "oi",
+                "n",
+                "t",
+                "s"
+              ]
+            },
+            {
+              "word": "jumps",
+              "phonemes": [
+                "j",
+                "u",
+                "m",
+                "p",
+                "s"
+              ]
+            },
+            {
+              "word": "jacket",
+              "phonemes": [
+                "j",
+                "a",
+                "ck",
+                "e",
+                "t"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "word-reveal",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Target Words",
+          "words": [
+            "man",
+            "jog",
+            "jig",
+            "pen",
+            "jab",
+            "ted",
+            "jump",
+            "hut",
+            "juice",
+            "jam"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Reading and spelling: Use your chosen activity to explicitly link the skill building activities (identifying phonemes, blending and segmenting words) to a reading or writing activity.",
+            "Teaching Activity: Find the Target Word",
+            "Level 2 Multiple choice",
+            "Place a mix of target words and other words that start with /j/ and have a short vowel sound in a line on the floor (word side facing up) (or place words on the white board). Select children to jump, walk, hop, or throw a bean bag onto the word you say. For children that need additional support, show them the target large letter card and ask them to find a word that starts with the target letter. Once words have been selected, ask children to think of a sentence using their word to tell their friend. Write a short sentence on the board for the class to read together, selecting phonetically regular words to use in the sentence wherever you can, e.g., words to write onto cards:",
+            "jig   jog   jam   jump   jet   jab  job   Jack   Jim",
+            "Extension: add words with morphemes to the line-up of words:",
+            "jumped   jump   jabs   jab   jogging   jog",
+            "Write up a sentence using phonetically regular words for the class to read together - for example:",
+            "Jim likes to jog to his job.",
+            "Jack likes jam on his toast.",
+            "The cat jumped when the vet gave him a jab.",
+            "Encourage re-reading for fluency.",
+            "Class read together",
+            "Fun facts about Jam: Consider reading the ‘Fun Facts about Jam’ together as a class using the TV screen. Support children’s decoding of regular words and draw children’s attention to print features like upper and lower case, punctuation marks etc… Discuss the fun facts together."
+          ]
+        },
+        {
+          "type": "word-reveal",
+          "title": "Link to Reading and Writing — Target Words",
+          "words": [
+            "jig",
+            "jog",
+            "jam",
+            "jump",
+            "jet",
+            "jab",
+            "job",
+            "jack",
+            "jim",
+            "jumped",
+            "jabs",
+            "jogging"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "‘th’",
+      "day": "DAY 2",
+      "teachingSummary": "This lesson introduces the ‘th’ grapheme, as in ‘thin’ and ‘thick’. You will develop summarising skills and revise target vocabulary during the reading of your quality children’s book.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development with Book",
+          "objective": "Learning about new words, developing listening and oral narrative skills.",
+          "teacherScript": [
+            "DAY 2",
+            "Summarise the story: Retell the story in summary form, using the pictures as prompts, be sure to include the pages with target vocabulary ‐ provide a definition of the word and use it in a sentence as per the post‐it note prompts.",
+            "Encourage children to help you retell the story. For example, “This is a story about _______. Let’s remember what happened at the start of the story” (summarise the beginning). “Then what happened?” Use appropriate pages from the story as you summarise. Support children with limited oral language skills by using the storybook pictures as prompts, e.g., open a page of the story and ask “what can we see on this page?” Encourage any verbal response and use language elicitation and feedback strategies to extend children’s language.  Use the kīwaha/teaching phrase “Tō kerewa hoki (you are clever)” to encourage students in discussion."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge:",
+            "Introduce the new grapheme using the large letter card ‘th’. Tell children “This is ‘th’ and it can make the /th/ sound. There are two different letters, but when we join them together, they make a new sound /th/. (Optional: “When two letters make one sound, it is called a digraph”).",
+            "“Thud starts with the /th/ sound. Let’s write the letters together. What sound do they make? /th/!”",
+            "“Let’s listen to some words that have the /th/ sound in them”. Read through the target word cards, using the word in a short sentence and showing the children the word:",
+            "thud, the rock went thud when I dropped it.",
+            "thick, this is a thick sandwich, full of jam.",
+            "thin, this is a thin stick.",
+            "that, pass me that book please.",
+            "them, can you see them in the playground?",
+            "this, this is my favourite toy.",
+            "Teaching Activity: Word Wizard",
+            "Generate words that start with the /th/ phoneme.",
+            "Display the /th/ grapheme card on the class board. Encourage children to think and share new words that begin with the /th/ grapheme. Write the suggested words on the board, read them together, and draw attention to the /th/ sound. Point to the /th/ grapheme card displayed and reinforce that these two letters come together to make the new sound /th/.",
+            "Ensure children are using the correct mouth position when saying the /th/ phoneme.",
+            "Segmenting and Blending: Encourage children to segment and blend words.",
+            "Teaching Activity Leaf Game",
+            "Invite children to sit in a semi-circle. Hide word cards that start with th (or end with th) under the leaves while the children shut their eyes. Invite one or two children at a time to stand up and select a leaf to look under. Support the child to read the word and then ask the class to segment the word into phonemes using their fingers to segment out and count the number of phonemes in the word (e.g., thud: “Listen for the sounds in thud: /th-u-d/” – hold up one finger for each phoneme - “thud ‐ there are three sounds in thud”). After you’ve demonstrated a couple of words, work together as a class to segment words and then blend together again. Choose one of the words you have segmented to write on the board using segmentation skills, e.g., “I will write the word thud ‐ listen for the sounds as I write the word /th-u-d/. This word says thud.”",
+            "Words to segment:",
+            "Three phonemes - target words: thin, thick, thud, that, them, this",
+            "Four phonemes – target words: throne /th-r-o-ne/; broth (as in a form of soup) /b-r-o-th/; think /th-i-n-k/; thrive /th-r-i-ve/; cloth /c-l-o-th/.",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain - Phoneme Manipulation",
+            "On the board: Using the class whiteboard, complete a manipulation chain activity.",
+            "Draw 3‐4 large squares to use as spaces to write the letter/s (grapheme) that represent each phoneme in the word. Write the grapheme in each square, modelling the phoneme as you write, and start a manipulation chain, changing one sound each time. Focus mostly on changes to the initial and final sounds in each word. Children should be writing the target words on their whiteboard as the teacher models the chain on the board. Ensure children write the new word before you demonstrate, so they don’t just copy what’s on the board.",
+            "Write ‘thin’ on the board in large squares, one sound per square. “This says ‘thin’, let’s make it say ‘thick’. Which letter should I rub out?”",
+            "“That’s right, we rub out the ‘n’ because the last sound changed. Let’s replace it with a ‘ck’. Now it says ‘thick’. Let’s make it say ‘pick’.”",
+            "Continue modelling sound changes on the class whiteboard as children write the chains on their whiteboards, as necessary. Always explicitly draw attention to the letter, sound, and where the change in the word has happened. You may like to use a helper to rub out the letter and/or write new letters in, or run this as a teacher‐led activity.",
+            "This says thin, make it say thick",
+            "If this says thick, make it say mick",
+            "If this says mick, make it say mack",
+            "If this says mack, make it say math",
+            "If this says math, make it say moth",
+            "If this says moth, make it say loth",
+            "If this says loth, make it say cloth",
+            "If this says cloth, make it say sloth",
+            "If this says sloth, make it say slot (remember to take away the th and write up a t)",
+            "If this says slot, make it say slop.",
+            "Easier chains: (short vowel sound revision)",
+            "thud > thad > thid > thin > think > thank > tank > tan > tin > thin",
+            "Harder chains:",
+            "moth > math > cath > cat > cot > clot > cloth > sloth > slot > slit",
+            "thick > thin > thid > thud > mud > mod > moth > roth > broth > froth",
+            "Aim for at least 2 manipulation chains with 10 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "thud",
+              "thad",
+              "thid",
+              "thin",
+              "think",
+              "thank",
+              "tank",
+              "tan",
+              "tin",
+              "thin"
+            ],
+            [
+              "moth",
+              "math",
+              "cath",
+              "cat",
+              "cot",
+              "clot",
+              "cloth",
+              "sloth",
+              "slot",
+              "slit"
+            ],
+            [
+              "thick",
+              "thin",
+              "thid",
+              "thud",
+              "mud",
+              "mod",
+              "moth",
+              "roth",
+              "broth",
+              "froth"
+            ],
+            [
+              "thin",
+              "thick",
+              "mick",
+              "mack",
+              "math",
+              "moth",
+              "loth",
+              "cloth",
+              "sloth",
+              "slot",
+              "slop"
+            ]
+          ]
+        },
+        {
+          "type": "segmenting",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Sound Practice",
+          "words": [
+            {
+              "word": "throne",
+              "phonemes": [
+                "th",
+                "r",
+                "o",
+                "ne"
+              ]
+            },
+            {
+              "word": "think",
+              "phonemes": [
+                "th",
+                "i",
+                "n",
+                "k"
+              ]
+            },
+            {
+              "word": "thrive",
+              "phonemes": [
+                "th",
+                "r",
+                "i",
+                "ve"
+              ]
+            },
+            {
+              "word": "cloth",
+              "phonemes": [
+                "c",
+                "l",
+                "o",
+                "th"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "word-reveal",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Target Words",
+          "words": [
+            "thin",
+            "thick",
+            "thud",
+            "that",
+            "them",
+            "this"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Reading and spelling: Use your chosen activity to explicitly link the skill building activities (identifying phonemes, blending and segmenting words) to a reading or writing activity.",
+            "Teaching Activity: Class Reading Together",
+            "Use one of the decodable texts or a book from previous weeks, as a class reading activity. Use a data projector, TV screen or print out the story in a large print form. Check the website for PowerPoint versions of the decodable texts to use on a big screen.",
+            "Draw children’s attention to the words that start with the target sounds.",
+            "Use phoneme segmenting and blending skills to practise decoding target words.",
+            "Read the story together and then select a teaching activity to use as a follow up.",
+            "Remember to help children integrate their phonological and morphological awareness skills with other text and meaning cues to help them read unfamiliar words."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 3,
+      "title": "‘th’ and ‘j’",
+      "day": "DAY 3",
+      "teachingSummary": "This lesson revises the ‘th’ and ‘j’ grapheme, as in ‘that’ and ‘jog’. You will develop recall skills and revise target vocabulary during the reading of your quality children’s book.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development with Book",
+          "objective": "Learning about new words, developing listening and oral narrative skills.",
+          "teacherScript": [
+            "DAY 3",
+            "Read the story: Use written prompts in the book to introduce and elaborate new vocabulary words.",
+            "Recall the story: Ask children to share something they remember from the story with a friend. Support children with limited oral language skills by using the storybook pictures as prompts, e.g., open a page of the story and ask “what can we see on this page?” Encourage any verbal response and use language elicitation and feedback strategies to extend children’s language.  Use the kīwaha/teaching phrase “Tō kerewa hoki (you are clever)” to encourage students in discussion."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge:",
+            "Revise Target Letter Sounds",
+            "Revise the two target sounds from this week – /th/ and /j/. Display the large letter cards and read through the target words, drawing attention to the first sound in the word, e.g., “this word says ‘jig’. Jig starts with a /j/ sound. The letter ‘j’ makes the /j/ sound”.",
+            "Teaching Activity: Sound Sort",
+            "Distribute /th/ and /j/ word cards to children to sort into piles depending on the word’s initial phoneme. Ask the children with word cards to read their word to the class. The class then needs to ‘sort’ the word by its first sound, choosing which large letter the card should go with. Once ‘sorted’, reinforce the grapheme-phoneme connection (i.e., match the first letter of the word on the card to the large letter). Read the words together, emphasising the initial /j/ and /th/ letter sounds.",
+            "Segmenting and Blending: Encourage children to segment and blend words.",
+            "Select either the leaves game activity or invite children to use their personal white boards",
+            "Teaching Activity: Leaves",
+            "Repeat leaf game activity from previous lesson with word cards under the large leaf cards. Have children take turns to choose a leaf, find the picture card underneath and segment the word out for a peer or the class to blend and say.  Model on the class segmentation board to provide extra support. For children who find this challenging, encourage them to identify the first sound in the word they find and then help them sound out the word.",
+            "Target words: jog, jig, jab, jam, thin, thick, thud, that, them, this",
+            "Add in other words with 3-4 phonemes with blends and short vowels – cloth, broth, think, thank, jump, just, junk",
+            "Or:",
+            "Personal segmentation boards",
+            "Use personal segmentation boards for children to segment the word with counters as you call out the word. Ensure children are saying each phoneme as they move each counter to represent the phoneme.",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "On the board: Using the class whiteboard, complete a manipulation chain activity.",
+            "Draw 3‐4 large squares to use as spaces to write the letter/s (grapheme) that represent each phoneme in the word. Write the grapheme in each square, modelling the phoneme as you write, and start a manipulation chain, changing one sound each time. Focus mostly on changes to the initial and final sounds in each word. Children should be writing the target words on their whiteboard as the teacher models the chain on the board. Ensure children write the new word before you demonstrate, so they don’t just copy what’s on the board.",
+            "Write ‘that’ on the board in large squares, one sound per square. “This says ‘that’, let’s make it say ‘mat’. Which sound should I rub out?",
+            "That’s right, we rub out the ‘th’ because the first sound changed. Let’s replace it with an ‘m’. Now it says ‘mat’. Let’s make it say ‘pat’.”",
+            "Draw attention to the vowel when it is the target vowel. For example: “this letter is ‘a’, in the word ‘pat’ it makes a short sound like this /a/. Listen to hear the short /a/ sound in the word ‘pat’”.  Sound out the word /p-a-t/.",
+            "Continue modelling sound changes on the class whiteboard as children write the chains on their whiteboards, as necessary. Always explicitly draw attention to the letter, sound, and where the change in the word has happened. You may like to use a helper to rub out the letter and/or write new letters in, or run this as a teacher‐led activity.",
+            "Build speed by recording class “bests” and trying to beat this in subsequent chains. This activity can be done with some children using their own whiteboard and writing each word in the chain.  You could write one chain on the board and ask children to read this back.",
+            "Easier chains:",
+            "hem > them > then > than > that > mat > met > bet > bat > that",
+            "thick > thin > than > then > ten > pen > pan > pat > that > cat",
+            "Harder chains:",
+            "than > that > hat > hit > bit > bet > bot > jot > jog > jug",
+            "hum > hem > them > rem > ren > then > thin > this > thick",
+            "Aim for at least 2 manipulation chains with 10 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "hem",
+              "them",
+              "then",
+              "than",
+              "that",
+              "mat",
+              "met",
+              "bet",
+              "bat",
+              "that"
+            ],
+            [
+              "thick",
+              "thin",
+              "than",
+              "then",
+              "ten",
+              "pen",
+              "pan",
+              "pat",
+              "that",
+              "cat"
+            ],
+            [
+              "than",
+              "that",
+              "hat",
+              "hit",
+              "bit",
+              "bet",
+              "bot",
+              "jot",
+              "jog",
+              "jug"
+            ],
+            [
+              "hum",
+              "hem",
+              "them",
+              "rem",
+              "ren",
+              "then",
+              "thin",
+              "this",
+              "thick"
+            ]
+          ]
+        },
+        {
+          "type": "word-reveal",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Target Words",
+          "words": [
+            "jog",
+            "jig",
+            "jab",
+            "jam",
+            "thin",
+            "thick",
+            "thud",
+            "that",
+            "them",
+            "this"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Reading and spelling: Use your chosen activity to explicitly link the skill building activities (identifying phonemes, blending and segmenting words) to a reading or writing activity.",
+            "Teaching Activity: Bingo",
+            "Use bingo boards from Week 7 of Taumata 1 as a revision of Taumata 1 phonic patterns.",
+            "Work with the whole class or a large group. Pass out the bingo boards to small groups of children and ask them to help each other identify the words on their board as you segment them. Segment a word. Ask children to blend the word as a group. If the word is on their bingo board, they can put a counter on the square. Repeat with other words from bingo boards until you have a winner. Aim to segment and find 6-8 words before a group wins.",
+            "E.g., “We are going to listen and look for the words on the bingo board. I’m going to segment the words out and you need to blend the sounds together to figure out the word. Let’s try one, /w-i-n-k/. What word have I said? Child blends the word ‘wink’. “Ka pai. Now we can put a counter on the word ‘wink’ on your bingo board. We are going to play until someone has crossed off 6 words on their bingo board”.",
+            "Optional Extension: Allow children to work in pairs or individually. Invite a child who needs practice at segmenting words to help you be the “bingo caller” and help the child segment the word for the class to guess the word."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 4,
+      "title": "‘j’ and ‘th’",
+      "day": "DAY 4",
+      "teachingSummary": "This lesson revises the phoneme/graphemes ‘j’ as in ‘jog’ and ‘th’ as in ‘thick’ and ‘this’. Revise all the short vowel sounds as you work with these words. You will develop summarising skills and revise target vocabulary during the reading of your quality children’s book.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development with Book",
+          "objective": "Learning about new words, developing listening and oral narrative skills.",
+          "teacherScript": [
+            "DAY 4",
+            "Summarise the story: Retell the story in summary form, using the pictures as prompts, be sure to include the pages with target vocabulary ‐ provide a definition of the word and use it in a sentence as per the post‐it note prompts.",
+            "Encourage children to help you retell the story. For example, “This is a story about _______. Let’s remember what happened at the start of the story” (summarise the beginning). “Then what happened?” Use appropriate pages from the story as you summarise. Support children with limited oral language skills by using the storybook pictures as prompts, e.g., open a page of the story and ask “what can we see on this page?” Encourage any verbal response and use language elicitation and feedback strategies to extend children’s language.  Use the kīwaha/teaching phrase “Tō kerewa hoki (you are clever)” to encourage students in discussion."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge:",
+            "Revise Target Letter Sounds",
+            "Bring children’s attention to all of this week's target sounds in target words (j, th and all short vowel sounds). Write the week’s target letter/s on the board (or use the large letter cards) and run through the word cards associated with that target sound. Emphasise the target sound in the word and link back to the large letter card or letter you’ve drawn on the board.",
+            "Teaching Activity: Sound Sort",
+            "Distribute word cards to children to sort depending on the word’s initial phoneme. Each child who has a word card takes a turn to read their word, while the rest of the class identify the first sound and ‘sort’ the card to its corresponding large letter. Once all word cards are sorted, read the words back as a class.",
+            "Segmenting and Blending: Encourage children to segment and blend words.",
+            "Teaching Activity: Segmentation Boards",
+            "Class Segmentation Board: Using a segmentation board on the whiteboard, segment target words and/or some words from a relevant story. Say the word (e.g., dog), and then demonstrate how to segment the word into phonemes by placing a token on the segmentation board to match each phoneme (e.g., “Listen for the sounds in thud: th-u-d” - represent each phoneme with a block or counter - “thud ‐ there are three sounds in thud.”). After you’ve demonstrated a couple of words, work together as a class to segment words and then blend together again. Choose one of the words you have segmented to write on the board using segmentation skills, e.g., “I will write the word thud ‐ listen for the sounds as I write the word /th-u-d/. This word says ’thud’.”",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "On the board: Using the class whiteboard, complete a manipulation chain activity.",
+            "Draw 3‐4 large squares to use as spaces to write the letter/s (grapheme) that represent each phoneme in the word. Write the grapheme in each square, modelling the phoneme as you write, and start a manipulation chain, changing one sound each time. Focus mostly on changes to the initial and final sounds in each word.",
+            "Write ‘than’ on the board in large squares, one sound per square. “This says ‘than’, let’s make it say ‘that’. Which letter should I rub out?”",
+            "“That’s right, we rub out the ‘n’ because the last sound changed. Let’s replace it with a ‘t’. Now it says ‘that’. Let’s make it say ‘hat’.”",
+            "Draw attention to the vowel when it is the target vowel. For example: “this letter is ‘a’, in the word ‘that’ it makes a short sound like this /a/. Listen to hear the short /a/ sound in the word ‘that’” Sound out the word /th-a-t/.",
+            "Continue modelling sound changes on the class whiteboard as children write the chains on their whiteboards, as necessary. Always explicitly draw attention to the letter, sound, and where the change in the word has happened. You may like to use a helper to rub out the letter and/or write new letters in, or run this as a teacher‐led activity.",
+            "Build speed by recording class “bests” and trying to beat this in subsequent chains. This activity can be done with some children using their own whiteboard and writing each word in the chain. You could write one chain on the board and ask children to read this back.",
+            "Easier chains:",
+            "jig > jag > jog > dog > dot > jot > jots > pots > spots",
+            "cloth > clot > lot > mot > moth > math > man > tan > ten > tenth",
+            "Harder chains:",
+            "bin > thin > think > thank > bank > tank > rank > lank > link > think",
+            "thin > then > them > hem > ham > hat > that > than > man > math",
+            "Aim for at least 2 manipulation chains with 10 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "jig",
+              "jag",
+              "jog",
+              "dog",
+              "dot",
+              "jot",
+              "jots",
+              "pots",
+              "spots"
+            ],
+            [
+              "cloth",
+              "clot",
+              "lot",
+              "mot",
+              "moth",
+              "math",
+              "man",
+              "tan",
+              "ten",
+              "tenth"
+            ],
+            [
+              "bin",
+              "thin",
+              "think",
+              "thank",
+              "bank",
+              "tank",
+              "rank",
+              "lank",
+              "link",
+              "think"
+            ],
+            [
+              "thin",
+              "then",
+              "them",
+              "hem",
+              "ham",
+              "hat",
+              "that",
+              "than",
+              "man",
+              "math"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Reading and spelling: Use your chosen activity to explicitly link the skill building activities (identifying phonemes, blending and segmenting words) to a reading or writing activity.",
+            "Teaching Activity: Sentence Builder",
+            "Model sentence building and reading sentences as a class.",
+            "E.g., Write “The jam is_____.” on the board. “We are going to write a sentence using the word ‘jam’. /j-a-m/. Jam starts with /j/”.",
+            "Have children provide suggestions for words to describe the jam (e.g., red, thick, yum, yuck). Choose a few of the suggestions to demonstrate segmenting and blending skills to sound out and write the target words.",
+            "Get children to decode the sentence, and then read it out together (e.g., “The jam is thick.”). Challenge the students by saying an incorrect word (e.g., saying “this” when the sentence says “thick”). Practise reading the sentence together a few times for fluency and accuracy.",
+            "Ensure children decode the target words in each sentence."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan.",
+            "Class read together: Revise ‘Fun Facts about Jam’ as a class read together activity supporting the children to decode regular words and draw their attention to print features."
+          ]
+        }
+      ]
+    }
+  ]
+}

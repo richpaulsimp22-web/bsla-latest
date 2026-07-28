@@ -1,0 +1,379 @@
+{
+  "taumataId": "taumata5",
+  "taumata": "Taumata 5",
+  "week": "6",
+  "weekLabel": "Week 6",
+  "weeklyOverview": {
+    "teachingSummary": "In the Oral Narrative section, children will gain practice at retelling the story focusing on the various skills previously taught. This week reviews words that have the long /e/ sound written as ‘ea’ and the ‘ur’ and ‘or’ medial sounds. The new morphology patterns are the prefixes ‘un-‘, ‘mid-‘, and ‘re-‘.",
+    "resources": [
+      "Teaching phrase/kīwaha: Tō kerewa hoki (you are clever)"
+    ]
+  },
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "The prefix ‘un-‘ (not, the opposite of)",
+      "day": "DAY 1",
+      "teachingSummary": "This lesson will introduce the prefix ‘un-‘ meaning not, or the opposite of.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning new words, developing knowledge of story elements",
+          "teacherScript": [
+            "DAY 1: Retelling stories",
+            "“Haere mai tamariki mā”",
+            "Contextualise: Read the story: Use written prompts in the book to introduce and elaborate new vocabulary words.  Place the story element cards on the whiteboard and point to these as you read through the story as appropriate.",
+            "Unpack (part): Ask some additional comprehension questions (literal and inferential). See example comprehension questions for selected books via this pathway: Rauemi|Resources>General Teaching Resources.",
+            "Reconstruct (part): Invite children to retell part of the story to their buddy.  You could focus their attention on one element of the story structure such as describing the story setting to their buddy or talk about what the problem was in the story, or discuss how the characters were feeling at the end of the story. Invite children to share their ideas with the class.",
+            "Use the kīwaha/teaching phrase “Tō kerewa hoki (you are clever)” to encourage students in discussion."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Phoneme Manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "Say, “In Taumata 4 we learnt how to write the long /ee/ sound.  Tell you partner which letters you can use to write this sound.”  There are lots of ways to write this sound, acknowledge each one. “One way we can write this sound is by using the letters ‘ea’.” Write this digraph on the board. Then say “Today we’re going to do two chains that use some words with ‘ea’ to make the long /e/ sound in the chain”.",
+            "Complete word chains using the wording from previous lessons, “if this says ___, spell ___”.",
+            "“See how quickly you can spell each word on your whiteboard”.",
+            "Prompt with vowels needed as necessary ‘ea’ or ‘ar’",
+            "Easier chain: bean > mean > morn > born > bean > beach > beat > beak > bark",
+            "Harder chain: (vowel prompts: ea, oa, oo) peach > preach > reach > roach > roam > room > broom > bream > breach > beach"
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "bean",
+              "mean",
+              "morn",
+              "born",
+              "bean",
+              "beach",
+              "beat",
+              "beak",
+              "bark"
+            ],
+            [
+              "peach",
+              "preach",
+              "reach",
+              "roach",
+              "roam",
+              "room",
+              "broom",
+              "bream",
+              "breach",
+              "beach"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Introduction of Target Pattern",
+            "Say, “In our next activity we will be using words that have an ‘un-‘ at the beginning of them. ‘Un’ at the beginning of a word means ‘not’.  ‘Un’ can also be called a ‘prefix’ because it goes onto the beginning of a word.” Write the word ‘well’ on the board and point to it. “Everyone show me what you would look like if you were well.” Children demonstrate using appropriate stance and facial expressions. Now put the ‘un’ prefix at the start of the word ‘well’ you have on the board.  “now let’s think about how you would look if you were ‘unwell’.  The ’un’ prefix means not well. It’s the opposite of being well. Another word for unwell is ‘sick’.  Show me what you would look like if you were unwell”.  Repeat with other words if necessary.",
+            "Target words - unwell, unable, unfair, unhappy unwilling unzipped",
+            "Write the target words on the MUBs and read through them together. “Clever reading. Let me tell you a sentence with the words ‘unable’ and ‘unwell’ in it”.  Place these two words out on the whiteboard and point to each word as you say the word in the sentence.",
+            "“I was unable to go to school yesterday because I was unwell. That means I was not (pointing to ‘un’) able to go to school yesterday because I was not (pointing to ‘un’) well.  That’s the way we can work out what words that start with ‘un’ mean”.",
+            "Teaching Activity: Word Sums for Morphemes (‘-un’ prefix)",
+            "Use the morphology grid (available on Learn) to break ‘un-‘ words into their parts. Refer to the words written on MUBs.  “Let’s look at these two words and see if we can break them into parts so that we see the base word and the prefix. Let's look at ‘unwell’. I can see two parts in this word ‘un’ and ‘well’. Let’s use our grid to write it.”",
+            "Model three chosen target words, getting children to repeat on their own board after each item. Then choose three more word sums for children to work in pairs or independently (with the teacher providing feedback).  If morphology grids are not available, children can use mini-whiteboards or their books.",
+            "When you have completed the word sums, discuss the meanings of each of the base words and ask the children, in pairs, to share a sentence using the ‘un-‘ prefix word.  Have some of the children share their sentences with the class."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Links to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Read the sentences together encouraging fluency and accuracy",
+            "I felt unwell so I stayed home from kura.",
+            "The sun started to beat down on my back so I unzipped my jacket.",
+            "I felt unhappy when my friend rushed in front of me to get her lunch.",
+            "Encourage the children to write their own sentences and share with a friend."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "The prefix ‘mid’ (the middle part or point)",
+      "day": "DAY 2",
+      "teachingSummary": "This lesson will introduce the prefix ‘mid’ meaning the middle part or point.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning new words, developing knowledge of story elements",
+          "teacherScript": [
+            "DAY 2: Retelling stories",
+            "Contextualise (whole): Summarise the story and include target vocabulary. Include descriptions in your summary about how the characters were thinking, feeling or speaking in the story.",
+            "Unpack (part) Word Study:",
+            "Choose one of the elaborated vocabulary targets from the story.  Select some or all of the vocabulary learning strategies below to deepen children’s understanding of the selected word.",
+            "Reconstruct (part) Invite children to use the target vocabulary in a sentence about the story and share it with their buddy."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Teaching Activity: Word Chain",
+            "Say, “In Taumata 4 we learnt how to write the /ur/ sound.  Tell you partner which letters you use to write this sound”.  There are a number of ways to write this sound, acknowledge each one. “Today we are going to practise using the letters ur to write the /ur/ sound”.",
+            "Use the wording from previous lessons, “if this says ___, spell ___”.",
+            "Easier chain: (vowel prompts: ur, ar) hurt > hurl > curl > curt > cut > but > burt > burn > barn > tarn > turn",
+            "Harder chain: (vowel prompst: oo, ur, o) boost > burst > burnt > burn > bur > blur > blurb > blob"
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "hurt",
+              "hurl",
+              "curl",
+              "curt",
+              "cut",
+              "but",
+              "burt",
+              "burn",
+              "barn",
+              "tarn",
+              "turn"
+            ],
+            [
+              "boost",
+              "burst",
+              "burnt",
+              "burn",
+              "bur",
+              "blur",
+              "blurb",
+              "blob"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Target Pattern: ‘mid-‘ (the middle part or point)",
+            "Say, “In our next activity we will be using words that have ‘mid-‘ at the beginning. We can also call ‘mid’ a ‘prefix’ because it goes onto the beginning of a word. If we put ‘mid’ before a base word, we are changing it to mean something that is the middle part or point. Let’s walk a little way together.  Let’s walk from one side of the classroom to the other”. Children walk with you. “Now let’s go back to where we were and just walk ‘midway’ across the classroom.  If we walk ‘midway’ across the classroom, we’ll just walk to the middle”.  Walk with the children to the middle of the room.  Repeat with other words if necessary.",
+            "Target words - midnight, midway, midair, midday, midwinter, midfield",
+            "Write the target words on MUBs and read through them together. Ask the children to tell a peer a sentence with one of the target words in it and then get them to share with the class.  If time is short, finish going through the list by telling the children sentences that contain the target words.",
+            "Teaching Activity: Word Sort",
+            "Write the following base words on MUBs: well, able, lucky, fair, happy, night, field, winter, day, way",
+            "Then write the prefixes ‘un’ and ‘mid’ on two additional MUBs.",
+            "Show the base words one at a time and say “I need you to help me decide whether I should put ‘un’ or ‘mid’ in front of this word to make a real word.  Please write the word with the prefix ‘un’ or ‘mid’ on your whiteboard”. Get children to show you their words, then put the correct MUBs together and use the word in a sentence to show its meaning."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Links to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Teaching Activity: Link to Reading and Writing",
+            "Writing: Play the game ‘beetle’. Hand out MUBs to pairs and say “I’m going to read a story aloud to you.  Every time you here a word with an ‘un’ or ‘mid’ prefix I want you to write it down on your MUB and then hold it up. I’m going to choose someone who has spelt the word correctly to come up and draw part of a beetle on the whiteboard.  We’ll need to draw the body, tail, six legs, and a head, so we’ll need to write down 9 words altogether.” Each time a child comes up to draw a beetle part, write the ‘un’ or ‘mid’ word on the board and talk about the spelling pattern you have used so that children who spelt it incorrectly can see how to spell it correctly.",
+            "Use the Fun Fact – ‘The Sleepover’ found via the following pathway: Rauemi|Resources>Tier 1 Teaching Resources>Taumata 5>Hardcopy Teaching Resources.",
+            "Once the beetle is completely drawn and the completed list of words is written on the board, read through the list of words together."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 3,
+      "title": "The prefix re- (again)",
+      "day": "DAY 3",
+      "teachingSummary": "This lesson will introduce the prefix ‘re-‘ meaning ‘again’.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 3: Retelling stories",
+            "“Haere mai tamariki mā”",
+            "Contextualise: Read the story: Use written prompts in the book to review and elaborate new vocabulary words. Point to the story structure elements as you read the story. Pause at various points in the story to discuss what the characters might have been thinking or feeling.",
+            "Reconstruct (part): Divide the children into groups and encourage them to discuss one aspect of the story structure (each group having a different focus to discuss). Encourage them to discuss how the characters might have been feeling or what they were thinking at different parts of the story. Invite someone from each group to share their ideas."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Phoneme Manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "Say, “In Taumata 4 we learnt how to write the /or/ sound. Today we are going to use ‘or’ to write /or/.” Write this digraph on the board. Then say “Today we’re going to do two chains with the /or/ sound.  See how quickly you can write these words on your whiteboard”.",
+            "Use the wording from previous lessons, “if this says ___, spell ___”.",
+            "Easier chain: (vowel prompts: or, a, ar) for > ford > cord > corn > born > ban > dan > dam > dorm > form",
+            "Harder chain: (vowel prompts: or, a, ea) form > fort > short > port > sport > spat > stat > stort > snort > snork > stork > pork > peak > beak > beat > bort > born > corn > scorn"
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "for",
+              "ford",
+              "cord",
+              "corn",
+              "born",
+              "ban",
+              "dan",
+              "dam",
+              "dorm",
+              "form"
+            ],
+            [
+              "form",
+              "fort",
+              "short",
+              "port",
+              "sport",
+              "spat",
+              "stat",
+              "stort",
+              "snort",
+              "snork",
+              "stork",
+              "pork",
+              "peak",
+              "beak",
+              "beat",
+              "bort",
+              "born",
+              "corn",
+              "scorn"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Target Pattern: ‘re-‘ meaning ‘again’",
+            "Say, “In our next activity we will be using words that have a ‘re-‘ at the beginning of them. ‘Re’ is also called a ‘prefix’ because it goes onto the beginning of a word. If we put ‘re’ before a base word, we are changing it to mean something that is done again. Let’s all do three star jumps”. Children do them with you. “Now let’s redo those three star jumps”. Children do three star jumps with you again.  “If we ‘redo’ something, we do it again.  That’s what the prefix ‘re’ means – it means ‘again’”.  Repeat with more examples if necessary.",
+            "Target words - redo, refill, replay, reheat, rewrite, reuse",
+            "Write the target words on the MUBs and read through them together. “Clever reading. Now turn to your partner and see if you can use these words in a sentence.  Remember the prefix ‘re’ means to do again”.  Ask pairs to share their sentences with the class. Generate sentences yourself if time is tight.",
+            "Teaching Activity: Spelling Bingo With Numbers",
+            "Use the following words: redo, refill, replay, reheat rewrite, reuse, unwell, unable, midair, midday, unhappy, midfield.",
+            "The teacher or children write the 12 words onto the MUB boards. The teacher numbers them 1-12.",
+            "Children choose six words to write on their Bingo whiteboard.  Either a child or the teacher pulls the laminated numbers 1-12 out of a container.  The numbered word that matches the card is taken off the board and read out (either by a child or the teacher).  Children who have written that word on their board cross it out.  Ask one of the children who cross out the word to use it in a sentence. First pair to cross off all 6 words wins.",
+            "Extension: Rather than supplying the words, hand out the MUBs and ask children to write down a word with a ‘un-‘, ‘mid-‘, or ‘re-‘ suffix."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Links to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity",
+          "teacherScript": [
+            "Teaching Activity: Sentence writing",
+            "Write the words ‘unable’, ‘midnight’ and ‘redo’ up on the board and support children to decode them. Draw their attention to the meaning of the three prefixes.",
+            "Say, “We’re going to look at some sentence starters that have these words in them.  We’ll read these sentences together one at a time and then you can have a turn at finishing the sentence”. Write the following sentence starters on the board (or show them digitally – resource available in the Taumata 5 Resources):",
+            "The kiwi was unable to………",
+            "At midnight the dog started to------",
+            "The boy had to redo his homework because……..",
+            "Hand out MUBs to pairs and ask them to finish the first sentence by writing an ending.  Children can share their sentence ending with another pair while they wait for everyone to finish.  Select one ending and place it with the sentence beginning. Read the sentence together.  If time permits, repeat with sentences 2 and 3."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other reader for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 4,
+      "title": "Teacher Planning",
+      "day": "DAY 4",
+      "teachingSummary": "",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 4: Retelling stories",
+            "Contextualise:  Summarise the story: Use written prompts in the book to review and elaborate new vocabulary words.",
+            "Reconstruct: Invite children to retell the story to their buddy and encourage them to include how the characters were thinking or feeling in their story retell. Prompt as necessary with the narrative story structure cards to prompt their retells.",
+            "Extend: to other curricular activities in the day. Invite children in from another class to listen to some of the children’s story retells at another time of the day or encourage children to act out their story retell during a drama activity or to write their story retell during a writing activity."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Phoneme Manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "Revise previously taught patterns.",
+            "Complete chains using the wording from previous lessons, “if this says ___, spell ___”."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Teaching Activity:",
+            "Repeat a favourite activity from previous weeks to revise ‘un-‘, ‘mid-‘, ‘re-‘.",
+            "E.g., Beetle game, Memory game or Word Bingo game or use the morphology grid to revise target words."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Links to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Teaching Activity: Sentence reading and writing",
+            "Write three sentences using words with ‘un-‘, ‘re-‘, ‘mid-‘ prefixes. Encourage children to read the sentences together with accuracy and fluency. Reread for fluency as necessary. Invite children to read the sentences aloud."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    }
+  ]
+}

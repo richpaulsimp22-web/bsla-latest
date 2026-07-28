@@ -1,0 +1,404 @@
+{
+  "taumataId": "taumata3",
+  "taumata": "Taumata 3",
+  "week": "3",
+  "weekLabel": "Week 3",
+  "weeklyOverview": {
+    "teachingSummary": "This lesson introduces the split vowel digraph ‘u-e’ as in ‘cute’. You will revise all 6 story structure elements of ‘character’, ‘setting’, ‘problem’, ‘plan’, ‘action’ and ‘ending’ during the reading of your quality children’s book. Complete the Morphological Awareness and Orthographic Patterns activity focused on sentence reading.",
+    "resources": [
+      "story structure element cards",
+      "target word cards (u-e and e-e words)",
+      "Taumata 3, Week 4 bingo boards",
+      "Fly to the Moon",
+      "segmentation boards (from base kete)",
+      "Loaded sentences",
+      "Taumata 3, Week 3 Crossword",
+      "personal whiteboards and markers",
+      "tape or chalk",
+      "Suggested readers: Use loaded sentences available on Learn."
+    ]
+  },
+  "lessons": [
+    {
+      "lessonNumber": 2,
+      "title": "‘e-e’",
+      "day": "DAY 2",
+      "teachingSummary": "This lesson introduces the split vowel digraph ‘e-e’ as in ‘Pete’. You will teach the concept of emotional states/feelings of characters during your reading of the shared book. Complete the Morphological Awareness and Orthographic Patterns activity focused on building words with the e-e digraph.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Grammar with Book",
+          "objective": "Learning new words, developing knowledge of story elements",
+          "teacherScript": [
+            "DAY 2",
+            "Use the kīwaha “Katahi na te tamaiti mohio, ko koe!” (What a clever child you are!) throughout the lesson.",
+            "Contextualise (whole): summarise the story briefly as a whole using the six story elements. Place the story structure element word cards on the whiteboard and point to these words as you summarise the story. Use vocabulary elaboration for the book’s target vocabulary when discussing the characters, setting, problem, plan, actions and ending.",
+            "Unpack (part): Use your book to teach the concept of emotional states/characters’ emotions.",
+            "Example of prompts to teach emotional states/characters’ emotions/feelings are below:",
+            "Write the word feelings on the board.",
+            "“This word says feelings. This word has the base word ‘feel’ (/f-ee-l/), the suffix ‘ing’ (/i-ng/) and the suffix ‘s’; this word says feelings. Let’s sound this word out together (support the children to decode the word). In the stories we read, we learn about the characters’ feelings. In our story, (character) felt…..when…..Then, in another part of the story, (character) felt….when...”",
+            "“Let’s look through the book and find out about the characters’ feelings at different times in the story.” Flick through the book and stop at different time points to discuss how the characters felt. You might need to infer the characters’ feelings if these are not explicitly mentioned in the story.",
+            "Please note: emotional states/characters’ emotions are not a discrete story structure element in themselves; however, we know that by teaching this language and using it in story retells, we can support the development of children’s story structure knowledge. In some studies, emotional states/characters’ emotions have been positively associated with reading comprehension scores."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Introduce the target sound ‘e-e’.",
+            "“Our sound today has two letters that make only one sound” (you could remind the children that we call this a split digraph). “Here are ‘e’ and ‘e,’ that together make the long /e/ sound” (say name of the letter ‘e’). “We have a gap between the letters because we put another letter in the middle. Let’s look at some words where the long /e/ sound is created by a split digraph.”",
+            "Read through some of the target words: Pete, these, theme, eve.",
+            "Use the words in a short sentence to reinforce their meaning.",
+            "Pete. My cat’s name is Pete.",
+            "These. These are my shoes.",
+            "Theme. The theme for the dress up is fairies and pirates.",
+            "Eve. On Christmas eve I can barely sleep!",
+            "Segmenting and Blending: Encourage children to segment and blend words.",
+            "Teaching Activity: Leaves",
+            "Cards to use: Pete, these, theme, eve, not, note, shin, shine",
+            "Hide the target word cards from this week and previous weeks under leaves. Children take turns to lift up a leaf and find a word card. They will segment the word for the class to blend together and guess. Support as necessary, highlighting the vowel sound in each word.",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "On the board: Using the class whiteboard, complete a manipulation chain activity.",
+            "Write the starting word on the board. Encourage children to write the words on their own personal whiteboards as you work through the manipulation chain with you demonstrating the correct answer on the whiteboard for children to check they have a match e.g., write ‘eve’ on the board in large squares, one letter per square. “On your whiteboards I want you to write ‘eve’. Now let’s write ‘neve’. Check your writing, does yours say ‘neve’ too?”",
+            "Continue modelling the new word on the class whiteboard as necessary to support children write the chains on their personal whiteboards. Always explicitly draw attention to the letter, sound, and where the change in the word has happened. Use consistent language as your work through the chain.",
+            "Use consistent language as you work through the chains.",
+            "For example:",
+            "This says eve,",
+            "If this says eve, spell neve",
+            "If this says neve, spell nev",
+            "Chain example:",
+            "eve > neve > nev > net > pet > pete > thete > these > theme > them > em",
+            "Aim for at least 1 manipulation chain with 10 sound changes in each chain"
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "eve",
+              "neve",
+              "nev",
+              "net",
+              "pet",
+              "pete",
+              "thete",
+              "these",
+              "theme",
+              "them",
+              "em"
+            ]
+          ]
+        },
+        {
+          "type": "word-reveal",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Target Words",
+          "words": [
+            "pete",
+            "these",
+            "theme",
+            "eve"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Teaching Activity: Word Building",
+            "Hand out whiteboards to pairs of children. Tell them you are going to say a long word with the long /e/ sound in it. As a pair, they are going to work together to write the word on their whiteboard, sounding out each part as they go.",
+            "Once everyone has written their word, they turn their whiteboard to face the teacher and she picks one to come and show the class. The teacher can model the sounding out of the word on the student whiteboard, or on the class whiteboard. If required, children correct their spelling of the word. Repeat with remaining words.",
+            "Words to build: concrete, compete, athlete, complete, caprese"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing: Class Read Aloud",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Reading and spelling: Use your chosen activity to explicitly link the skill building activities to a reading or writing activity.",
+            "Teaching Activity: Class Read Aloud",
+            "Use the loaded sentences provided on Learn, as a class reading activity. Use a data projector, TV screen or print out the story in a large print form. Check the website for PowerPoint versions of the decodable texts to use on a big screen.",
+            "Draw children’s attention to the words that include the target orthographic pattern/s.",
+            "Use phoneme segmenting and blending skills to practice decoding target words.",
+            "Draw attention to print concepts as appropriate.",
+            "Remember to help children integrate their phonological and morphological awareness skills with other text and meaning cues to help them read unfamiliar words.",
+            "Download the loaded sentence PowerPoint from Learn: Resources>Teaching Resources>Taumata 3<Online Teaching Resources>Week 3 Loaded Sentences"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 3,
+      "title": "‘e-e’ and ‘u-e’’",
+      "day": "DAY 3",
+      "teachingSummary": "This lesson revises the phoneme/graphemes ‘e-e’ as in ‘Pete’ and ‘u-e’ as in ‘cute’. You will revise all 6 story grammar elements of ‘character’, ‘setting’, ‘problem’, ‘plan’, ‘action’ and ‘ending’ during the reading of your quality children’s book. Complete the Morphological Awareness and Orthographic Patterns activity focused on all split digraphs taught so far this taumata.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Grammar with Book",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 3",
+            "Use the kīwaha “Katahi na te tamaiti mohio, ko koe!” (What a clever child you are!) throughout the lesson.",
+            "Contextualise: Read the story; Place the story structure element word cards on the whiteboard and point to these words as you summarise the story. Use vocabulary elaboration for the book’s target vocabulary as prompted."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Revise this week’s target sounds: ‘e-e’ and ‘u-e’.",
+            "“Our sounds this week have two letters that make only one sound” (you could tell the children that we call this a split digraph.) Display one of the target words of each sound and demonstrate how to read the word.",
+            "Teaching Activity: Centre Line",
+            "Draw a line down the middle of the classroom and place something to represent short and long on either side of the line. Have children stand in the middle and listen carefully as you read out the target words. The children move (e.g., hop, jump) to the side of the room that is linked to the word you say – in this case, either a short or long vowel word. Write the word on the board after you have read it, making a list of short and long /e/ words.",
+            "Word List: pet (short), these (long), eve (long), men (short), theme (long), pete (long), get (short), let (short), sleep (long).",
+            "Segmenting and Blending: Encourage children to segment and blend words.",
+            "Teaching Activity: Individual Segmentation Boards",
+            "Support children to use individual segmentation boards and segment out target words. Read out the target word, e.g., “/s-t-e-p/, this says ‘step’”. The children drag a token down from the larger square on their individual board to the smaller squares – one for each sound. Once segmented, blend the sounds together to read the word, e.g.,“/s-t-e-p/, and what does it say? step!” Children then hold up their fingers to show the numbers of sounds in the word. Demonstrate on a main teacher segmentation board as required. Choose one of the words you have segmented to write on the board using segmentation skills e.g., “I will write the word ‘step’ ‐ listen for the sounds as I write the word, /s-t-e-p/. This word says ‘step’”.",
+            "Include a mix of easier and harder words.",
+            "E.g., Listen for short vowels first",
+            "Easier words to segment: /s-t-e-p/; /l-e-p-t/;",
+            "Harder words to segment: /ch-e-ss/; /s-l-e-p-t/; /t-r-e-n-d/",
+            "Then segment words with a range of long vowels",
+            "/s-t-ee-p/, /th-ee-s/ (these); /ee-v/ (eve); /m-ee-t/; /ch-ee-s/ (cheese)",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "On the board: Using the class whiteboard, complete a manipulation chain activity.",
+            "Write the starting word on the board. Encourage children to write the words on their own personal whiteboards as you work through the manipulation chain with you demonstrating the correct answer on the whiteboard for children to check they have a match e.g., write ‘mute’ on the board in large squares, one letter per square. “On your whiteboards I want you to write ‘mute’. Now let’s write ‘cute’. Now write ‘cute’ on your whiteboards. Check your writing, does yours say ‘cute’ too?”",
+            "Continue modelling the new word on the class whiteboard as necessary to support children write the chains on their personal whiteboards. Always explicitly draw attention to the letter, sound, and where the change in the word has happened. Use consistent language as your work through the chain.",
+            "Use consistent language as you work through the chains.",
+            "For example:",
+            "This says mute,",
+            "If this says mute, spell cute",
+            "If this says cute, spell lute",
+            "Easier chain: mute > cute > lute > lut > hut > hug > hut > cut > cute > cut",
+            "Harder chain: these > theme > eme > me > met > mut > mute > muse > fuse",
+            "Aim for at least 2 manipulation chains with 10 sound changes in each chain"
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "mute",
+              "cute",
+              "lute",
+              "lut",
+              "hut",
+              "hug",
+              "hut",
+              "cut",
+              "cute",
+              "cut"
+            ],
+            [
+              "these",
+              "theme",
+              "eme",
+              "me",
+              "met",
+              "mut",
+              "mute",
+              "muse",
+              "fuse"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Teaching Activity: Word Bingo",
+            "Work with the whole class or a large group. Pass out the Taumata 3, Week 4 bingo boards to small groups of children and ask them to help each other identify the words on their board as you segment them. Segment a word. Ask children to blend the word as a group. If the word is on their bingo board, they can put a counter on the square. Repeat with other words from bingo boards until you have a winner. Aim to segment and find 6-8 words before a group wins. E.g., “I am going to sound out a word and you are going to look for it on your bingo boards. Listen as I sound out the word: /c-ue-t/. What word did I sound out? (children say ‘cute’). If ‘cute’ is on your bingo board you can cover it with a counter”.",
+            "Optional Extensions: Allow children to work in pairs or individually. Invite a child who needs practice at segmenting words to help you be the “bingo caller” and help the child segment the word for the class to guess the word."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Reading and spelling: Use your chosen activity to explicitly link the skill building activities to a reading or writing activity.",
+            "Teaching Activity: Sentence Writing",
+            "Using selected target words from this week, encourage children to choose one and write a short sentence containing this word on their personal whiteboard. They might like to do this activity in pairs, working together to construct and then write their short sentence. Have children read their sentences out and write a list of the target words used on the board.",
+            "You may need to model constructing a short sentence on the board first. Use simple, decodable words and ‘think alouds’ to demonstrate the process of writing a sentence.",
+            "For example:",
+            "Choose the target word.",
+            "Think of the sentence in your head",
+            "Start writing the sentence, sounding out each word as you go",
+            "Check back once written – does it say what I want it to? Have a used a capital letter and a full stop?",
+            "Suggested target words: cute, cube, tube, these, pete"
+          ]
+        },
+        {
+          "type": "word-reveal",
+          "title": "Link to Reading and Writing — Target Words",
+          "words": [
+            "cute",
+            "cube",
+            "tube",
+            "these",
+            "pete"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan.",
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan.",
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan.",
+            "Taumata 3",
+            "Week 3",
+            "Lesson 4",
+            "Revision of ’e-e’ and ‘u-e’"
+          ]
+        },
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 4",
+            "Use the kīwaha “Katahi na te tamaiti mohio, ko koe!” (What a clever child you are!) throughout the lesson.",
+            "Contextualise (whole): summarise the story as a whole using the story elements. Place the story structure element word cards on the whiteboard and point to these words as you summarise the story. Use vocabulary elaboration for the book’s target vocabulary when discussing the characters, setting, problem, plan and ending.",
+            "Unpack (part): use ‘wh’ questions for the characters’ feelings and other story elements. Break the story into manageable chunks, ensuring opportunities for children to practice each story element using full sentences (see resource on LEARN for examples).",
+            "Reconstruct (whole): reconstruct the story as a class using the story structure elements as a guide. You could pass one story element word card to differing pairs or small groups of children. Each group could be asked to retell that part of the story in the correct order. Ask children to ‘act out’ their story element so they can demonstrate how the feelings of the characters in the story."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Revise this week’s target sounds: ‘e-e’ and ‘u-e’.",
+            "“Remember our sounds this week have two letters that make only one sound” (you could tell the children that we call this a split digraph.) Display one of the target words of each sound and demonstrate how to read the word.",
+            "Teaching Activity: Fly to the Moon",
+            "Use ‘u-e’ and ‘e-e’ target word cards.",
+            "Hide the ‘u-e’ and ‘e-e’ words under stars, and have some stars with nothing under them. Have children take turns looking under a star. If they find a ‘u-e’ card they ‘fly’ it to the moon (sitting on the whiteboard) and then they read the word out. If they find an ‘e-e’ card they can ‘zoom’ it to a star (also sitting on the whiteboard). The teacher and the rest of the children write the word on their whiteboards.",
+            "Segmenting and Blending: Encourage children to segment and blend words.",
+            "Teaching Activity: Individual Segmentation Boards",
+            "Support children to use individual segmentation boards and segment out target words. Read out the target word, e.g., “/c-u-t/, this says ‘cut’”. The children drag a token down from the larger square on their individual board to the smaller squares – one for each sound. Once segmented, blend the sounds together to read the word, e.g., “/c-u-t/, and what does it say? cut!” Children then hold up their fingers to show the numbers of sounds in the word. Demonstrate on a main teacher segmentation board as required. Choose one of the words you have segmented to write on the board using segmentation skills e.g., “I will write the word ‘cut’ ‐ listen for the sounds as I write the word, /c-u-t/. This word says ‘cut’''.",
+            "Include a mix of easier and harder words.",
+            "Easier words to segment: /c-u-t/; /p-e-t/; /p-l-u-ck/",
+            "Harder words to segment: /p-l-u-m-p/; /s-p-ee-d/; /th-ee-s/ (these); /t-r-ee-s/",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "On the board: Using the class whiteboard, complete a manipulation chain activity.",
+            "Write the starting word on the board. Encourage children to write the words on their own personal whiteboards as you work through the manipulation chain with you demonstrating the correct answer on the whiteboard for children to check they have a match e.g., write ‘fute’ on the board in large squares, one letter per square. “On your whiteboards I want you to write ‘fute’. Now let’s write ‘flute’. Now write ‘flute’ on your whiteboards. Check your writing, does yours say ‘flute’ too?”",
+            "Continue modelling the new word on the class whiteboard as necessary to support children write the chains on their personal whiteboards. Always explicitly draw attention to the letter, sound, and where the change in the word has happened. Use consistent language as your work through the chain.",
+            "Use consistent language as you work through the chains.",
+            "For example:",
+            "This says mat,",
+            "If this says mat, spell mate",
+            "If this says mate, spell mite",
+            "Easier chains:",
+            "mat > mate > mite > mit > pit > pat > rat > rate > late > lite",
+            "fute > flute > lute > cute > cube > cub > cut > nut > not > note > tote",
+            "Harder chains:",
+            "shine > shin > tin > tim > time > tame > take > lake > like > hike",
+            "cute > cut > cub > cube > tube > tune > rune > run",
+            "Aim for at least 2 manipulation chains with 10 sound changes in each chain"
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "mat",
+              "mate",
+              "mite",
+              "mit",
+              "pit",
+              "pat",
+              "rat",
+              "rate",
+              "late",
+              "lite"
+            ],
+            [
+              "fute",
+              "flute",
+              "lute",
+              "cute",
+              "cube",
+              "cub",
+              "cut",
+              "nut",
+              "not",
+              "note",
+              "tote"
+            ],
+            [
+              "shine",
+              "shin",
+              "tin",
+              "tim",
+              "time",
+              "tame",
+              "take",
+              "lake",
+              "like",
+              "hike"
+            ],
+            [
+              "cute",
+              "cut",
+              "cub",
+              "cube",
+              "tube",
+              "tune",
+              "rune",
+              "run"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Teaching Activity: Crosswords",
+            "Download the crossword template for Taumata 3, Week 3.",
+            "Create a simple crossword in which the answers are words with short and long /u/ and /e/ vowel sounds. Read (or support the children to read) the clues and ask them to tell you the word. Write the word (or support children to write the word) into the crossword on the whiteboard (example below). Use phoneme segmentation skills as you sound out the word when writing into the crossword squares. After sufficient modelling, children could do this as individuals or in pairs.",
+            "Clues and answers:"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing: Class Read Aloud",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Teaching Activity: Class Read Aloud",
+            "Use the loaded sentences provided on Learn to practice reading words with the target pattern. Draw attention to the target orthographic patterns and print concepts as appropriate.",
+            "Download the loaded sentence PowerPoint from Learn: Resources>Teaching Resources>Taumata 3<Online Teaching Resources>Week 3 Loaded Sentences"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    }
+  ]
+}

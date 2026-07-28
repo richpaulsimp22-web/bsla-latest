@@ -1,0 +1,17 @@
+import { useState } from 'react';
+import HomeScreen from './components/HomeScreen';
+import LessonPlayer from './components/LessonPlayer';
+
+export default function App() {
+  const [selection, setSelection] = useState(null);
+
+  return (
+    <div className="app-shell">
+      {selection ? (
+        <LessonPlayer selection={selection} onHome={() => setSelection(null)} />
+      ) : (
+        <HomeScreen onBegin={setSelection} />
+      )}
+    </div>
+  );
+}

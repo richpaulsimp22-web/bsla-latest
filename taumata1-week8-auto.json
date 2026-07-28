@@ -1,0 +1,394 @@
+{
+  "taumataId": "taumata5",
+  "taumata": "Taumata 5",
+  "week": "7",
+  "weekLabel": "Week 7",
+  "weeklyOverview": {
+    "teachingSummary": "In the Oral Narrative section, children will practice retelling stories focusing on using various skills acquired in earlier lessons. The lessons focus on the use of adjectives in story retells. The new morphology patterns are the suffixes ‘-ful’ and ‘-est’.",
+    "resources": [
+      "Teaching phrase/kīwaha: Ka pai tō pānui (good reading)"
+    ]
+  },
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "The suffix ‘-ful’ (full of, characterised by, amount contained)",
+      "day": "DAY 1",
+      "teachingSummary": "This lesson will introduce the suffix ‘-ful’ meaning full of, characterised by, amount contained.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning new words, developing knowledge of story elements",
+          "teacherScript": [
+            "DAY 1: Retelling stories",
+            "“Haere mai tamariki mā”",
+            "Contextualise: Read the story: Use written prompts in the book to introduce and elaborate new vocabulary words.  Place the story element cards on the white board and point to these as you read through the story as appropriate.",
+            "Unpack (part): Ask some additional comprehension questions (literal and inferential). See example comprehension questions for selected books on Learn via this pathway: Rauemi|Resources>Year 2 Teaching Resources.",
+            "Re construct (part): Invite children to retell part of the story to their buddy. Focus their attention on the use of adjectives by asking them to describe one element of the story structure such as describing the characters, or describing the story setting to their buddy. Prompt with some adjectives from the story and write them on the board to help the children think about these words as they describe part of the story to their buddy.",
+            "Use the kīwaha/teaching phrase “Ka pai tō pānui” (good reading) throughout the lesson."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Phoneme Manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "Revision of words with initial and final blends",
+            "Complete chains using the wording from previous lessons, “if this says ___, spell ___”.  Segment the words by phonemes to prompt children as necessary.",
+            "Easier chain: flash > lash > lad > land > lend > blend > blond > blund > blunt",
+            "Harder chain: strict > struct > struck > strick > trick > track > tran > train > brain > brin > bran > brand"
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "flash",
+              "lash",
+              "lad",
+              "land",
+              "lend",
+              "blend",
+              "blond",
+              "blund",
+              "blunt"
+            ],
+            [
+              "strict",
+              "struct",
+              "struck",
+              "strick",
+              "trick",
+              "track",
+              "tran",
+              "train",
+              "brain",
+              "brin",
+              "bran",
+              "brand"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Introduction of Target Pattern",
+            "Say, “Earlier we’ve talked about words that have an ‘-ed’ ending. We can also call word endings a ‘suffix’. Today we’re going to talk about a different suffix, a different word ending, ‘-ful’. If we put ‘-ful’ onto a base word, we are changing it to mean it is full of something. Here’s a colour” draw a coloured in dot on the white board and write the word ‘colour’ underneath. “Now I’m going to make it colourful. Add the suffix ‘–ful’ and underline it, draw other coloured dots around it. That’s what it means when we put the suffix ‘–ful’ (pointing to suffix) on the end of a base word.  The other thing that happens when we add the suffix ‘–ful’ is that we turn the word into an adjective! Magic isn’t it – we turn the word into a describing word!”",
+            "Target words - colourful, careful, powerful, cheerful, graceful, faithful",
+            "Write the target words on the MUBs and read through them together. “Clever reading. Let me tell you a sentence with the word ‘careful’ in it – The careful baboon carried the man’s backpack.  The word ‘careful’ is an adjective that means ‘full of care’”.",
+            "Teaching Activity: Word Sums for Morphemes (‘-ful’ suffix)",
+            "Use the morphology grid (available on Learn) to break ‘ful’ words into their parts. Refer to the words written on MUBs.  “Let’s look at these two words and see if we can break them into parts so that we see the base word and the suffix. Let's look at ‘careful’. I can see two parts in this word ‘care’ and ‘ful’. Let’s use our grid to write it.”",
+            "Model three chosen targets words, getting children to repeat on their own board after each item. Then choose three more word sums for children to work in pairs or independently (with the teacher providing feedback).  If morphology grids are not available, children can use mini-whiteboards or their books.",
+            "When you have completed the word sums, discuss the meanings of each of the base words and ask the children, in pairs, to share a sentence using the ‘-ful‘ suffix word.  Have some of the children share their sentences with the class."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Links to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Teaching Activity: Link to Reading and Writing",
+            "Writing: Play the game ‘beetle’. Hand out MUBs to pairs and say “I’m going to read a story aloud to you.  Every time you hear a word with an ‘-ful’ suffix I want you to write it down on your MUB and then hold it up. I’m going to choose someone who has spelt the word correctly to come up and draw part of a beetle on the whiteboard.  We’ll need to draw the body, tail, six legs, and a head, so we’ll need to write down 9 words altogether.” Each time a child comes up to draw a beetle part, write the ‘-ful’ word on the board and talk about the spelling pattern you have used so that children who spelt it incorrectly can see how to spell it correctly.",
+            "Use the ‘Animals and Nature’ Fun Fact (available on Learn via the following pathway - Rauemi|Resources>Tier 1 Teaching Resources>Taumata 5>Hardcopy Teaching Resources).  Ask children to come up with extra examples to fill in the 9 parts.",
+            "Once the beetle is completely drawn and the completed list of words is written on the board, read through the list of words together."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "The suffix ‘-est’ and the 1-1-1 pattern",
+      "day": "DAY 2",
+      "teachingSummary": "This lesson will introduce the suffix ‘-est’ and the 1-1-1 pattern.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning new words, developing knowledge of story elements",
+          "teacherScript": [
+            "DAY 2: Retelling stories",
+            "Contextualise (whole): Summarise the story and include target vocabulary. Include descriptions in your summary about how the characters were thinking, feeling or speaking in the story.",
+            "Unpack (part) Word Study: Choose one of the elaborated vocabulary targets from the story. Select an adjective if appropriate to the target vocabulary words. Select some or all of the vocabulary learning strategies below to deepen children’s understanding of the selected word.",
+            "Reconstruct (part): Invite children to use the target vocabulary in a sentence about the story and share it with their buddy."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Teaching Activity: Word Chain",
+            "Revision of words with ‘ir’ and ‘ar’ vowels.",
+            "Complete chains using the wording from previous lessons, “if this says ___, spell ___”.",
+            "Chain 1: stir > sir > fir > firm > farm > harm > hark > shark > bark > birk > birth",
+            "Chain 2: shirt > shirk > shark > sharp > harp > hard > bard > bird > third"
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "stir",
+              "sir",
+              "fir",
+              "firm",
+              "farm",
+              "harm",
+              "hark",
+              "shark",
+              "bark",
+              "birk",
+              "birth"
+            ],
+            [
+              "shirt",
+              "shirk",
+              "shark",
+              "sharp",
+              "harp",
+              "hard",
+              "bard",
+              "bird",
+              "third"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Target Pattern: ‘-est’ (the most)",
+            "Say, “In our next activity we will be using words that have the ‘-est’ ending. The ‘–est’ ending is also called a ‘suffix’. If we put ‘-est’ at the end of a base word, we are changing it to mean ‘the most’. Have a look at these three pencils. This one is long, this one is longer and this one is the longest – ‘-est’ means it is “the most” long, it is longer than all the other ones. Repeat with other words if necessary.",
+            "Target words: (double consonant) biggest, thinnest, fattest",
+            "(Add ‘-est’) smallest, shortest, largest, thickest, longest",
+            "Write the target words on the MUBs and read through them together. Ask the children to tell a peer a sentence with one of the target words in it and then get them to share with the class.  If time is short, finish going through the list by telling the children sentences that contain the target words.",
+            "Teaching Activity: Word Sums for Morphemes (‘-est’ suffix)",
+            "Use the morphology grid (available on Learn) to break ‘-est’ words into their parts. Refer to the words written on MUBs.  “Let’s look at these two words and see if we can break them into parts so that we see the base word and the suffix. Let's look at ‘biggest’. I can see two parts in this word ‘big’ and ‘est’. Let’s use our grid to write it.”",
+            "Model three chosen targets words, getting children to repeat on their own board after each item. Then choose three more word sums for children to work in pairs or independently (with the teacher providing feedback).  If morphology grids are not available, children can use mini-whiteboards or their books.",
+            "When you have completed the word sums, say “What do you notice when you look at the word sum and the word?” Yes, each of the base words only has one consonant at the end of it, but when we add ‘-est’, we double that last consonant.  This is because our base words have a short vowel. We double the consonant before we add our ‘–est’ ending.  Go through each word in the grid, drawing children’s attention to the pattern."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Links to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Teaching Activity: Link to Reading and Writing",
+            "Link to an activity measuring objects and play a True or False Quiz game.",
+            "Write sentences on the board leaving the name blank.  Read the sentences together for fluency and accuracy.",
+            "Invite three children up the front and give them each one of three objects that are the same but are different sizes. Ask them to hold them up for the class to see.",
+            "Ask the children to close their eyes while you write up a name to complete the sentence.",
+            "Children open their eyes and call out true or false depending on who is holding the longest/shortest/thickest object.",
+            "The rest of the class play the quiz and decide whether the sentence is true or false.",
+            "________ has the longest maths rod                  True or false",
+            "________ has the shortest pencil                        True or false",
+            "________ has the thinnest book                          True or false",
+            "________ has the smallest block                         True or false",
+            "________ has the biggest toy                              True or false",
+            "Change the names so that all the sentences are true and then invite children to reread the sentences for fluency and accuracy."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 3,
+      "title": "The suffix ‘-est’ (more)",
+      "day": "DAY 3",
+      "teachingSummary": "This lesson will review the suffix ‘-est’ meaning ‘more’.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 3: Retelling stories",
+            "“Haere mai tamariki mā”",
+            "Contextualise: Read the story: Use written prompts in the book to review and elaborate new vocabulary words. Point to the story structure elements as you read the story. Pause at various points in the story to describe the characters setting etc., using adjectives.",
+            "Unpack (part): Ask some additional comprehension questions (literal and inferential). See example comprehension questions on Learn via the following pathway - Rauemi|Resources>Tier 1 Teaching Resources>Taumata 5>Hardcopy Teaching Resources.",
+            "Reconstruct (part): Divide the children into groups and encourage them to discuss one aspect of the story structure (each group having a different focus to discuss). Invite them to describe an aspect of the story encouraging them to use adjectives in their descriptions."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Phoneme Manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain Revision of ‘air’",
+            "Say, “In Taumata 4 we learnt how to write the /air/ sound.  Tell you partner which letters you use to write this sound”.  There are several ways to do this, acknowledge each correct answer. “Today we are going to use ‘air’ to write /air/.” Write this trigraph on the board. Then say “Today we’re going to do two chains with the /air/ sound.",
+            "Complete chains using the wording from previous lessons, “if this says ___, spell ___”.",
+            "Easier chain: (vowel prompts: air, ay) fair > pair > pay > lay > lair > chair > hair > hay",
+            "Harder chain: (vowel prompts: air, igh, ee) chair > fair > fee > lee > lair > pair > hair > high > sigh"
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "fair",
+              "pair",
+              "pay",
+              "lay",
+              "lair",
+              "chair",
+              "hair",
+              "hay"
+            ],
+            [
+              "chair",
+              "fair",
+              "fee",
+              "lee",
+              "lair",
+              "pair",
+              "hair",
+              "high",
+              "sigh"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Target Pattern: ‘-est’ (the most)",
+            "“Today we will learn more about words with ‘-est’ endings”.",
+            "Target words: brightest, fastest, highest, loudest, longest, steepest, shortest",
+            "(double consonant) biggest, thinnest, fattest, hottest",
+            "Place an example of adding ‘-est’ to base word like ‘loudest’ on one side of the whiteboard or lie on the floor and an example of double consonant before adding ‘-est’ on the other side – ‘biggest’",
+            "Teaching Activity: Circle game",
+            "Have children sit in a circle and close their eyes. Lay the MUBs face-down on the floor in front of some children. Children open their eyes and if they have a word, take turns to decode the word on the MUB. Provide scaffolding as needed to support children to decode the word. Children then place the word under either word on the class whiteboard, depending on the spelling pattern.  As children come up to the whiteboard to place their word, either use it in a sentence yourself, or ask the children to generate a sentence in pairs."
+          ]
+        },
+        {
+          "type": "word-reveal",
+          "title": "Morphological Awareness and Orthographic Patterns — Target Words",
+          "words": [
+            "brightest",
+            "fastest",
+            "highest",
+            "loudest",
+            "longest",
+            "steepest",
+            "shortest"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Links to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity",
+          "teacherScript": [
+            "Teaching Activity: Link to Reading and Writing",
+            "Repeat True/False Quiz from yesterday selecting different words and children to come up and hold up the objects or engage in an activity.",
+            "Invite three children up the front and give them each one of three objects that are the same but are different sizes or can make different noises. Ask them to hold them up for the class to see.",
+            "Ask the children to close their eyes while you write up a name to complete the sentence. Children open their eyes and call out true or false depending on who is holding the longest/shortest/ thickest object.",
+            "The rest of the class play the quiz and decide whether the sentence is true or false.",
+            "________ made the loudest noise (use a musical instrument and whisper to the children to tell them who should make a quiet noise and who should make a loud noise)                   True or false",
+            "________ has the fattest book                                                                                     True or false",
+            "________  can reach the highest (children stretching up their arms)                   True or false",
+            "________  has the thinnest block                                                                                True or false",
+            "________ has the biggest marble                                                                                True or false",
+            "________ made the quietest noise                                                                             True or false",
+            "Change the names so that all the sentences are true and then invite children to reread the sentences for fluency and accuracy."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other reader for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 4,
+      "title": "Teacher Planning Revise -ful and -est suffixes",
+      "day": "DAY 4",
+      "teachingSummary": "This lesson revises the ‘-ful’ and ‘-est’ suffixes.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 4: Retelling stories",
+            "Contextualise: Summarise the story: Use written prompts in the book to review and elaborate new vocabulary words.",
+            "Reconstruct: Invite children to retell the story to their buddy and encourage them to include descriptions of the characters and setting using adjectives.",
+            "Extend: to other curricular activities in the day. Invite children in from another class to listen to some of the children’s story retells at another time of the day or encourage children to act out their story retell during a drama activity or to write their story retell during a writing activity."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Phoneme Manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "Revise previously taught patterns.",
+            "Complete chains using the wording from previous lessons, “if this says ___, spell ___”."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Teaching Activity:",
+            "Repeat a favourite activity from previous weeks to revise ‘-ful’ and ‘-est’ suffixes.",
+            "E.g., play Word Bingo, Beetle game, Memory, Word Sort or True/False Quiz."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Links to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Teaching Activity: Sentence reading and writing",
+            "Repeat a favourite activity from previous weeks to revise ‘-ful’ and ‘-est’ suffixes.",
+            "Write three sentences with target ‘-est’ or ‘-ful’ words.",
+            "Encourage children to reread for fluency and accuracy."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    }
+  ]
+}

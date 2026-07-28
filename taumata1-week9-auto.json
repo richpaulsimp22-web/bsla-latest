@@ -1,0 +1,420 @@
+{
+  "taumataId": "taumata2",
+  "taumata": "Taumata 2",
+  "week": "6",
+  "weekLabel": "Week 6",
+  "weeklyOverview": {
+    "teachingSummary": "This week introduces the consonant ‘l’ and ‘r’ blends as phonemes/graphemes used in ‘flock’ and ‘track’. This week you will follow the vocabulary development and story structure plan to revise the story grammar elements during the reading of your quality children’s book, introduce new vocabulary and summarise the story. The morphological awareness and orthographic pattern focus for this week is on adding the ‘-ing’ and plural ‘-s’ suffixes.",
+    "resources": [
+      "Suggested readers: Swim Day; Home Time; Which Way To Do; Spider Webs; Are Fish Smart; Do Fish Sleep, Kākāpō"
+    ]
+  },
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "‘l’ blends",
+      "day": "DAY 1",
+      "teachingSummary": "This lesson introduces ‘l’ blends, as in ‘flock’ and ‘black’.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning new words, developing knowledge of story elements",
+          "teacherScript": [
+            "DAY 1",
+            "Contextualise: Read the story: Use written prompts in the book to introduce and elaborate new vocabulary words.",
+            "Unpack: Invite children to retell the story to their friend. Use the story structure word cards on the white board as prompts and ask one or two Wh questions to help support children in their retell. Who are the characters? Where did the story take place? What was the problem?"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Introduce consonant ‘l’ blends. “A consonant blend is when two consonants are next to each other in a word. Let’s read some words that have blends with an /l/ sound.”",
+            "“Let’s listen to some words that start with l blend sounds”. Read through 5 target word cards, show the children the word and use in a sentence:",
+            "flock, I saw a flock of ducks fly by.",
+            "glum, sometimes I feel glum when it is rainy.",
+            "flap, birds need to flap their wings to fly.",
+            "splash, I make a big splash when I jump in the pool.",
+            "black, my Nan has a black cat.",
+            "Segmenting and Blending: Encourage children to segment and blend words.",
+            "Teaching Activity: Fly Me to the Moon",
+            "Display the moon and a star on the whiteboard. Hide word cards with and without ‘l’ blends under stars. Have children take turns to look under a star, then segment and blend their word together to read it. If the word has an ‘l’ blend, they should “fly it” to the moon; if it does not have an ‘l’ blend, they should zoom it to a star.",
+            "When segmenting, ensure each sound in the blend is represented separately. Use a segmentation board to demonstrate if required.",
+            "Write the following words onto cards:",
+            "flock, lock, glum, gum, flap, lap, black, back.",
+            "Extension:",
+            "Sort the words into fl blend words, read the words aloud and use in a sentence.",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "Using the class whiteboard or personal whiteboards, complete a manipulation chain activity.",
+            "Always explicitly draw attention to the letter, sound, and where the change in the word has happened. Use consistent language throughout the activity.",
+            "This says flop,",
+            "If this says flop, make it say flap",
+            "If this says flap, make it say flip, etc…",
+            "Vowel prompts: o, a, i, grapheme prompt ck",
+            "Easier chain: flop > flap > flip > slip > slop > flop > flock > clock > click > flick",
+            "Vowel prompts: a, i, o, u",
+            "Harder chain: black > slack > slick > flick > flack > flock > clock > click > cluck > pluck",
+            "Aim for at least 2 manipulation chains with 6 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "flop",
+              "flap",
+              "flip",
+              "slip",
+              "slop",
+              "flop",
+              "flock",
+              "clock",
+              "click",
+              "flick"
+            ],
+            [
+              "black",
+              "slack",
+              "slick",
+              "flick",
+              "flack",
+              "flock",
+              "clock",
+              "click",
+              "cluck",
+              "pluck"
+            ],
+            [
+              "flop",
+              "flap",
+              "flip"
+            ]
+          ]
+        },
+        {
+          "type": "word-reveal",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Target Words",
+          "words": [
+            "flock",
+            "lock",
+            "glum",
+            "gum",
+            "flap",
+            "lap",
+            "black",
+            "back"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Support children to match base words to bound morphemes with target word cards. The focus is on adding the suffix.",
+            "Word List: flip/s, flock/s, flap/s, slug/s, clock/s, flick/s.",
+            "Explain to the children that you are going to use some words to make new words by adding a suffix (an ending) at the end of them. Explain that “a suffix is a group of letters which we can add on to the end of a word to make a different word”. Show children the suffix card and read it together. Explain “when we add a -s suffix to a noun (a person, place or thing) we are telling the reader that there is now more than one of these things - one flock, two flocks”.",
+            "Demonstrate that the suffixes don’t make any sense on their own, but when we add them to another word, they do – for example, use ‘flip’ on the board, and place the -s card next to it, then read them together to make ‘flips’.",
+            "Write the target words on the board and have children take turns coming up to the board and adding a suffix to the end of their chosen word and reading the new word. The rest of the class can write the new word on their whiteboards."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "‘r’ blends",
+      "day": "DAY 2",
+      "teachingSummary": "This lesson introduces the ‘r blends’ graphemes, as in ‘frog’ and ‘track’.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning new words, developing knowledge of story structure elements",
+          "teacherScript": [
+            "DAY 2",
+            "Contextualise (whole): Summarise the story as a whole using the story elements. Place the story structure element word cards on the whiteboard and point to these words as you summarise the story. Use vocabulary elaboration for the book’s target vocabulary when discussing the characters, setting, problem, plan and ending.",
+            "Unpack (part): use ‘wh’ questions for the story structure elements. Break the story into manageable chunks, ensuring opportunities for children to practise each story element using full sentences (see resource on LEARN for examples).",
+            "Reconstruct (whole): reconstruct the story using the story structure elements words to support children. You could pass one story element word card to differing pairs or small groups of children. Each group could be asked to retell that part of the story in the correct order."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge:",
+            "Let’s read some words that have blends with an /r/ sound.”",
+            "“Let’s listen to some words that start with r blend sounds”. Read through the target word cards, show the children the word and use the word in a sentence:",
+            "frog, the frog is jumping high.",
+            "track, the bike track is narrow.",
+            "grab, it is not kind to grab toys.",
+            "grin, the boy had a big grin o his face.",
+            "green, the grass is green.",
+            "Segmenting and Blending: Encourage children to segment and blend words.",
+            "Teaching Activity: Fly Me to the Moon",
+            "Display the moon and a star on the whiteboard. Hide word cards with and without ‘r’ blends under stars. Have children take turns to look under a star, then segment and blend their word together to read it. If the word has an ‘r’ blend, they should fly it to the moon; if it does not have an ‘r’ blend, they should zoom it to a star.",
+            "When segmenting, ensure each sound in the blend is represented separately. Use a segmentation board to demonstrate if required.",
+            "Target word pairs: frog/fog, track/tack, trust/rust, grubs/rubs",
+            "Extension: have children write a list of the words with r blends on personal whiteboards.",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "Using the class whiteboard or personal whiteboards, complete a manipulation chain activity.",
+            "Always explicitly draw attention to the letter, sound, and where the change in the word has happened. Use consistent language throughout",
+            "This says grid,",
+            "If this says grid, make it say grip",
+            "If this says grip, make it say trip, etc…",
+            "Vowel prompts: i, a, o",
+            "Easier chain: grid > grip > trip > trim > tram > pram > prom > prod > rod > rock",
+            "Harder chain: frock > rock > rack > crack > crab > crib > crab > crash > rash > rush",
+            "Aim for at least 2 manipulation chains with 6 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "grid",
+              "grip",
+              "trip",
+              "trim",
+              "tram",
+              "pram",
+              "prom",
+              "prod",
+              "rod",
+              "rock"
+            ],
+            [
+              "frock",
+              "rock",
+              "rack",
+              "crack",
+              "crab",
+              "crib",
+              "crab",
+              "crash",
+              "rash",
+              "rush"
+            ],
+            [
+              "grid",
+              "grip",
+              "trip"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Use the Taumata 2, Week 6 Memory Game PowerPoint ‘l’ and ‘r’ blend words with ‘-s’ suffix.",
+            "Ask a child to choose a card. Drag the card away by clicking and holding the coloured part of the square. Reveal the card underneath. Support the child to decode the word. The child chooses a second card. Again, move the coloured square and reveal the word for them to decode. If they get a match, delete the coloured squares. If they don’t get a match, drag the coloured square back over the word.",
+            "Repeat until the class has found all the matching pairs: grin/grins; tree/trees; frog/frogs; grub/grubs; track/tracks; plum/plums; flag/flags; block/blocks; plant/plants"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 3,
+      "title": "‘l’ and ‘r’ blends",
+      "day": "DAY 3",
+      "teachingSummary": "In this lesson you will revise ‘l blends’ and ‘r blends’. You will revise the following story grammar elements ‘character’, ‘setting’, ‘problem’, ‘plan’ and ‘ending’ during the reading of your quality children’s book. Complete the optional Morphological Awareness and Orthographic Patterns (focused on adding -ing) with your class if appropriate.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Grammar with Book",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 3",
+            "Contextualise: Read the story. Place the story structure element word cards on the whiteboard and point to these words as you read the story and come across each element. Use vocabulary elaboration for the book’s target vocabulary as prompted.",
+            "Unpack: Invite children to discuss with their partner one aspect of the story. For example: What was the problem in the story? What was the characters plan to solve the problem? What happened at the end of the story?"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge: Reinforce Target Letter Sounds",
+            "Bring children’s attention to all of this week's target sounds in target words (l and r blends). Run through the word cards associated with those target sounds.",
+            "“Let’s listen to some words that have the ‘l’ blend and ‘r’ blend sounds in them”. Read through the target word cards, have children identify the blend at the start of the word.",
+            "Teaching Activity: Sound Sort",
+            "Distribute ‘l’ and ‘r’ blend target word cards to children to sort into piles depending on the word’s initial blend. Once the cards are sorted, check if they are in the correct pile. Read the words together, emphasising the ‘l’ and ‘r’ blend sounds as initial sounds.",
+            "Teaching Activity: Individual Segmentation Boards",
+            "Support children to use individual segmentation boards and segment out target words. Read out the target word. E.g., “Listen for the sounds in green, ‘g-r-ee-n’. Show me on your segmentation boards how many sounds you can hear in green” The children drag a token down from the larger square on their individual board to the smaller squares – one for each sound. Once segmented, blend the sounds together to read the word. E.g., “g-r-ee-n, green!” Children then hold up their fingers to show the numbers of sounds in the word. Demonstrate on a main teacher segmentation board as required.",
+            "Words: g-r-ee-n; f-l-ee-t; g-l-u-m; s-p-l-a-sh; p-l-a-n-t; c-l-o-ck-s; s-c-r-ee-n",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "Using the class whiteboard or personal white boards, complete a manipulation chain activity.",
+            "Always explicitly draw attention to the letter, sound, and where the change in the word has happened. Use consistent language throughout.",
+            "This says blob,",
+            "If this says blob, make it say blot",
+            "If this says blot, make it say clot",
+            "Vowel prompts: o, a, i, u",
+            "Easier chains:",
+            "blob > blot > clot > slot > slat > sat > sap > slap > slip > slop",
+            "cop > crop > prop > drop > drip > trip > trap > trip > trick > truck",
+            "Harder chains:",
+            "clock > flock > lock > luck > lack > black > block > rock > frock > from",
+            "brim > rim > ram > pram > prom > from > frock > clock > click > clip",
+            "Aim for at least 2 manipulation chains with 6 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "blob",
+              "blot",
+              "clot",
+              "slot",
+              "slat",
+              "sat",
+              "sap",
+              "slap",
+              "slip",
+              "slop"
+            ],
+            [
+              "cop",
+              "crop",
+              "prop",
+              "drop",
+              "drip",
+              "trip",
+              "trap",
+              "trip",
+              "trick",
+              "truck"
+            ],
+            [
+              "clock",
+              "flock",
+              "lock",
+              "luck",
+              "lack",
+              "black",
+              "block",
+              "rock",
+              "frock",
+              "from"
+            ],
+            [
+              "brim",
+              "rim",
+              "ram",
+              "pram",
+              "prom",
+              "from",
+              "frock",
+              "clock",
+              "click",
+              "clip"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Teaching Activity: Crosswords",
+            "Download the crossword template for Taumata 2, Week 6.",
+            "Create a simple crossword in which the answers are words with ‘ing’ endings. Read (or support the children to read) the clues and ask them to tell you the word. Write the word (or support children to write the word) into the crossword on the whiteboard (example below). Use phoneme segmentation skills as you sound out the word when writing into the crossword squares. After sufficient modelling, children could do this as individuals or in pairs.",
+            "Clues and answers:"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 4,
+      "title": "Teacher to complete ‘l’ and ‘r’ blends",
+      "day": "DAY 4",
+      "teachingSummary": "In this lesson you will revise ‘l’ and ‘r’ initial blends. You will revise the following story grammar elements ‘character’, ‘setting’, ‘problem’, ‘plan’ and ‘ending’ during the reading of your quality children’s book. Complete an optional Morphological Awareness and Orthographic Patterns activity with your class if appropriate.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Grammar with Book",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 4",
+            "Contextualise (whole): Summarise the story as a whole using the story elements. Place the story structure element word cards on the whiteboard and point to these words as you summarise the story. Use vocabulary elaboration for the book’s target vocabulary when discussing the characters, setting, problem, plan and ending.",
+            "Unpack (part): Link unpacking of story to a play or movement activity. For example, moving like some of the characters, imagining you are in the story setting? Where would you be? How would you move? mime the actions of the characters that they used to solve the problem."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Grapheme knowledge:",
+            "Segmenting and Blending: Encourage children to segment and blend words.",
+            "Teaching Activity:",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity:",
+            "Easier chains:",
+            "Harder chains:",
+            "Aim for at least 2 manipulation chains with 10 sound changes in each chain."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Reading and spelling: Use your chosen activity to explicitly link the skill building activities to a reading or writing activity."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Teaching Activity:"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    }
+  ]
+}

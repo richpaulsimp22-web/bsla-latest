@@ -1,0 +1,38 @@
+import { useEffect } from 'react';
+
+export function useKeyboardShortcuts(handlers) {
+  useEffect(() => {
+    function onKeyDown(e) {
+      const tag = (e.target?.tagName || '').toLowerCase();
+      if (tag === 'input' || tag === 'select' || tag === 'textarea') return;
+
+      switch (e.key) {
+        case 'ArrowLeft':
+          handlers.onPrevious?.();
+          break;
+        case 'ArrowRight':
+          handlers.onNext?.();
+          break;
+        case 'f':
+        case 'F':
+          handlers.onFullscreen?.();
+          break;
+        case 'Escape':
+          handlers.onEscape?.();
+          break;
+        case 't':
+        case 'T':
+          handlers.onToggleTeacherPanel?.();
+          break;
+        case 'p':
+        case 'P':
+          handlers.onTogglePresentation?.();
+          break;
+        default:
+          break;
+      }
+    }
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [handlers]);
+}

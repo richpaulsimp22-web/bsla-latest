@@ -1,0 +1,348 @@
+{
+  "taumataId": "taumata1",
+  "taumata": "Taumata 1",
+  "week": "7",
+  "weekLabel": "Week 7",
+  "weeklyOverview": {
+    "teachingSummary": "This lesson introduces the ‘w’ phoneme/grapheme, and revises the ‘e’ phoneme/grapheme as in ‘web’. You will introduce te reo Māori kupu starting with the ‘w’ phoneme. You will develop recall skills and elaborate on target vocabulary during the reading of your quality children’s book.",
+    "resources": [
+      "Target picture cards (English): web, wink, wag, wink, wet, hat, hen, hit, hut, hand",
+      "Target picture cards (te reo Māori): waha, waka, hipi",
+      "Suggested readers: Weka Gets Wets; A Wet Ant",
+      "Teaching phrase/kīwaha: pukapuka (book)"
+    ]
+  },
+  "lessons": [
+    {
+      "lessonNumber": 2,
+      "title": "‘h’",
+      "day": "DAY 2",
+      "teachingSummary": "This lesson introduces the ‘h’, phoneme/grapheme. You will introduce te reo Māori kupu starting with the ‘h’ phoneme. You will develop summarising skills and revise target vocabulary during the reading of your quality children’s book.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Oral Narrative and Vocabulary Development with Book",
+          "objective": "Learning about new words, developing listening and oral narrative skills.",
+          "teacherScript": [
+            "DAY 2",
+            "Summarise the story: Retell the story in summary form, using the pictures as prompts, be sure to include the pages with target vocabulary ‐ provide a definition of the word and use it in a sentence as per the post‐it note prompts.",
+            "Encourage children to help you retell the story. E.g., “This is a story about _______. Let’s remember what happened at the start of the story (summarise the beginning). Then what happened?” Use appropriate pages from the story as you summarise. Support children with limited oral language skills by using the story book pictures as prompts.  E.g., open a page of the story and ask “what can we see on this page?” Encourage any verbal response and use language elicitation and feedback strategies to extend children’s language. Use the kīwaha/teaching phrase “pukapuka” (book) in this context."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phonological Awareness (PA) Skill Building",
+          "objective": "Identifying sounds in words (including words from story) and matching phoneme with grapheme.",
+          "teacherScript": [
+            "Phoneme identity: Teach target phonemes and graphemes (initially use lowercase letters), and support children to identify the first sound in target words.",
+            "Introduce Target Letter Sounds",
+            "“This is the letter ‘h’ (letter name) and it makes a /h/ sound.” (holding up the h letter card). Write the letter ‘h’ on the board and reinforce the sound it makes. Ensure you say /h/ cleanly; avoid adding a vowel such as ‘hi’ or ‘hu’.",
+            "“Let’s listen to some words that start with /h/: hat, hen, hit, hut, hand.” Use each word in a short sentence when pictures are first introduced to support children’s understanding of each word. Ensure you show the word side of the card when introducing the word, and draw attention to the graphemes. “Now let’s listen to a Māori word that starts with the /h/ sound.” Repeat the same process with the te reo Māori word, drawing attention to the first sound /h/: hipi.",
+            "Extension:  Invite children to segment and spell the target /h/ words on their personal whiteboards – Prompt for success and praise them for their skills. Ka pai!",
+            "Teaching Activity: Class Snap",
+            "(optional at this level for children still working at the initial phoneme level, otherwise move to segmenting, blending and manipulation activities):",
+            "Display the ‘h’ letter card on the board, reminding children what sound the letter makes. Explain to the class that you are going to say some English words and Māori words. When they hear a word that starts with a /h/ sound they should clap their hands. Slowly read through a list of words, scattering the initial target words throughout.",
+            "Word list: sun, hut, nap, nut, hit, rat, hipi, waha, hen, bun, hand",
+            "Segmenting and Blending: Encourage children to segment and blend words during the game. Choose easier or harder words depending on the level of children in your class.",
+            "Teaching Activity: Individual Segmentation Boards",
+            "Invite children to sit in a circle so you can see their boards. Distribute a phoneme segmentation board and 5 counters to each child or pair of children. “Listen to the word I say, hat. Now show me the number of sounds with your counters.” The children drag a token down from the larger square on their board to the smaller squares – saying each phoneme as they bring down the counter /h-a-t/. Once segmented, blend the sounds together to say the word. “/h-a-t/, hat.”",
+            "Easier words: hot /h-o-t/; hat /h-a-t/; hut /h-u-t/; hit /h-i-t/",
+            "Harder words: hand /h-a-n-d/; /hind /h-i-n-d/; halt /h-a-l-t/; host /h-o-s-t/",
+            "Sound manipulation: Support children to add, move and manipulate sounds in words using class white board or personal whiteboards.",
+            "Teaching Activity: Word Chains on Personal Whiteboards",
+            "Using individual whiteboards for each child or pair, run a manipulation chain activity focused on spelling. Read out a target word and have children repeat the word clearly, segment the sounds and then write on their whiteboards. Then, say the next target word and ask children to identify where the change happened. E.g., hat to hit to hut. You may like to model this on the board as children complete the activity on their own whiteboards.",
+            "Always explicitly draw attention to the letter, sound, and where the change in the word has happened.",
+            "Chain examples:",
+            "Easier chains: hat>hit>hut>but>bet>wet>web>wib>wing",
+            "Harder chains: hen>ten>tan>an>and>hand>hind>bind>blind>blend",
+            "Aim for at least 1 manipulation chain with 6-10 sound changes, building speed and accuracy."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phonological Awareness (PA) Skill Building — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "hat",
+              "hit",
+              "hut",
+              "but",
+              "bet",
+              "wet",
+              "web",
+              "wib",
+              "wing"
+            ],
+            [
+              "hen",
+              "ten",
+              "tan",
+              "an",
+              "and",
+              "hand",
+              "hind",
+              "bind",
+              "blind",
+              "blend"
+            ]
+          ]
+        },
+        {
+          "type": "segmenting",
+          "title": "Phonological Awareness (PA) Skill Building — Sound Practice",
+          "words": [
+            {
+              "word": "counter",
+              "phonemes": [
+                "h",
+                "a",
+                "t"
+              ]
+            },
+            {
+              "word": "hot",
+              "phonemes": [
+                "h",
+                "o",
+                "t"
+              ]
+            },
+            {
+              "word": "hat",
+              "phonemes": [
+                "h",
+                "a",
+                "t"
+              ]
+            },
+            {
+              "word": "hut",
+              "phonemes": [
+                "h",
+                "u",
+                "t"
+              ]
+            },
+            {
+              "word": "hit",
+              "phonemes": [
+                "h",
+                "i",
+                "t"
+              ]
+            },
+            {
+              "word": "hand",
+              "phonemes": [
+                "h",
+                "a",
+                "n",
+                "d"
+              ]
+            },
+            {
+              "word": "hind",
+              "phonemes": [
+                "h",
+                "i",
+                "n",
+                "d"
+              ]
+            },
+            {
+              "word": "halt",
+              "phonemes": [
+                "h",
+                "a",
+                "l",
+                "t"
+              ]
+            },
+            {
+              "word": "host",
+              "phonemes": [
+                "h",
+                "o",
+                "s",
+                "t"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Reading and spelling game: Use your chosen activity to explicitly link the skill building activities (identifying phonemes, blending and segmenting words) to a reading or writing activity.",
+            "Teaching Activity: Bingo",
+            "Work with the whole class or a large group. Pass out the bingo boards for Week 7 (words only) to small groups of children and ask them to help each other identify the words on their board as you segment them. Segment a word. Ask children to blend the word as a group. If the word is on their bingo board, they can put a counter on the square. Repeat with other words from bingo boards until you have a winner. Aim to segment and find 6-8 words before a group wins.",
+            "Optional Extensions: Allow children to work in pairs or individually. Invite a child who needs practice at segmenting words to help you be the “bingo caller” and help the child segment the word for the class to guess the word."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities.",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 3,
+      "title": "‘h’ ‘w’",
+      "day": "DAY 3",
+      "teachingSummary": "This lesson revises the ‘h’, ‘w’, and ‘e’ (short /e/ vowel) phonemes/graphemes as in ‘hen’, and ‘wet’. You will revise te reo Māori kupu starting with the ‘w’ and ‘h’ phoneme. You will develop summarising skills and revise target vocabulary during the reading of your quality children’s book.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Oral Narrative and Vocabulary Development with Book",
+          "objective": "Learning about new words, developing listening and oral narrative skills.",
+          "teacherScript": [
+            "DAY 3",
+            "Read the story: Use written prompts in the book to elaborate new vocabulary words.",
+            "Recall the story: Ask children to share something they remember from the story with a friend. Support children with limited oral language skills by using the story book pictures as prompts. E.g., open a page of the story and ask “what can we see on this page?” Encourage any verbal response and use language elicitation and feedback strategies to extend children’s language. Use the kīwaha/teaching phrase “pukapuka” (book) in this context."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phonological Awareness (PA) Skill Building",
+          "objective": "Identifying sounds in words (including words from story) and matching phoneme with grapheme.",
+          "teacherScript": [
+            "Phoneme identity: Revise target phonemes and graphemes (initially use lowercase letters), and support children to identify the first sound in target words.",
+            "Revise Target Sounds",
+            "“Let’s listen to words that start with /w/” (holding up the large ‘w’ letter card). Quickly work through all the ‘w’ target words (remember to include the te reo Māori kupu), saying each word as you hold up the picture card, and then show the word on the other side of the card.",
+            "“Now let’s listen to words that start with /h/” (holding up the large ‘h’ letter card). Quickly work through all the ‘h’ target words (remember to include the te reo Māori kupu), saying each word as you hold up the picture card, and then show the word on the other side of the card.",
+            "Segmenting and Blending: Encourage children to segment and blend words during the game. Choose easier or harder words depending on the level of children in your class.",
+            "Teaching Activity: Bingo",
+            "Work with the whole class or a large group. Pass out the bingo boards for Week 7 (pictures with words written underneath) to small groups of children and ask them to help each other identify the words on their board as you segment them. Segment a word. Ask children to blend the word as a group. If the word is on their bingo board, they can put a counter on the square. Repeat with other words from bingo boards until you have a winner. Aim to segment and find 6-8 words before a group wins.",
+            "Optional Extensions: Allow children to work in pairs or individually. Invite a child who needs practice at segmenting words to help you be the “bingo caller” and help the child segment the word for the class to guess the word.",
+            "Phoneme manipulation: Support children to add, move and manipulate sounds in words using your chosen activity.",
+            "Teaching Activity: Word Chains on Personal Whiteboards",
+            "Using individual whiteboards for each child or pair, run a manipulation chain activity focused on spelling. Read out a target word and have children repeat the word clearly, segment the sounds and then write on their whiteboards. Then, say the next target word and ask children to identify where the change happened. E.g., wink to link to lint. You may like to model this on the board as children complete the activity on their own whiteboards.",
+            "Always explicitly draw attention to the letter, sound, and where the change in the word has happened.",
+            "Chain examples:",
+            "wink>link>lint>lit>bit>hit>hat>bat>mat>met>pet>pit",
+            "wind>win>din>did>hid>bid>bed>bled>sled>slid>lid>lit>flit",
+            "Aim for at least 1 manipulation chain with 6-10 sound changes, building speed and accuracy."
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phonological Awareness (PA) Skill Building — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "wink",
+              "link",
+              "lint",
+              "lit",
+              "bit",
+              "hit",
+              "hat",
+              "bat",
+              "mat",
+              "met",
+              "pet",
+              "pit"
+            ],
+            [
+              "wind",
+              "win",
+              "din",
+              "did",
+              "hid",
+              "bid",
+              "bed",
+              "bled",
+              "sled",
+              "slid",
+              "lid",
+              "lit",
+              "flit"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Reading and spelling game: Use your chosen activity to explicitly link the skill building activities (identifying phonemes, blending and segmenting words) to a reading or writing activity.",
+            "Teaching Activity: Class Read Aloud",
+            "Use one of the decodable texts or a book from previous weeks, as a class reading activity. Read a page or pages as appropriate to your class. Use a data projector, TV screen or print out the story in a large print form.",
+            "Draw children’s attention to the words that include the target sounds.",
+            "Use phoneme segmenting and blending skills to practice decoding target words.",
+            "Draw attention to print concepts as appropriate.",
+            "Suggested reader: A Wet Ant (easier); Weka Gets Wet (harder)",
+            "Digital copies of these books can be located on https://instructionalseries.tki.org.nz/Instructional-Series/Ready-to-Read-Phonics-Plus"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities.",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 4,
+      "title": "Teacher to complete ‘w’ ‘h’ ‘e’",
+      "day": "DAY 4",
+      "teachingSummary": "This lesson revises the ‘h’, ‘e’ (short /e/ vowel), and ‘w’ phonemes/graphemes as in ‘hen’, and ‘wet’. You will revise te reo Māori kupu starting with the ‘w’ and ‘h’ phoneme. You will develop summarising skills and revise target vocabulary during the reading of your quality children’s book.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Oral Narrative and Vocabulary Development with Book",
+          "objective": "Learning about new words, developing listening and oral narrative skills.",
+          "teacherScript": [
+            "DAY 4",
+            "Summarise the story: Retell the story in summary form, using the pictures as prompts, be sure to include the pages with target vocabulary ‐ provide a definition of the word and use it in a sentence as per the post‐it note prompts.",
+            "Encourage children to help you retell the story. E.g., “This is a story about _______. Let’s remember what happened at the start of the story (summarise the beginning). Then what happened?” Use appropriate pages from the story as you summarise. Support children with limited oral language skills by using the story book pictures as prompts. E.g., open a page of the story and ask “what can we see on this page?” Encourage any verbal response and use language elicitation and feedback strategies to extend children’s language."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phonological Awareness (PA) Skill Building",
+          "objective": "Identifying sounds in words (including words from story) and matching phoneme with grapheme.",
+          "teacherScript": [
+            "Phoneme identity: Revise target phonemes and graphemes (initially use lowercase letters), and support children to identify the first sound in target words.",
+            "Revise target ‘w’, ‘h’, and ‘e’",
+            "“Let’s listen to words that start with /w/ (holding up the large ‘w’ letter card). Quickly work through all the ‘w’ target words saying each word as you hold up the picture card and then show the word on the other side of the card.",
+            "“Let’s listen to words that start with /h/ (holding up the large ‘h’ letter card). Quickly work through all the ‘h’ target words saying each word as you hold up the picture card and then show the word on the other side of the card.",
+            "Explicitly draw children’s attention to the target sound in the word as you work through the target cards.",
+            "Teaching Activity (Teacher to plan)",
+            "Segmenting and Blending: Encourage children to segment and blend words",
+            "Teaching Activity  (Teacher to plan)",
+            "Sound manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Select either a 3 or 4 phoneme chains for this activity depending on class progress",
+            "Aim for at least 8 sound changes in the chain."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Link to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Reading and spelling activity: Use your chosen activity to explicitly link the skill building activities to a reading or writing activity.",
+            "Teaching Activity (Teacher to plan)"
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities.",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    }
+  ]
+}

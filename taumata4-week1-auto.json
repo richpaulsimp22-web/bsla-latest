@@ -1,0 +1,393 @@
+{
+  "taumataId": "taumata5",
+  "taumata": "Taumata 5",
+  "week": "4",
+  "weekLabel": "Week 4",
+  "weeklyOverview": {
+    "teachingSummary": "",
+    "resources": []
+  },
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "Long and short vowel words using the /ch/ phoneme",
+      "day": "DAY 1",
+      "teachingSummary": "This lesson will introduce single syllable words ending with the /ch/ sound. Children will start to discriminate whether words have a long vowel sound or a short vowel sound (e.g. as in batch, fetch, ditch, notch, hutch).",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning new words, developing knowledge of story elements",
+          "teacherScript": [
+            "DAY 1:  Metalinguistic verbs",
+            "“Haere mai tamariki mā”",
+            "Read the story: Use written prompts in the book to introduce and elaborate new vocabulary words.",
+            "Unpack: Go back to the story and pick out a few sentences that use metalinguistic verbs - words that describe how the character was speaking. Re-read the sentence and discuss their meaning, for example, if you are reading the story The Tuatara and the Skink, you might highlight some of the following metalinguistic verbs from the story: yelled, announced, declared. Children could act out some metalinguistic verbs:  whispered, shouted, yelled, announced.",
+            "If time permits, ask some additional comprehension questions (literal and inferential). See example comprehension questions for selected books on Learn via this pathway: Rauemi|Resources>Year 2 Teaching Resources.",
+            "Use the kīwaha/teaching phrase “Koia kei a koe (you are awesome)” to encourage students in discussion."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Teaching Activity/warm-up: Review short and long vowel sounds; spelling words with short and long vowels",
+            "Write up the words “short vowel” on one side of the board and “long vowel’ on the other side of the board. Call out some words and ask children to point to whether the word has a long or short vowel sound. Prompt by segmenting the word and emphasising the short or long vowel as necessary.",
+            "Call out words, segmenting each word as necessary to ensure success: ‘beach’ /b-ea-ch/ = ‘beach’.",
+            "Select words from the target ‘ch’ or ‘tch’ word lists for the week.",
+            "Short vowel: ‘tch’:  patch, stitch, catch, fetch, witch",
+            "Long vowels: ‘ch:’ peach, porch, teach, beach, coach",
+            "After the words have been written on the whiteboard lead a discussion about the differences in words in the ‘short vowel’ or ‘long vowel’ column. In particular, guide children to notice that the short vowel sounds are represented with a single letter followed by ‘tch’. “Often we need two or more letters to spell a long vowel sound - notice these words just have ‘ch’ at the end and not ‘tch’.",
+            "Let’s spell words with short vowel sounds - All these words will end in ‘tch’.” Talk about the short vowel and initial consonant changes at each turn.",
+            "Spell patch",
+            "If this says patch, spell pitch",
+            "If this says pitch, spell fitch",
+            "If this says fitch, spell fetch",
+            "If this says fetch, spell ketch",
+            "If this says ketch, spell kitch (as in kitchen)",
+            "If this says kitch, spell witch",
+            "If this says witch, spell pitch",
+            "If this says pitch, spell patch",
+            "If this says patch, spell catch"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Introduction of Target Pattern",
+            "Say, “In our next activity we will be using lots of words that have a /ch/ sound.”",
+            "Write the target words on the MUBs and read through them together. First read the ‘tch’ words. “Clever reading. All of these words that end with ‘tch’ have a short vowel (go through each item identifying the vowel sound). That’s why we need ‘tch’.”",
+            "“Now let’s look at all the words that spell the /ch/ sound with ‘ch’ at the end (read the words out). What do you notice about all of these words? Have a think about their vowel sound. All of these words that end with ‘ch’ have a long vowel (go through each item identifying the vowel sound). That’s why we need ‘ch’. That is such clever thinking!”",
+            "Teaching Activity: Centre Line",
+            "Draw a line down the middle of the classroom and explain to the children that you are going to say a word, they need to segment the word using their fingers and decide if it has a long or short vowel sound. On the short vowel sound side of the room, display the ‘tch’ grapheme. On the long vowel sound side of the room, display the ‘ch’ grapheme.  “Listen to this word ‘patch’ /p-a-tch/ if it is a short vowel move to this side - if the vowel is long, move to the other side.” Display the word, draw attention to the vowel sound and the spelling of the final /ch/ sound. Place it on the correct side. “Listen to this word, ‘peach’ /p-ea-ch/- if it is a short vowel move to this side - if the vowel is long, move to the other side.” Display the word, draw attention to the vowel sound and the spelling of the final /ch/ sound. Place it on the correct side."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Links to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Teaching Activity: Read and write sentences that contain target words using the /ch/ sound",
+            "Display and read the sentence below as a group. Draw attention to the target words and invite children to find and read the word aloud. Use the sentence below. Draw children’s attention to the punctuation (particularly the question mark).",
+            "Can we play catch at the beach today?",
+            "Extension: Place three target words on MUBs (e.g., teach, match, couch). See if children can create a question sentence with any of the target words (orally first). Choose one of the sentences created by one child for children to write on the MUB or their own mini-whiteboards.",
+            "Once the sentence has been written, read through together again drawing children’s attention to the words identified as using the /ch/ sound at the end."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "‘tch’ and ‘ch’ words",
+      "day": "DAY 2",
+      "teachingSummary": "This lesson will revise the letters ‘tch’ as the final ‘ch’ sound in a word. We use the ‘tch’ letter pattern after a short vowel in a word. We will use ‘ch’ after a long vowel.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning new words, developing knowledge of story elements",
+          "teacherScript": [
+            "DAY 2: Metalinguistic verbs",
+            "Contextualise (whole): Summarise the story as a whole revising target vocabulary. Focus on including metacognitive verbs in your retell of the story.  Focus on including metacognitive (thinking verbs) and metalinguistic (talking verbs) words in your retell of the story.",
+            "Unpack (part): Invite children to discuss one aspect of the story structure with their buddy. Describe the characters, setting, problem.  Divide the class into pairs or small groups and ask them to mime or act out the characters, setting, and problem in the story. Encourage them to include facial expressions and actions that show how the characters are talking or thinking. Ask some children to share their drama with the class.",
+            "Reconstruct (part): EITHER hand out a MUB to each drama pair or group and ask them to write a sentence about either the characters, setting, or problem (making sure each element is covered) OR, ask for suggestions from the class and write these sentences yourself. Prompt children to include one or more of the metalinguistic verbs you have listed on the board.",
+            "Ask children to share their sentences and choose three (one on characters, setting, and problem) to write onto the Narrative Organiser."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Phoneme Manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "Say, “We have been learning so much about words that end with the /ch/ sound. A lot of our words in our chain today have a short vowel with the /ch/ sound at the end. We know that we will need the ‘tch’ (writing the grapheme on the board) to spell the /ch/ sound when there is a short vowel. Let’s start!”",
+            "“The first word is ‘hatch’. The first sound is /h/ so I need an ‘h’. The next sound is /a/ so I need ‘a’. The last sound is /ch/. Who can help me? What letters do I need to write the /ch/ sound at the end of ‘hatch’? That’s right! I need ‘tch’ because ‘hatch’ has a short vowel.”",
+            "“Your turn children. Write ‘hatch’ on your whiteboard!”",
+            "If this says hatch, spell hitch",
+            "If this says hitch, spell pitch",
+            "If this says pitch, spell patch",
+            "If this says patch, spell pan",
+            "If this says pan, spell ban",
+            "If this says ban, spell batch",
+            "If this says batch, spell botch",
+            "If this says botch, spell bog",
+            "If this says bog, spell blog",
+            "Aim to work through the chain at a steady pace and encourage children to read the word after the change. At the end of the activity display the word chain and ask children to read through all the words aloud. Draw children’s attention to the words that end with ‘tch’ and that they contain the short vowel.",
+            "Optional Chain 2 (with long vowels): beach > teach > torch > porch > pork > park > tark > stark > starch"
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "beach",
+              "teach",
+              "torch",
+              "porch",
+              "pork",
+              "park",
+              "tark",
+              "stark",
+              "starch"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Teaching Activity: Spelling Bingo With Numbers",
+            "Use the following 12 words:",
+            "stitch, catch, fetch, witch, batch, match",
+            "teach, beach, perch, coach, couch, pouch",
+            "The teacher or children write the 12 words onto the MUBs. Segmenting and sound out each word as you spell the word. The teacher numbers these MUBs 1-12 and places on the whiteboard.",
+            "Working in pairs children choose any six of these words to write on their Bingo whiteboard that they are sharing (whiteboard with 6 boxes and a word written in each box).  Either a child or the teacher pulls a laminated number 1-12 out of a container.  The numbered word that matches the card is taken off the board and read out (either by a child or the teacher). Children who have written that word on their board cross it out. First pair to cross off all 6 words on their whiteboard wins."
+          ]
+        },
+        {
+          "type": "word-reveal",
+          "title": "Morphological Awareness and Orthographic Patterns — Target Words",
+          "words": [
+            "stitch",
+            "catch",
+            "fetch",
+            "witch",
+            "batch",
+            "match",
+            "teach",
+            "beach",
+            "perch",
+            "coach",
+            "couch",
+            "pouch"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Links to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Teaching Activity: Sentence writing",
+            "Write the word ‘pouch’ up on the board and support children to decode. Draw their attention to the long vowel and the spelling of the /ch/ sound with the ‘ch’ grapheme.",
+            "Say, “Some animals have a pouch to carry their babies. These animals are called marsupials. Does anyone know any animals that carry their babies in a pouch?  Today we are going to write a sentence together about a kangaroo. A kangaroo is a marsupial. They carry their babies called joeys in their pouch. Our kangaroo is called Mitch. Let’s think how we spell the name Mitch.” Model using sounding out to spell Mitch on the whiteboard, drawing children’s attention to the short vowel sound before the ‘tch’ grapheme.",
+            "“We are going to write a silly sentence about Mitch. We are going to use our imaginations to think of some wonderful and crazy things that Mitch may be able to carry in her pouch.  Here is our sentence starter: Mitch had a ___________ in her pouch.”",
+            "(Model sounding out and punctuation while you put the sentence starter up).",
+            "Children can use MUBs or personal whiteboards to write how to finish the sentence.",
+            "At the end, read through some of the examples from the class."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 3,
+      "title": "‘ch’ as a final sound after long vowels",
+      "day": "DAY 3",
+      "teachingSummary": "This lesson will introduce the letters ‘ch’ as the final /ch/ sound in a word. We use the ‘ch’ letter pattern in a word after a long vowel or a short vowel that is followed by a consonant.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 3:  Metalinguistic verbs",
+            "“Haere mai tamariki mā”",
+            "Read the story: Use written prompts in the book to introduce and elaborate new vocabulary words. Before you read the story, tell the children “As we read, we’ll stop and talk about the characters’ words or how they speak. We’ll make a list of words that describe how they’re speaking”.",
+            "Retell: Invite children to retell the story to their buddy. Encourage them to use the target vocabulary or talk about how the characters were speaking in their story retell."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with graphemes",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Phoneme Manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "“The first word is ‘couch’. The first sound is /k/ so I need a ‘c’. The next sound is /ou/ so I need an ‘o’ and a ‘u’ to spell the long /ou/ sound. The last sound is /ch/. Who can help me? What letters do I need to write the /ch/ sound at the end of ‘couch’? That’s right! I need ‘ch’ because ‘couch’ has a long vowel.”",
+            "“Your turn children. Write ‘couch’ on your whiteboard.”",
+            "If this says couch, spell pouch",
+            "If this says pouch, spell patch",
+            "If this says patch, spell catch",
+            "If this says catch, spell can",
+            "If this says can, spell ban",
+            "If this says ban, spell bean",
+            "If this says bean, spell beach",
+            "If this says beach, spell peach",
+            "If this says peach, spell pitch",
+            "Aim to work through the chain at a steady pace and encourage children to read the word after the change. At the end of the activity display the word chain and ask children to read through all the words aloud. Draw children’s attention to the words that end with ‘tch’ and that they contain the short vowel. Draw children’s attention to the words that end with ‘ch’ and that they contain a long vowel."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Introduction of target pattern: final ‘ch’ as part of a blend.",
+            "“We know that when we have the /ch/ sound at the end of the syllable, we use ‘tch’ when there is a short vowel.",
+            "We know that when we have the /ch/ sound at the end of the syllable, we use ‘ch’ when there is a long vowel.”",
+            "“Let’s read these words together and see if you can find what is different about the /ch/ sound.” As a class, decode and read the target words.",
+            "Target words: bunch, bench, crunch, pinch, munch",
+            "“Great reading. I can see the ‘ch’ is used at the end of these words to spell the /ch/ sound. Now talk to your partner about the vowel sounds in our words. Are they short vowels or long vowels?”",
+            "Teaching Activity: Word  Spelling Bingo Game",
+            "Use the following 12 target words:",
+            "Pattern 1: catch, mitch, hutch, hitch",
+            "Pattern 2: pouch, teach torch,",
+            "Pattern 3:  munch, bench, bunch, lunch crunch",
+            "The teacher or children write the 12 words onto the MUBs segmenting and sounding out each word as you spell the word. The teacher numbers these MUBs 1-12 and places them on the whiteboard.",
+            "Working in pairs children choose any six of these words to write on their Bingo whiteboard that they are sharing (whiteboard with 6 boxes and a word written in each box).  Either a child or the teacher pulls a laminated number 1-12 out of a container.  The numbered word that matches the card is taken off the board and read out (either by a child or the teacher).  Children who have written that word on their board cross it out.  First pair to cross off all 6 words on their whiteboard wins."
+          ]
+        },
+        {
+          "type": "word-reveal",
+          "title": "Morphological Awareness and Orthographic Patterns — Target Words",
+          "words": [
+            "bunch",
+            "bench",
+            "crunch",
+            "pinch",
+            "munch"
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Links to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity",
+          "teacherScript": [
+            "Teaching Activity: Sentence types",
+            "Display and read the sentences together.",
+            "Draw children’s attention to any relevant punctuation. Draw attention to the target sound /ch/ using the ‘ch’ grapheme at the end of the word and invite children to find and say the word/s aloud. Identify the vowel sound is long so therefore we use the ‘ch’ spelling. Use the sentences below.",
+            "Extend yesterday’s activity about Mitch the kangaroo and her pouch",
+            "Can Mitch fit a couch in her pouch?",
+            "No! Mitch can’t fit a couch in her pouch.",
+            "Can Mitch fit a leaf in her pouch?",
+            "Yes Mitch can fit a leaf in her pouch.",
+            "Can Mitch fit a bench in her pouch?",
+            "No Mitch can’t fit a bench in her pouch."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other reader for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    },
+    {
+      "lessonNumber": 4,
+      "title": "‘tch’ and ‘ch’ final sounds",
+      "day": "DAY 4",
+      "teachingSummary": "This lesson will review open and closed syllable words and the ‘tch’ and ‘ch’ spelling pattern.",
+      "sections": [
+        {
+          "type": "oral-narrative",
+          "title": "Vocabulary Development and Story Structure",
+          "objective": "Learning about new words, developing listening and oral narrative skills",
+          "teacherScript": [
+            "DAY 4: Metalinguistic verbs",
+            "Contextualise (whole): Using the Narrative Organiser from Day 2 summarise the first part of the story from the sentences you created for characters, setting and problem. Invite the children to help you summarise the rest of the story under the elements of plan, action and ending. Write up a sentence that the children suggest under each of the story structure elements. Focus on including metalinguistic verbs in your retell of the story and target vocabulary.",
+            "Reconstruct (whole):  Invite children to retell their version of the story to a buddy. They can use the Narrative Organiser as a prompt as necessary."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with grapheme",
+          "objective": "Tracking sound changes in words with graphemes; building speed and fluency; developing knowledge of more complex PGCs",
+          "teacherScript": [
+            "Phoneme Manipulation: Support children to add, move and manipulate sounds in words using your chosen game.",
+            "Teaching Activity: Word Chain",
+            "Say: “The first word is ‘munch’. The first sound is /m/ so I need an ‘m’. The next sound is /u/ so I need a ‘u’. Next I hear /n/ so I need the letter ‘n’. The last sound is /ch/. I know I need the ‘ch’ because the /n/ has come just before it.",
+            "Your turn children. Write ‘munch’ on your whiteboard”",
+            "If this says munch, spell bunch",
+            "If this says bunch, spell bunk",
+            "If this says bunk, spell bun",
+            "If this says bun, spell bean",
+            "If this says bean, spell beach",
+            "If this says beach, spell peach",
+            "If this says peach, spell patch",
+            "If this says patch, spell porch",
+            "If this says porch, spell torch",
+            "Aim to work through the chain at a steady pace and encourage children to read the word after the change. At the end of the activity display the word chain and ask children to read through all the words aloud. Draw children’s attention to the words that end with ‘tch’ and that they contain the short vowel. Draw children’s attention to the words that end with ‘ch’ and that they contain a long vowel.",
+            "Chain 2 (optional):  bench > ben > den > din > ditch > mitch > match > march > mooch > pooch"
+          ]
+        },
+        {
+          "type": "word-chain",
+          "title": "Phoneme grapheme correspondences (PGCs) and phoneme manipulation with grapheme — Word Chain",
+          "objective": "Change one sound at a time to make a new word.",
+          "chains": [
+            [
+              "bench",
+              "ben",
+              "den",
+              "din",
+              "ditch",
+              "mitch",
+              "match",
+              "march",
+              "mooch",
+              "pooch"
+            ]
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Morphological Awareness and Orthographic Patterns",
+          "objective": "Children learn about the meaningful components of words and spelling patterns",
+          "teacherScript": [
+            "Teaching Activity: Spelling Bingo",
+            "Revise word bingo, playing in pairs or small groups. Select words that have similar phonemes to encourage the children to focus on spelling and reading the words accurately.",
+            "12 target words:",
+            "bench, bunch, birch,",
+            "mitch, match, march,",
+            "pouch patch pitch,",
+            "lunch, lurch latch",
+            "The teacher or children write the 12 words onto the MUBs. Segment and sound out each word as you spell the word. The teacher numbers these MUBs 1-12 and places them on the whiteboard. Invite children to help you read each word.",
+            "Working in pairs children choose any six of these words to write on their Bingo whiteboard that they are sharing (whiteboard with 6 boxes and a word written in each box).  Either a child or the teacher pulls a laminated number 1-12 out of a container.  The numbered word on a MUB that matches the card is taken off the board and read out (either by a child or the teacher).  Children who have written that word on their board cross it out.  First pair to cross off all 6 words on their whiteboard wins."
+          ]
+        },
+        {
+          "type": "generic",
+          "title": "Links to Reading and Writing",
+          "objective": "Transfer PA knowledge to reading and spelling activity.",
+          "teacherScript": [
+            "Teaching Activity: Sentence reading and writing",
+            "Invite children to select one of the ‘ch’ words on the MUBs from the bingo game and use the word in a written sentence."
+          ]
+        },
+        {
+          "type": "small-group-reading",
+          "title": "Link to Small Group Reading Instruction",
+          "objective": "Transfer skills to other literacy activities",
+          "teacherScript": [
+            "Small group reading with suggested early reader (see separate lesson plan): Select an appropriate decodable text, fun fact or other text for children to read in a small group reading activity, following the separate lesson plan."
+          ]
+        }
+      ]
+    }
+  ]
+}
